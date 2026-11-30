@@ -1,15 +1,4 @@
-import { priorityHomepageFaqs } from "@/data/homepage-faqs"
-import ReviewManagementTeaser from "@/components/ReviewManagementTeaser"
-import Navbar from "@/components/Navbar"
-import HeroSection from "@/components/HeroSection"
-import PlatformOverviewSection from "@/components/PlatformOverviewSection"
-import HowDriveOpsWorksCompact from "@/components/HowDriveOpsWorksCompact"
-import SolutionsTeaserSection from "@/components/SolutionsTeaserSection"
-import ProductShowcaseSection from "@/components/ProductShowcaseSection"
-import FleetCareTeaserSection from "@/components/FleetCareTeaserSection"
-import PricingTeaserSection from "@/components/PricingTeaserSection"
-import CTASection from "@/components/CTASection"
-import Footer from "@/components/Footer"
+import ReferenceHomepage from "@/components/ReferenceHomepage"
 import SEO from "@/components/SEO"
 import { siteConfig } from "@/config/site"
 
@@ -94,21 +83,9 @@ const Index = () => (
       keywords="fleet management software, trip management software, driver app, live fleet tracking, fleet compliance software, taxi management software India"
       canonicalUrl="/"
       ogImage="/images/hero/DriveOps Live Fleet Management Dashboard.webp"
-      structuredData={{ "@context": "https://schema.org", "@graph": [...homepageStructuredData["@graph"], { "@type": "FAQPage", mainEntity: priorityHomepageFaqs.map(faq => ({ "@type": "Question", name: faq.q, acceptedAnswer: { "@type": "Answer", text: faq.a } })) }] }}
+      structuredData={homepageStructuredData}
     />
-    <Navbar />
-    <main>
-      <HeroSection />
-      <PlatformOverviewSection />
-      <HowDriveOpsWorksCompact />
-      <SolutionsTeaserSection />
-      <ProductShowcaseSection />
-      <FleetCareTeaserSection />
-      <ReviewManagementTeaser />
-      <PricingTeaserSection />
-      <CTASection />
-    </main>
-    <Footer />
+    <ReferenceHomepage />
   </div>
 )
 

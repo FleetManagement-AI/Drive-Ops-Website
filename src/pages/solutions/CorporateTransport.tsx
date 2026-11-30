@@ -31,9 +31,10 @@ const page: SolutionPageContent = {
     },
     {
       title: "Drivers & duty",
-      description: "Duty and assignment without overclaiming Command Center nav.",
+      description: "Duty, leave, and assignment without overclaiming Command Center nav.",
       bullets: [
         "Driver App duty start/end",
+        "Leave apply/approve for staffing clarity",
         "Assignment accept/reject",
         "Shifts/attendance support in ops",
       ],

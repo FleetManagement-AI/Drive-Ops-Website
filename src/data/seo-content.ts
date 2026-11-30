@@ -94,18 +94,18 @@ export const featureContent: Record<string, FeatureContent> = {
     description: "Driver management software for fleets—profiles, duty and shifts, license documents, and assignment via Driver App or WhatsApp accept/reject.",
     h1: "Driver Management Software",
     h2: "Roster drivers, keep licenses current, and assign trips through app and WhatsApp.",
-    heroCopy: "DriveOps driver management software helps ops teams maintain driver records, duty and shifts, and license compliance—then assign work through the multilingual Driver App and WhatsApp, with accept/reject.",
+    heroCopy: "DriveOps driver management software helps ops teams maintain driver records, duty and shifts, leave approvals, and license compliance—then assign work through the multilingual Driver App and WhatsApp, with accept/reject.",
     benefits: [
       { title: "Driver Records & Imports", desc: "Create and maintain driver profiles; import drivers to onboard fleets faster." },
-      { title: "Duty & Shifts", desc: "Track duty and shift context so dispatchers know who is available to assign." },
+      { title: "Duty, Shifts & Leave", desc: "Track duty and shift context, and approve driver leave requests so dispatchers know who is available." },
       { title: "License Compliance Vault", desc: "Store driving licenses and related documents with expiry alerts." },
-      { title: "Driver App (en / ml / hi)", desc: "Drivers use the app for duty, GPS, trips, navigation, trip sheets, fuel logs, issues, and push notifications." }
+      { title: "Driver App (en / ml / hi)", desc: "Drivers use the app for duty, leave, GPS, trips, navigation, trip sheets, fuel logs, issues, and push notifications." }
     ],
     faqs: [
-      { q: "What is driver management in DriveOps?", a: "It covers driver CRUD, shifts/attendance and duty, document vaulting for licenses, assignment workflows, and the Driver App used on the road." },
+      { q: "What is driver management in DriveOps?", a: "It covers driver CRUD, shifts/attendance and duty, leave apply/approve, document vaulting for licenses, assignment workflows, and the Driver App used on the road." },
       { q: "Does DriveOps include driver earnings scorecards?", a: "No. DriveOps does not market a driver earnings product, performance score product, or handover product UI." },
       { q: "How do drivers get trip assignments?", a: "Ops allocate trips with candidate and conflict checks. Drivers can accept or reject via the Driver App or WhatsApp assignment messages." },
-      { q: "Is the Driver App separate from driver management?", a: "Driver management is the ops registry and duty workflow. The Driver App is the mobile experience for duty, GPS, trips, trip sheets, and fuel logs—available in English, Malayalam, and Hindi." }
+      { q: "Is the Driver App separate from driver management?", a: "Driver management is the ops registry, duty, and leave workflow. The Driver App is the mobile experience for duty, leave, GPS, trips, trip sheets, and fuel logs—available in English, Malayalam, and Hindi." }
     ]
   },
   "vehicle-maintenance": {
@@ -259,17 +259,18 @@ export const featureContent: Record<string, FeatureContent> = {
   "fleet-compliance": {
     keyword: "Fleet Compliance Document Vault",
     title: "Fleet Compliance Document Vault | DriveOps",
-    description: "Vault vehicle and driver compliance documents with expiry scanning and WhatsApp alerts. OCR optional (default off). Not a compliance inspections product.",
+    description: "Vault vehicle and driver compliance documents with a renewals dashboard, expiry scanning, and WhatsApp alerts. OCR optional (default off). Not a compliance inspections product.",
     h1: "Compliance Document Vault",
-    h2: "Store certificates, track expiries, and alert ops—without claiming inspection workflows or always-on OCR.",
-    heroCopy: "DriveOps provides a compliance document vault with expiry scanning and WhatsApp alerts. OCR field extraction is optional and configurable (default off). Compliance inspections are not a marketed product.",
+    h2: "Store certificates, track expiries on a dashboard, and alert ops—without claiming inspection workflows or always-on OCR.",
+    heroCopy: "DriveOps provides a compliance document vault with an ops dashboard for renewals follow-up, expiry scanning, and WhatsApp alerts. OCR field extraction is optional and configurable (default off). Compliance inspections are not a marketed product.",
     benefits: [
       { title: "Document Vault", desc: "Store RCs, insurance, permits, fitness, licenses, and related files against vehicles and drivers." },
+      { title: "Compliance Dashboard", desc: "Review KPIs and renewals / needs-attention lists so ops can prioritize follow-up." },
       { title: "Expiry Alerts", desc: "Scheduled expiry scans notify teams—including WhatsApp alerts when configured." },
       { title: "Optional OCR", desc: "Field extraction can be enabled when configured; it is not always-on AI document autopilot." }
     ],
     faqs: [
-      { q: "Does DriveOps include compliance inspections?", a: "No. Document vaulting and expiry alerts are supported; a compliance inspections product is not marketed." },
+      { q: "Does DriveOps include compliance inspections?", a: "No. Document vaulting, dashboard follow-up, and expiry alerts are supported; a compliance inspections product is not marketed." },
       { q: "Is OCR always on?", a: "No. OCR is optional/configurable and defaults off." },
       { q: "How are teams notified?", a: "Expiry scanning can trigger alerts, including WhatsApp compliance messages via ChatServe." }
     ]

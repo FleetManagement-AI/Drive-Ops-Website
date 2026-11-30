@@ -125,23 +125,26 @@ export default function HowDriveOpsWorksCompact() {
           <h2 className="font-heading text-2xl font-bold tracking-tight text-slate-900 sm:text-3xl lg:text-[2rem] lg:leading-tight">
             From trip request to completion, everything stays connected.
           </h2>
+          <p className="mt-3 text-sm leading-relaxed text-slate-600 sm:text-base">
+            Create, allocate, track live, close with trip sheets—and surface expired trips that never started.
+          </p>
         </div>
 
-        {/* Mobile: horizontal scroll with snap */}
+        {/* Horizontal workflow strip with connectors */}
         <div className="mb-8 -mx-4 overflow-x-auto px-4 pb-2 snap-x snap-mandatory lg:mx-0 lg:overflow-visible lg:px-0 lg:pb-0">
-          <ol className="mx-auto flex w-max min-w-full items-center gap-2 sm:gap-2.5 lg:w-auto lg:min-w-0 lg:flex-wrap lg:justify-center">
+          <ol className="mx-auto flex w-max min-w-full items-center gap-1.5 sm:gap-2.5 lg:w-auto lg:min-w-0 lg:flex-wrap lg:justify-center">
             {STEPS.map((step, index) => (
               <li
                 key={step.label}
-                className="flex snap-start items-center gap-2 sm:gap-2.5"
+                className="flex snap-start items-center gap-1.5 sm:gap-2.5"
               >
                 <StepPill {...step} />
                 {index < STEPS.length - 1 && (
                   <span
-                    className="hidden text-base font-medium text-slate-300 sm:inline"
+                    className="inline-flex shrink-0 text-slate-300"
                     aria-hidden="true"
                   >
-                    <ArrowRight className="h-4 w-4 text-black font-bold" aria-hidden="true" />
+                    <ArrowRight className="h-3.5 w-3.5 sm:h-4 sm:w-4" />
                   </span>
                 )}
               </li>

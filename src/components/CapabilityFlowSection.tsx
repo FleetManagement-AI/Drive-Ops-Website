@@ -25,7 +25,7 @@ import { motion } from "framer-motion"
 /* ─── Data ─── */
 const LEFT_CAPS = [
   { id: "lc0", icon: Truck,        title: "Fleet & Vehicles",      desc: "All vehicles, documents, insurance & compliance in one place.", iconColor: "text-blue-600",   iconBg: "bg-blue-50",   stroke: "#3B82F6" },
-  { id: "lc1", icon: Users,        title: "Drivers & Attendance",  desc: "Driver profiles, licenses, attendance, shifts & payroll.",      iconColor: "text-indigo-600", iconBg: "bg-indigo-50", stroke: "#6366F1" },
+  { id: "lc1", icon: Users,        title: "Drivers & Attendance",  desc: "Driver profiles, licenses, attendance, shifts & leave.",      iconColor: "text-indigo-600", iconBg: "bg-indigo-50", stroke: "#6366F1" },
   { id: "lc2", icon: Navigation,   title: "Trips & Dispatch",      desc: "Create trips, assign drivers & track in real-time.",            iconColor: "text-purple-600", iconBg: "bg-purple-50", stroke: "#A855F7" },
   { id: "lc3", icon: Bell,         title: "Maintenance & Alerts",  desc: "Schedule services & never miss maintenance again.",             iconColor: "text-orange-600", iconBg: "bg-orange-50", stroke: "#F97316" },
 ]

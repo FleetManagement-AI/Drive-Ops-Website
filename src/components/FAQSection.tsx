@@ -55,7 +55,11 @@ export const HOMEPAGE_FAQS: HomepageFaq[] = [
   },
   {
     q: "Is there a free trial?",
-    a: "Yes. You can start from the free trial signup link. Plans also include a Free tier for small fleets so you can test the core trip and dispatch workflow.",
+    a: "Yes. You can start from the free trial signup link. Trial length follows the selected plan (commonly 30 days). Plans also include a Free tier for small fleets so you can test the core trip and dispatch workflow.",
+  },
+  {
+    q: "What happens when a plan or trial expires?",
+    a: "Plans include vehicle, driver, and ops-user limits. When a trial or subscription expires, teams typically keep read access to existing data while create and edit actions are restricted until the plan is renewed—confirm details during signup or with sales.",
   },
 ]
 

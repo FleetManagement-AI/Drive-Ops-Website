@@ -1,0 +1,24 @@
+{
+  "generator": "built-in image_gen",
+  "assets": [
+    {
+      "file": "hero-fleet-support.webp",
+      "variants": ["hero-fleet-support-800.webp"],
+      "purpose": "16:10 supporting backdrop only; dashboard text and map are HTML/SVG",
+      "prompt": "Use case: ads-marketing. Website supporting asset only, landscape 16:10. Premium blue and white fleet SaaS visual backdrop: soft airy pale-blue sculpted curved layers and faint abstract street-grid lines, three small accurately rendered white fleet vehicles viewed isometrically at the bottom right. Large central and left areas intentionally almost-white empty negative space for separate real HTML dashboard UI. Subtle diffuse shadows, elegant bright studio render, clean white background. No dashboard interface, no words, numbers, lettering, labels, logos, buttons, map pins or marketing copy. It is a supporting backdrop, not a complete dashboard or website. Palette white #FFFFFF, pale #EFF6FF and blue #2563EB only."
+    },
+    {
+      "file": "driver-device-frame.webp",
+      "variants": ["driver-device-frame-300.webp"],
+      "purpose": "9:16 blank device frame with HTML Driver App screens",
+      "prompt": "Use case: product-mockup. Single premium smartphone device frame for a fleet SaaS website, portrait 9:16 composition. Black polished modern phone, straight front-on view, perfectly rectangular inner screen with rounded corners, blank pure white screen for later HTML overlay. Small dynamic island within black top bezel, no UI no words no numbers no icons no logos. Device occupies 88 percent height and 90 percent width with modest transparent padding and a faint natural grounding shadow. Accurate realistic frame geometry, subtle metal highlights, high-end studio product render. Must have actual transparent outside background, preserve white blank screen. Do not tilt or rotate phone; website CSS will rotate it."
+    },
+    {
+      "file": "fleet-vehicles.webp",
+      "variants": ["fleet-vehicles-400.webp"],
+      "purpose": "Transparent vehicle illustration for final CTA",
+      "prompt": "Use case: product-mockup. Premium 3D illustration for Indian fleet management SaaS. Three modern white commercial fleet vehicles grouped: passenger van at front left, elegant sedan at front right, compact SUV slightly behind. Front three-quarter view, precise believable wheel and body geometry, pale blue windows, small cobalt blue details, clean white bodywork, soft diffuse studio lighting and subtle blue-tinted ground shadow. Landscape composition, entire vehicles visible, no cropping. Transparent background. No roads, scenery, words, license plate text, logos or watermark. White and blue palette only, polished 3D illustration rather than photograph."
+    }
+  ],
+  "inspection": "All three outputs inspected before integration. Vehicle bodies and wheels, device frame geometry, transparency, and absence of embedded marketing/interface text checked. The blank phone interior is covered by the HTML screen layer."
+}

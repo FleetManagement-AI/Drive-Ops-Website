@@ -15,6 +15,8 @@ export const siteConfig = {
   contact: {
     telephone: "+91 98461 99883",
     supportTelephone: "+91 98478 51049",
+    /** Digits-only E.164 for wa.me / api.whatsapp.com (support line) */
+    whatsappNumber: "919847851049",
     email: "driveopsfleet@gmail.com",
     address: {
       streetAddress: "Kochi",
@@ -28,6 +30,7 @@ export const siteConfig = {
     twitter: "@DriveOpsHQ",
     instagram: "https://www.instagram.com/driveopsfleet",
     facebook: "https://www.facebook.com/profile.php?id=61593885576574",
-    linkedin: "#",
+    /** Empty until a real LinkedIn URL is available */
+    linkedin: "",
   },
 };

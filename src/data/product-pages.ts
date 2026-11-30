@@ -57,12 +57,13 @@ const BASE_PRODUCT_PAGES: ProductPageContent[] = [
     seoH1: "Driver Management Software",
     eyebrow: "Fleet Management",
     description:
-      "Keep driver profiles, duty, and assignments organized—and give drivers a mobile app in English, Malayalam, and Hindi.",
+      "Keep driver profiles, duty, leave requests, and assignments organized—and give drivers a mobile app in English, Malayalam, and Hindi.",
     image: "/images/features/Modern Driver Fleet App Interface.webp",
     imageAlt: "DriveOps driver management software and Driver App for trip and duty management",
     capabilities: [
       "Driver profiles, assignment, and imports",
       "Duty and shift/attendance support for day-to-day ops",
+      "Driver leave requests with ops approve/reject (not a full HRMS)",
       "Driver App access with WhatsApp OTP where configured",
       "Multilingual Driver App: English, Malayalam, Hindi",
     ],
@@ -87,6 +88,7 @@ const BASE_PRODUCT_PAGES: ProductPageContent[] = [
       "Stops: pickup, drop, and waypoint",
       "Allocate with conflict and candidate availability checks",
       "Driver accept/reject in the Driver App and WhatsApp",
+      "Statuses including scheduled, in progress, completed, cancelled, and expired",
       "Unassigned trip reminders for ops follow-up",
     ],
     workflow: [
@@ -95,12 +97,12 @@ const BASE_PRODUCT_PAGES: ProductPageContent[] = [
       "Allocate",
       "Driver accepts",
       "Execute",
-      "Complete",
+      "Complete or expire",
     ],
     relatedFeatureId: "taxi-dispatch",
     seoTitle: "Trip Management Software | DriveOps",
     seoDescription:
-      "Trip management and taxi dispatch software—create trips, allocate with conflict checks, and confirm driver accept/reject in DriveOps.",
+      "Trip management and taxi dispatch software—create trips, allocate with conflict checks, confirm driver accept/reject, and track expired unstarted trips in DriveOps.",
   },
   {
     slug: "live-fleet",
@@ -151,19 +153,20 @@ const BASE_PRODUCT_PAGES: ProductPageContent[] = [
     seoH1: "Fleet Compliance Management Software",
     eyebrow: "Fleet Management",
     description:
-      "Fleet compliance management software to vault vehicle and driver documents with expiry scanning and WhatsApp alerts. OCR is optional—not always-on AI inspections.",
+      "Fleet compliance management software with a document vault, expiry scanning, WhatsApp alerts, and an ops compliance dashboard for renewals follow-up. OCR is optional—not always-on AI inspections.",
     image: "/images/features/Vehicle Maintenance Dashboard.webp",
     imageAlt: "DriveOps fleet compliance management vault for RC, insurance, and permits",
     capabilities: [
       "Central document vault for fleet records",
+      "Compliance dashboard KPIs: compliant, expiring, expired, and missing documents",
+      "Renewals board and needs-attention follow-up with CSV export",
       "Expiry scanning with WhatsApp compliance alerts",
-      "Role-aware ops access to compliance records",
-      "Honest scope: vault + alerts—not inspections product",
+      "Honest scope: vault + dashboard + alerts—not inspections product",
     ],
     relatedFeatureId: "fleet-compliance",
     seoTitle: "Fleet Compliance Management Software | DriveOps",
     seoDescription:
-      "Fleet compliance management software for document vaulting, expiry alerts, and WhatsApp notifications in DriveOps.",
+      "Fleet compliance management software for document vaulting, dashboard renewals, expiry alerts, and WhatsApp notifications in DriveOps.",
   },
   {
     slug: "fuel",
@@ -290,11 +293,12 @@ const BASE_PRODUCT_PAGES: ProductPageContent[] = [
     title: "Alerts",
     eyebrow: "Operations",
     description:
-      "Stay on top of unassigned trips, document expiry, and operational follow-ups that need attention.",
+      "Stay on top of unassigned trips, expired trips, document expiry, and operational follow-ups that need attention.",
     image: "/images/hero/Fleet Management Dashboard Cards review alerts.webp",
     imageAlt: "DriveOps alerts and review cards for fleet operations",
     capabilities: [
       "Unassigned trip reminder automation",
+      "Expired trip visibility for scheduled trips that never started",
       "Document expiry scanning and WhatsApp alerts",
       "Ops inbox for review replies",
       "Needs-attention style operational signals",
@@ -311,11 +315,12 @@ const BASE_PRODUCT_PAGES: ProductPageContent[] = [
     seoH1: "Driver App for Fleet Management",
     eyebrow: "Operations",
     description:
-      "Driver app for fleet management—duty, GPS, trip accept/reject, navigation, trip sheets, fuel logs, vehicle issues, and push notifications in English, Malayalam, and Hindi.",
+      "Driver app for fleet management—duty, leave requests, GPS, trip accept/reject, navigation, trip sheets, fuel logs, vehicle issues, and push notifications in English, Malayalam, and Hindi.",
     image: "/images/features/Modern Driver Fleet App Interface.webp",
     imageAlt: "DriveOps driver app for fleet management showing duty, trips, and GPS",
     capabilities: [
       "Duty start/end and trip execution",
+      "Leave requests from the app for ops approval",
       "Accept/reject assignments (online)",
       "GPS upload for live fleet and customer tracking",
       "Trip sheets, fuel logs, and vehicle issues",
@@ -325,7 +330,7 @@ const BASE_PRODUCT_PAGES: ProductPageContent[] = [
     relatedFeatureId: "driver-management",
     seoTitle: "Driver App for Fleet Management | DriveOps",
     seoDescription:
-      "Driver app for fleets—duty, trips, GPS, trip sheets, fuel logs, and push notifications in English, Malayalam, and Hindi.",
+      "Driver app for fleets—duty, leave, trips, GPS, trip sheets, fuel logs, and push notifications in English, Malayalam, and Hindi.",
   },
   {
     slug: "rentals",

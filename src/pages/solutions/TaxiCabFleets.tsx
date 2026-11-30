@@ -15,7 +15,7 @@ const page: SolutionPageContent = {
       title: "Trip management",
       description: "One-way, round-trip, and full-day trips with pickup, drop, and waypoints.",
       bullets: [
-        "Create and manage trip statuses",
+        "Statuses: scheduled, in progress, completed, cancelled, expired",
         "Stops and itinerary support",
         "Trip sheets after completion",
       ],
@@ -60,6 +60,10 @@ const page: SolutionPageContent = {
     {
       q: "Does DriveOps auto-dispatch the nearest taxi?",
       a: "No. DriveOps supports allocate flows with availability/conflict checks and driver accept/reject. Nearest-vehicle auto-dispatch and route optimization are not productized.",
+    },
+    {
+      q: "What happens if a scheduled trip never starts?",
+      a: "Scheduled trips that remain unstarted past the configured grace window can move to Expired so ops can filter and follow up. Drivers cannot start expired trips.",
     },
     {
       q: "How do drivers get assignments?",

@@ -307,8 +307,8 @@ export default function HeroSection() {
             </div>
           </div>
 
-          {/* Right visuals — bare transparent PNGs, no card chrome */}
-          <div className="relative min-w-0 bg-transparent px-2 sm:px-3 lg:px-0">
+          {/* Right visuals — dominant product UI; keep visible on mobile first viewport */}
+          <div className="relative min-h-[220px] min-w-0 bg-transparent px-2 sm:min-h-[300px] sm:px-3 lg:min-h-0 lg:px-0">
             <Carousel
               setApi={setApi}
               opts={{
@@ -334,7 +334,7 @@ export default function HeroSection() {
                       fetchPriority={index === 0 ? "high" : undefined}
                       loading={index === 0 ? "eager" : "lazy"}
                       decoding="async"
-                      className="mx-auto h-auto max-h-[280px] w-full object-contain object-center sm:max-h-[380px] lg:max-h-none"
+                      className="mx-auto h-auto min-h-[200px] max-h-[320px] w-full object-contain object-center sm:min-h-[260px] sm:max-h-[420px] lg:min-h-0 lg:max-h-none"
                       draggable={false}
                     />
                   </CarouselItem>

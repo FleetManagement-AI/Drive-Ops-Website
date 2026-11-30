@@ -1,11 +1,12 @@
 import { Link } from "react-router-dom"
 import { ArrowRight, Check } from "lucide-react"
 
-const SHOWCASE_IMAGE =
-  "/images/features/Modern Driver Fleet App Interface.webp"
+const PHONE_IMAGE = "/images/features/Modern Driver Fleet App Interface.webp"
+const DASHBOARD_IMAGE = "/images/hero/DriveOps Live Fleet Management Dashboard.webp"
 
 const BULLETS = [
   "Accept & reject assignments",
+  "Leave requests for ops approval",
   "Start / complete trips + navigation",
   "Trip sheets after completion",
   "Fuel logs & vehicle issues",
@@ -29,20 +30,36 @@ export default function ProductShowcaseSection() {
           </h2>
         </div>
 
-        <div className="grid items-center gap-8 lg:grid-cols-2 lg:gap-12">
-          <img
-            src={SHOWCASE_IMAGE}
-            alt="DriveOps Driver App showing My Trips, trip actions, navigation, trip sheets, fuel logs, and vehicle issue reporting"
-            className="mx-auto h-auto w-full max-w-lg object-contain lg:max-w-none"
-            loading="lazy"
-            decoding="async"
-            width={960}
-            height={640}
-          />
+        <div className="grid items-center gap-10 lg:grid-cols-2 lg:gap-12">
+          {/* Desktop ops + phone composition */}
+          <div className="relative mx-auto w-full max-w-xl lg:max-w-none">
+            <div className="overflow-hidden rounded-2xl border border-slate-200/80 bg-white shadow-sm shadow-slate-200/60">
+              <img
+                src={DASHBOARD_IMAGE}
+                alt="DriveOps ops dashboard alongside the Driver App"
+                className="h-auto w-full object-cover object-top"
+                loading="lazy"
+                decoding="async"
+                width={1200}
+                height={750}
+              />
+            </div>
+            <div className="pointer-events-none absolute -bottom-4 -right-2 w-[42%] max-w-[200px] sm:-bottom-6 sm:right-4 sm:max-w-[220px] lg:-bottom-8 lg:right-6">
+              <img
+                src={PHONE_IMAGE}
+                alt="DriveOps Driver App on a phone showing duty and trips"
+                className="h-auto w-full drop-shadow-xl"
+                loading="lazy"
+                decoding="async"
+                width={480}
+                height={960}
+              />
+            </div>
+          </div>
 
-          <div>
+          <div className="pt-6 lg:pt-0">
             <p className="mb-5 text-base leading-relaxed text-slate-600 sm:text-lg">
-              Duty, accept/reject, navigation, trip sheets, fuel logs, and vehicle
+              Duty, leave, accept/reject, navigation, trip sheets, fuel logs, and vehicle
               issues—in English, Malayalam, and Hindi.
             </p>
 

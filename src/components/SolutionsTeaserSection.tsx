@@ -27,7 +27,7 @@ const SOLUTIONS: SolutionCard[] = [
       "Trip create → allocate → accept/reject",
       "Driver App + WhatsApp assignment",
       "Live tracking & customer links",
-      "Trip sheets & review inbox",
+      "Expired trips + trip sheets & reviews",
     ],
     href: "/solutions/taxi-cab-fleets/",
     icon: Car,
@@ -55,7 +55,7 @@ const SOLUTIONS: SolutionCard[] = [
     bullets: [
       "Recurring employee schedules",
       "Multi-location scope",
-      "Driver duty & assignment",
+      "Driver duty, leave & assignment",
       "Trip sheets & live fleet",
     ],
     href: "/solutions/corporate-transport/",
@@ -102,7 +102,7 @@ export default function SolutionsTeaserSection() {
             return (
               <article
                 key={solution.href}
-                className="group flex flex-col overflow-hidden rounded-2xl border border-slate-200/80 bg-white transition-colors hover:border-blue-200"
+                className="group flex h-full flex-col overflow-hidden rounded-2xl border border-slate-200/80 bg-white shadow-sm shadow-slate-100/80 transition-colors hover:border-blue-200"
               >
                 <div className="relative h-40 w-full overflow-hidden sm:h-44">
                   <img

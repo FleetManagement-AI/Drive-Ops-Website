@@ -70,19 +70,20 @@ export const priorityFeatures: Record<string, FeatureContent> = {
 export const priorityProducts: Record<string, Partial<ProductPageContent>> = {
   compliance: {
     title: "Fleet compliance management",
-    description: "Organize vehicle and driver documents, track expiry dates and receive configured WhatsApp alerts. DriveOps helps Indian fleet teams stay on top of insurance, permits, PUC, fitness certificates and driving licences.",
+    description: "Organize vehicle and driver documents, track expiry dates, review a compliance dashboard for renewals, and receive configured WhatsApp alerts. DriveOps helps Indian fleet teams stay on top of insurance, permits, PUC, fitness certificates and driving licences.",
     seoTitle: "Fleet Compliance Management Software | DriveOps",
-    seoDescription: "Manage fleet documents, vehicle insurance, permits and driver licences in DriveOps. Track expiry dates and receive configured WhatsApp renewal alerts.",
+    seoDescription: "Manage fleet documents, renewals dashboard, vehicle insurance, permits and driver licences in DriveOps. Track expiry dates and receive configured WhatsApp renewal alerts.",
     primaryKeyword: "fleet compliance management software",
     supportingKeywords: ["vehicle compliance management India", "fleet document management", "vehicle and driver document tracking"],
-    capabilities: ["Vehicle and driver document storage linked to fleet records", "Expiry tracking for insurance, permits, PUC, fitness certificates and licences", "Scheduled expiry scanning and configured WhatsApp alerts", "Optional OCR extraction alongside manual document entry"],
-    workflow: ["Choose vehicle or driver", "Store document and expiry", "Review expiry status", "Receive configured alerts", "Arrange renewal and update record"],
+    capabilities: ["Vehicle and driver document storage linked to fleet records", "Compliance dashboard KPIs and renewals follow-up with export", "Expiry tracking for insurance, permits, PUC, fitness certificates and licences", "Scheduled expiry scanning and configured WhatsApp alerts", "Optional OCR extraction alongside manual document entry"],
+    workflow: ["Choose vehicle or driver", "Store document and expiry", "Review dashboard status", "Receive configured alerts", "Arrange renewal and update record"],
     faqs: [
-      { q: "What is fleet compliance management in DriveOps?", a: "It is a document and expiry management workflow for vehicles and drivers. Store records, track expiry dates and follow up on configured alerts from one platform." },
+      { q: "What is fleet compliance management in DriveOps?", a: "It is a document and expiry management workflow for vehicles and drivers, with a compliance dashboard for renewals follow-up. Store records, track expiry dates and follow up on configured alerts from one platform." },
       { q: "Who can use DriveOps for vehicle compliance management?", a: "Indian taxi, travel, corporate transport, goods and self-drive rental operators can organize vehicle and driver documents alongside their fleet operations." },
       { q: "Can I manage insurance, permits and driving licences together?", a: "Yes. Store vehicle documents and driver licences against the relevant fleet records, with expiry dates for follow-up." },
+      { q: "What does the compliance dashboard show?", a: "Ops teams can review document status KPIs such as compliant, expiring, expired and missing records, plus a renewals / needs-attention list with CSV export where configured." },
       { q: "How do compliance alerts work?", a: "Scheduled scans identify recorded document expiries. WhatsApp notifications can alert the team when the relevant messaging configuration is enabled." },
-      { q: "Does this include inspections or automatic renewals?", a: "No. The supported scope is document storage, expiry tracking and configured alerts. Staff arrange renewals; compliance inspections and always-on OCR are not included." },
+      { q: "Does this include inspections or automatic renewals?", a: "No. The supported scope is document storage, dashboard follow-up, expiry tracking and configured alerts. Staff arrange renewals; compliance inspections and always-on OCR are not included." },
     ],
   },
   fuel: {

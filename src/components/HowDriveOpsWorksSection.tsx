@@ -55,7 +55,7 @@ export default function HowDriveOpsWorksSection() {
             className="text-sm sm:text-base text-slate-600 leading-relaxed max-w-2xl mx-auto font-sans"
           >
             DriveOps connects every part of your fleet operation, so your team can move
-            from planning and dispatch to tracking, maintenance and profitability.
+            from planning and dispatch to tracking, maintenance and day-to-day ops visibility.
           </motion.p>
         </div>
 

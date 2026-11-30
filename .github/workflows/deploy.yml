@@ -226,11 +226,31 @@ jobs:
           HEALTH_CHECK_URL="http://${{ secrets.VPS_HOST }}:${PORT}/health"
 
           if curl -f -s "${HEALTH_CHECK_URL}" > /dev/null; then
-            echo "Deployment successful! Health check passed."
-            echo "Application is available at:"
-            echo "  - Direct IP: http://${{ secrets.VPS_HOST }}:${PORT}"
-            echo "  - Canonical: ${{ env.SITE_URL }}"
+            echo "Container health check passed at ${HEALTH_CHECK_URL}"
           else
             echo "Health check failed, but container may still be starting. Please verify manually."
             exit 1
           fi
+
+          # Public HTTPS smoke (apex + SEO redirect scheme)
+          if ! curl -fsS "${{ env.SITE_URL }}/health" | grep -q healthy; then
+            echo "ERROR: Public HTTPS health check failed for ${{ env.SITE_URL }}/health"
+            exit 1
+          fi
+
+          LOCATION="$(curl -sI "${{ env.SITE_URL }}/taxi-management-software/" | tr -d '\r' | awk 'BEGIN{IGNORECASE=1} /^location:/ {print $2; exit}')"
+          if [[ "${LOCATION}" != https://driveopsfleet.com/solutions/taxi-cab-fleets/* ]]; then
+            echo "ERROR: Expected HTTPS 301 to /solutions/taxi-cab-fleets/, got: ${LOCATION}"
+            exit 1
+          fi
+
+          HOME_CODE="$(curl -s -o /dev/null -w '%{http_code}' "${{ env.SITE_URL }}/")"
+          if [[ "${HOME_CODE}" != "200" ]]; then
+            echo "ERROR: Homepage expected 200, got ${HOME_CODE}"
+            exit 1
+          fi
+
+          echo "Deployment successful!"
+          echo "  - Direct IP: http://${{ secrets.VPS_HOST }}:${PORT}"
+          echo "  - Canonical: ${{ env.SITE_URL }}"
+          echo "  - SEO redirect Location: ${LOCATION}"

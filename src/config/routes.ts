@@ -5,7 +5,7 @@ import { canonicalPath } from "./paths"
 export type PublicRoute = { path: string; indexable: boolean; lastmod: string }
 
 // Update this date when published marketing content changes, not on every build.
-const contentUpdated = "2026-11-24"
+const contentUpdated = "2026-11-25"
 
 /**
  * Permanent redirects (trailing-slash keys).
