@@ -1,6 +1,6 @@
 import React from "react"
-import { ExternalLink, Mail, MessageSquare } from "lucide-react"
-import { FaFacebook, FaInstagram, FaLinkedin, FaWhatsapp } from "react-icons/fa"
+import { ExternalLink, Mail } from "lucide-react"
+import { FaFacebook, FaInstagram, FaWhatsapp } from "react-icons/fa"
 import { Link } from "react-router-dom"
 import { siteConfig } from "@/config/site"
 
@@ -9,11 +9,17 @@ const productLinks = [
   { label: "Trips & Dispatch", href: "/product/trips-dispatch/" },
   { label: "Driver App", href: "/product/driver-app/" },
   { label: "Live Fleet", href: "/product/live-fleet/" },
+  { label: "WhatsApp reviews", href: "/product/reviews/" },
+]
+
+const featureLinks = [
+  { label: "Vehicles", href: "/product/vehicles/" },
+  { label: "Drivers", href: "/product/drivers/" },
+  { label: "Compliance", href: "/product/compliance/" },
   { label: "Fuel Logs", href: "/product/fuel/" },
-  { label: "Review Management", href: "/product/reviews/" },
-  { label: "Compliance Management", href: "/product/compliance/" },
-  { label: "Fleet Care", href: "/product/maintenance/" },
+  { label: "Maintenance", href: "/product/maintenance/" },
   { label: "Self-Drive Rentals", href: "/product/rentals/" },
+  { label: "Operational Visibility", href: "/product/analytics/" },
 ]
 
 const solutionLinks = [
@@ -21,14 +27,15 @@ const solutionLinks = [
   { label: "Travel & Tour Operators", href: "/solutions/travel-tour-operators/" },
   { label: "Corporate Transport", href: "/solutions/corporate-transport/" },
   { label: "Self-Drive Rentals", href: "/solutions/self-drive-rentals/" },
-  { label: "Fleet Software India", href: "/fleet-management-software-india/" },
+  { label: "Goods Transport", href: "/solutions/goods-transport/" },
 ]
 
-const companyLinks = [
+const resourceLinks = [
   { label: "How It Works", href: "/#how-it-works" },
-  { label: "Pricing Plans", href: "/pricing/" },
-  { label: "Frequently Asked Questions", href: "/faq/" },
+  { label: "Pricing", href: "/pricing/" },
+  { label: "FAQ", href: "/faq/" },
   { label: "Contact", href: "/contact/" },
+  { label: "Fleet Software India", href: "/fleet-management-software-india/" },
   { label: "Privacy Policy", href: "/privacy-policy/" },
   { label: "Terms & Conditions", href: "/terms-and-conditions/" },
 ]
@@ -50,7 +57,7 @@ export default function Footer() {
     <footer className="bg-slate-950 text-slate-400 border-t border-slate-800" role="contentinfo">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8 pt-16 pb-12 max-w-7xl">
         {/* Main Grid */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-10 mb-14">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-6 gap-10 mb-14">
 
           {/* Brand Column */}
           <div className="sm:col-span-2 lg:col-span-2 space-y-4">
@@ -147,7 +154,6 @@ export default function Footer() {
             </div>
           </div>
 
-          {/* Product Column */}
           <div>
             <h4 className="font-heading text-xs font-bold text-white uppercase tracking-widest mb-4">
               Product
@@ -155,48 +161,7 @@ export default function Footer() {
             <ul className="space-y-2.5">
               {productLinks.map((item) => (
                 <li key={item.label}>
-                  <a
-                    href={item.href}
-                    className="text-xs text-slate-400 hover:text-white transition-colors"
-                  >
-                    {item.label}
-                  </a>
-                </li>
-              ))}
-            </ul>
-          </div>
-
-          {/* Solutions Column */}
-          <div>
-            <h4 className="font-heading text-xs font-bold text-white uppercase tracking-widest mb-4">
-              Solutions
-            </h4>
-            <ul className="space-y-2.5">
-              {solutionLinks.map((item) => (
-                <li key={item.label}>
-                  <a
-                    href={item.href}
-                    className="text-xs text-slate-400 hover:text-white transition-colors"
-                  >
-                    {item.label}
-                  </a>
-                </li>
-              ))}
-            </ul>
-          </div>
-
-          {/* Company Column */}
-          <div>
-            <h4 className="font-heading text-xs font-bold text-white uppercase tracking-widest mb-4">
-              Company
-            </h4>
-            <ul className="space-y-2.5">
-              {companyLinks.map((item) => (
-                <li key={item.label}>
-                  <Link
-                    to={item.href}
-                    className="text-xs text-slate-400 hover:text-white transition-colors"
-                  >
+                  <Link to={item.href} className="text-xs text-slate-400 hover:text-white transition-colors">
                     {item.label}
                   </Link>
                 </li>
@@ -204,12 +169,66 @@ export default function Footer() {
             </ul>
           </div>
 
+          <div>
+            <h4 className="font-heading text-xs font-bold text-white uppercase tracking-widest mb-4">
+              Features
+            </h4>
+            <ul className="space-y-2.5">
+              {featureLinks.map((item) => (
+                <li key={item.label}>
+                  <Link to={item.href} className="text-xs text-slate-400 hover:text-white transition-colors">
+                    {item.label}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </div>
+
+          <div>
+            <h4 className="font-heading text-xs font-bold text-white uppercase tracking-widest mb-4">
+              Solutions
+            </h4>
+            <ul className="space-y-2.5">
+              {solutionLinks.map((item) => (
+                <li key={item.label}>
+                  <Link to={item.href} className="text-xs text-slate-400 hover:text-white transition-colors">
+                    {item.label}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </div>
+
+          <div>
+            <h4 className="font-heading text-xs font-bold text-white uppercase tracking-widest mb-4">
+              Resources
+            </h4>
+            <ul className="space-y-2.5">
+              {resourceLinks.map((item) => (
+                <li key={item.label}>
+                  <Link to={item.href} className="text-xs text-slate-400 hover:text-white transition-colors">
+                    {item.label}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+            <p className="mt-6 text-xs text-slate-500">
+              {contact.address.addressLocality}, {contact.address.addressRegion}
+              <br />
+              {contact.telephone}
+              <br />
+              {contact.supportTelephone}
+              <br />
+              {contact.email}
+            </p>
+          </div>
+
         </div>
 
         {/* Bottom Bar */}
         <div className="border-t border-slate-850 pt-8 flex flex-col sm:grid sm:grid-cols-3 items-center gap-4 text-xs text-slate-500">
           <p className="sm:justify-self-start text-center sm:text-left">
-            © {new Date().getFullYear()} DriveOps. All rights reserved. Built for passenger transport operators.
+            © {new Date().getFullYear()} DriveOps. All rights reserved.
           </p>
           <div className="flex items-center justify-center gap-2 text-slate-400">
             <img

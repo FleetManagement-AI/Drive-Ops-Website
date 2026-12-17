@@ -63,7 +63,6 @@ function formatPrice(priceStr: string) {
 }
 
 function formatLimit(value: number, singular: string, plural: string) {
-  if (value >= 1000) return `Unlimited ${plural}`
   return `Up to ${value} ${value === 1 ? singular : plural}`
 }
 
@@ -108,7 +107,7 @@ export default function PricingTeaserSection() {
   return (
     <section
       id="pricing"
-      className="relative border-b border-slate-200/70 bg-[#F8FAFC] py-14 sm:py-16 lg:py-20"
+      className="relative bg-[#F5F8FF] py-14 sm:py-16 lg:py-20"
       aria-label="Pricing preview"
     >
       <div className="mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8">
@@ -117,7 +116,7 @@ export default function PricingTeaserSection() {
             Pricing
           </p>
           <h2 className="font-heading text-2xl font-bold tracking-tight text-slate-900 sm:text-3xl lg:text-[2rem] lg:leading-tight">
-            Simple plans for growing fleets.
+            Simple Plans. Flexible for Your Business.
           </h2>
         </div>
 

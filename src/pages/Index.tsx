@@ -1,16 +1,22 @@
-import { priorityHomepageFaqs } from "@/data/homepage-faqs"
-import ReviewManagementTeaser from "@/components/ReviewManagementTeaser"
+import { homepageFaqs } from "@/data/homepage-faqs"
 import Navbar from "@/components/Navbar"
-import HeroSection from "@/components/HeroSection"
-import PlatformOverviewSection from "@/components/PlatformOverviewSection"
-import HowDriveOpsWorksCompact from "@/components/HowDriveOpsWorksCompact"
-import SolutionsTeaserSection from "@/components/SolutionsTeaserSection"
-import ProductShowcaseSection from "@/components/ProductShowcaseSection"
-import FleetCareTeaserSection from "@/components/FleetCareTeaserSection"
-import PricingTeaserSection from "@/components/PricingTeaserSection"
-import CTASection from "@/components/CTASection"
 import Footer from "@/components/Footer"
 import SEO from "@/components/SEO"
+import HeroHome from "@/components/home/HeroHome"
+import EcosystemSection from "@/components/home/EcosystemSection"
+import TripsDispatchSection from "@/components/home/TripsDispatchSection"
+import LiveTrackingSection from "@/components/home/LiveTrackingSection"
+import DriverAppHomeSection from "@/components/home/DriverAppHomeSection"
+import WhatsAppSection from "@/components/home/WhatsAppSection"
+import CapabilitiesGrid from "@/components/home/CapabilitiesGrid"
+import IndustriesSection from "@/components/home/IndustriesSection"
+import HowItWorksHome from "@/components/home/HowItWorksHome"
+import WhyDriveOpsSection from "@/components/home/WhyDriveOpsSection"
+import TestimonialsSection from "@/components/home/TestimonialsSection"
+import PricingTeaserSection from "@/components/PricingTeaserSection"
+import FaqHomeSection from "@/components/home/FaqHomeSection"
+import FinalCtaSection from "@/components/home/FinalCtaSection"
+import MobileStickyCta from "@/components/home/MobileStickyCta"
 import { siteConfig } from "@/config/site"
 
 const siteUrl = siteConfig.siteUrl.replace(/\/$/, "")
@@ -87,28 +93,47 @@ const homepageStructuredData = {
 }
 
 const Index = () => (
-  <div className="min-h-screen bg-background text-foreground antialiased selection:bg-blue-100 selection:text-blue-900">
+  <div className="min-h-screen bg-white text-foreground antialiased selection:bg-blue-100 selection:text-blue-900">
     <SEO
-      title="DriveOps | Fleet Management Software for Indian Operators"
-      description="DriveOps fleet management software—trip dispatch, Driver App, live tracking, compliance, fuel, maintenance, WhatsApp ops, and self-drive rentals for taxi, corporate, and rental fleets in India."
-      keywords="fleet management software, trip management software, driver app, live fleet tracking, fleet compliance software, taxi management software India"
+      title="DriveOps | Fleet Operations Software for Trips, Drivers and Vehicles"
+      description="Plan trips, assign drivers, track vehicles from the Driver App, manage compliance, fuel, maintenance, WhatsApp, and self-drive rentals on one fleet operations platform."
+      keywords="fleet management software, trip management software, driver app, live fleet tracking, fleet compliance software, taxi management software"
       canonicalUrl="/"
       ogImage="/images/hero/DriveOps Live Fleet Management Dashboard.webp"
-      structuredData={{ "@context": "https://schema.org", "@graph": [...homepageStructuredData["@graph"], { "@type": "FAQPage", mainEntity: priorityHomepageFaqs.map(faq => ({ "@type": "Question", name: faq.q, acceptedAnswer: { "@type": "Answer", text: faq.a } })) }] }}
+      structuredData={{
+        "@context": "https://schema.org",
+        "@graph": [
+          ...homepageStructuredData["@graph"],
+          {
+            "@type": "FAQPage",
+            mainEntity: homepageFaqs.map((faq) => ({
+              "@type": "Question",
+              name: faq.q,
+              acceptedAnswer: { "@type": "Answer", text: faq.a },
+            })),
+          },
+        ],
+      }}
     />
     <Navbar />
-    <main>
-      <HeroSection />
-      <PlatformOverviewSection />
-      <HowDriveOpsWorksCompact />
-      <SolutionsTeaserSection />
-      <ProductShowcaseSection />
-      <FleetCareTeaserSection />
-      <ReviewManagementTeaser />
+    <main className="pb-16 md:pb-0">
+      <HeroHome />
+      <EcosystemSection />
+      <TripsDispatchSection />
+      <LiveTrackingSection />
+      <DriverAppHomeSection />
+      <WhatsAppSection />
+      <CapabilitiesGrid />
+      <IndustriesSection />
+      <HowItWorksHome />
+      <WhyDriveOpsSection />
+      <TestimonialsSection />
       <PricingTeaserSection />
-      <CTASection />
+      <FaqHomeSection />
+      <FinalCtaSection />
     </main>
     <Footer />
+    <MobileStickyCta />
   </div>
 )
 

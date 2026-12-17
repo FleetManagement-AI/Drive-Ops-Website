@@ -4,6 +4,8 @@ export const siteConfig = {
   name: "DriveOps",
   shortName: "DriveOps",
   siteUrl: (typeof process !== "undefined" && process.env?.VITE_SITE_URL) || (typeof import.meta !== "undefined" && import.meta.env?.VITE_SITE_URL) || "https://driveopsfleet.com",
+  apiBaseUrl: (typeof process !== "undefined" && process.env?.VITE_PUBLIC_API_BASE_URL) || (typeof import.meta !== "undefined" && import.meta.env?.VITE_PUBLIC_API_BASE_URL) || "https://api.driveopsfleet.com",
+  enquiryTenantSlug: (typeof process !== "undefined" && process.env?.VITE_ENQUIRY_TENANT_SLUG) || (typeof import.meta !== "undefined" && import.meta.env?.VITE_ENQUIRY_TENANT_SLUG) || "",
   appUrl,
   loginUrl: `${appUrl}/login`,
   signupUrl: `${appUrl}/signup`,

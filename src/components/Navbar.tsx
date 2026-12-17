@@ -84,6 +84,13 @@ const solutionLinks: NavLinkItem[] = [
   { label: "Travel & Tour Operators", href: "/solutions/travel-tour-operators/", icon: Compass, iconColor: "text-emerald-600" },
   { label: "Corporate Transport", href: "/solutions/corporate-transport/", icon: Building2, iconColor: "text-violet-600" },
   { label: "Self-Drive Rentals", href: "/solutions/self-drive-rentals/", icon: KeyRound, iconColor: "text-rose-600" },
+  { label: "Goods Transport", href: "/solutions/goods-transport/", icon: Route, iconColor: "text-amber-600" },
+]
+
+const resourceLinks: NavLinkItem[] = [
+  { label: "FAQ", href: "/faq/", icon: ClipboardList, iconColor: "text-blue-600" },
+  { label: "Contact", href: "/contact/", icon: Users, iconColor: "text-violet-600" },
+  { label: "Fleet Software India", href: "/fleet-management-software-india/", icon: Compass, iconColor: "text-emerald-600" },
 ]
 
 const flatProductLinks = productColumns.flatMap((col) => col.links)
@@ -95,6 +102,7 @@ const Navbar = () => {
   const [mobileOpen, setMobileOpen] = useState(false)
   const [productDropdown, setProductDropdown] = useState(false)
   const [solutionDropdown, setSolutionDropdown] = useState(false)
+  const [resourceDropdown, setResourceDropdown] = useState(false)
   const location = useLocation()
 
   const isHomepage = location.pathname === "/"
@@ -152,11 +160,14 @@ const Navbar = () => {
   useEffect(() => {
     if (mobileOpen) {
       document.body.style.overflow = "hidden"
+      document.body.dataset.mobileNav = "open"
     } else {
       document.body.style.overflow = ""
+      delete document.body.dataset.mobileNav
     }
     return () => {
       document.body.style.overflow = ""
+      delete document.body.dataset.mobileNav
     }
   }, [mobileOpen])
 
@@ -168,17 +179,9 @@ const Navbar = () => {
     <nav
       role="navigation"
       aria-label="Main navigation"
-      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-        isFloating ? "px-3 sm:px-4 pt-3" : "px-0 pt-0"
-      }`}
+      className="fixed top-0 left-0 right-0 z-50 border-b border-slate-200/80 bg-white/90 backdrop-blur-md"
     >
-      <div
-        className={`mx-auto max-w-7xl transition-all duration-300 ${
-          isFloating
-            ? "rounded-2xl border border-slate-200/70 bg-white/90 shadow-[0_8px_30px_rgba(15,23,42,0.08)] backdrop-blur-md"
-            : "rounded-none border-0 bg-transparent shadow-none backdrop-blur-none"
-        }`}
-      >
+      <div className="mx-auto max-w-7xl">
         <div
           className={`flex items-center justify-between px-4 sm:px-6 md:px-8 transition-all duration-300 ${
             isFloating ? "py-2.5 sm:py-3" : "py-3.5 sm:py-4"
@@ -348,11 +351,10 @@ const Navbar = () => {
             </div>
 
             <Link
-              to="/#how-it-works"
-              onClick={(e) => handleNavClick(e, "/#how-it-works")}
+              to="/product/driver-app/"
               className="rounded-lg px-3 py-2 text-[15px] font-medium text-slate-600 transition-colors hover:bg-slate-50 hover:text-blue-600"
             >
-              How It Works
+              Driver App
             </Link>
 
             <Link
@@ -362,12 +364,53 @@ const Navbar = () => {
               Pricing
             </Link>
 
-            <Link
-              to="/faq/"
-              className="rounded-lg px-3 py-2 text-[15px] font-medium text-slate-600 transition-colors hover:bg-slate-50 hover:text-blue-600"
+            <div
+              className="relative"
+              onMouseEnter={() => setResourceDropdown(true)}
+              onMouseLeave={() => setResourceDropdown(false)}
             >
-              FAQ
-            </Link>
+              <button
+                type="button"
+                className="flex items-center gap-1 rounded-lg px-3 py-2 text-[15px] font-medium text-slate-600 transition-colors hover:bg-slate-50 hover:text-blue-600"
+                aria-expanded={resourceDropdown}
+              >
+                <span>Resources</span>
+                <svg
+                  className={`h-3.5 w-3.5 transition-transform ${resourceDropdown ? "rotate-180" : ""}`}
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke="currentColor"
+                >
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" />
+                </svg>
+              </button>
+              <AnimatePresence>
+                {resourceDropdown && (
+                  <motion.div
+                    initial={{ opacity: 0, y: 8 }}
+                    animate={{ opacity: 1, y: 0 }}
+                    exit={{ opacity: 0, y: 8 }}
+                    transition={{ duration: 0.15 }}
+                    className="absolute left-0 top-full z-50 mt-1 w-64 rounded-xl border border-slate-200/80 bg-white p-2.5 shadow-xl"
+                  >
+                    {resourceLinks.map((item) => {
+                      const Icon = item.icon
+                      return (
+                        <Link
+                          key={item.href}
+                          to={item.href}
+                          onClick={() => setResourceDropdown(false)}
+                          className="flex items-center gap-2.5 rounded-lg px-3 py-2.5 text-sm font-semibold text-slate-700 transition-colors hover:bg-blue-50/50 hover:text-blue-600"
+                        >
+                          <Icon className={`h-4 w-4 shrink-0 ${item.iconColor}`} aria-hidden="true" />
+                          <span className="leading-snug">{item.label}</span>
+                        </Link>
+                      )
+                    })}
+                  </motion.div>
+                )}
+              </AnimatePresence>
+            </div>
           </div>
 
           <div className="hidden items-center gap-2 sm:flex sm:gap-3">
@@ -375,19 +418,13 @@ const Navbar = () => {
               href={siteConfig.loginUrl}
               className="rounded-lg px-3 py-2 text-xs font-medium text-slate-600 transition-colors hover:text-slate-900 sm:text-sm"
             >
-              Sign in
+              Login
             </a>
-            <Link
-              to="/contact/"
-              className="flex items-center rounded-xl border border-slate-200 bg-white px-3.5 py-2 text-xs font-semibold text-slate-700 transition-all hover:border-blue-300 hover:text-blue-600 sm:text-sm"
-            >
-              Book Demo
-            </Link>
             <a
-              href={siteConfig.signupAccountUrl}
+              href={siteConfig.signupUrl}
               className="flex min-h-[38px] items-center gap-1.5 rounded-xl bg-blue-600 px-4 py-2 text-xs font-semibold text-white shadow-sm shadow-blue-500/25 transition-all hover:bg-blue-500 sm:px-5 sm:text-sm"
             >
-              <span>Start Free</span>
+              <span>Get Started Free</span>
               <ArrowRight size={13} aria-hidden="true" />
             </a>
           </div>
@@ -469,9 +506,11 @@ const Navbar = () => {
                 </div>
                 <div className="mb-5 grid grid-cols-1 gap-1.5 sm:grid-cols-2">
                   {[
-                    { label: "How It Works", href: "/#how-it-works" },
+                    { label: "Driver App", href: "/product/driver-app/" },
                     { label: "Pricing", href: "/pricing/" },
                     { label: "FAQ", href: "/faq/" },
+                    { label: "Contact", href: "/contact/" },
+                    { label: "How It Works", href: "/#how-it-works" },
                   ].map((l) => (
                     <Link
                       key={l.href}
@@ -493,21 +532,21 @@ const Navbar = () => {
                     className="rounded-xl border border-slate-200 py-3 text-center text-sm font-semibold text-slate-700 hover:bg-slate-50"
                     onClick={() => setMobileOpen(false)}
                   >
-                    Sign in
+                    Login
                   </a>
                   <Link
                     to="/contact/"
                     onClick={() => setMobileOpen(false)}
                     className="rounded-xl border border-slate-200 py-3 text-center text-sm font-semibold text-slate-700 hover:bg-slate-50"
                   >
-                    Book Demo
+                    Book a Demo
                   </Link>
                   <a
                     href={siteConfig.signupUrl}
                     onClick={() => setMobileOpen(false)}
                     className="rounded-xl bg-blue-600 py-3.5 text-center text-sm font-semibold text-white shadow-xs shadow-blue-500/25"
                   >
-                    Start Free
+                    Get Started Free
                   </a>
                 </div>
               </div>
