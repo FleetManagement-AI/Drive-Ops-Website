@@ -3,8 +3,9 @@ import ReviewManagementTeaser from "@/components/ReviewManagementTeaser"
 import Navbar from "@/components/Navbar"
 import HeroSection from "@/components/HeroSection"
 import PlatformOverviewSection from "@/components/PlatformOverviewSection"
-import HowDriveOpsWorksCompact from "@/components/HowDriveOpsWorksCompact"
-import SolutionsTeaserSection from "@/components/SolutionsTeaserSection"
+import WhatsAppOpsSection from "@/components/WhatsAppOpsSection"
+import FleetConsoleSection from "@/components/FleetConsoleSection"
+import HowDriveOpsWorksFlow from "@/components/HowDriveOpsWorksFlow"
 import ProductShowcaseSection from "@/components/ProductShowcaseSection"
 import FleetCareTeaserSection from "@/components/FleetCareTeaserSection"
 import PricingTeaserSection from "@/components/PricingTeaserSection"
@@ -100,8 +101,9 @@ const Index = () => (
     <main>
       <HeroSection />
       <PlatformOverviewSection />
-      <HowDriveOpsWorksCompact />
-      <SolutionsTeaserSection />
+      <WhatsAppOpsSection />
+      <FleetConsoleSection />
+      <HowDriveOpsWorksFlow />
       <ProductShowcaseSection />
       <FleetCareTeaserSection />
       <ReviewManagementTeaser />

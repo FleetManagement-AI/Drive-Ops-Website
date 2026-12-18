@@ -55,7 +55,7 @@ export const HOMEPAGE_FAQS: HomepageFaq[] = [
   },
   {
     q: "Is there a free trial?",
-    a: "Yes. You can start from the free trial signup link. Plans also include a Free tier for small fleets so you can test the core trip and dispatch workflow.",
+    a: "Yes. The Free plan includes a 30-day trial with no credit card. Paid plans start after payment.",
   },
 ]
 

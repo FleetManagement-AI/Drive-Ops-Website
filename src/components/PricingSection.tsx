@@ -6,7 +6,7 @@ import { siteConfig } from "@/config/site"
 interface ApiPlanLimit {
   maxVehicles: number
   maxDrivers: number
-  maxUsers: number
+  maxUsers?: number | null
 }
 
 interface ApiPlan {
@@ -29,28 +29,28 @@ const FALLBACK_API_DATA: ApiPlan[] = [
     name: "Free",
     price: "0.00",
     billingCycle: "monthly",
-    limits: { maxVehicles: 2, maxDrivers: 2, maxUsers: 2 },
+    limits: { maxVehicles: 10, maxDrivers: 10, maxUsers: null },
   },
   {
     id: "08d247fb-2a6e-43f8-b86a-a4af3a2f1a26",
     name: "Basic",
     price: "999.00",
     billingCycle: "monthly",
-    limits: { maxVehicles: 10, maxDrivers: 10, maxUsers: 2 },
+    limits: { maxVehicles: 10, maxDrivers: 10, maxUsers: null },
   },
   {
     id: "652873c4-aed5-47d8-b352-f395649b73e1",
     name: "Professional",
     price: "2499.00",
     billingCycle: "monthly",
-    limits: { maxVehicles: 30, maxDrivers: 30, maxUsers: 5 },
+    limits: { maxVehicles: 30, maxDrivers: 30, maxUsers: null },
   },
   {
     id: "b2f95d1b-58b9-4b4f-a1b7-f387f16ce94d",
     name: "Enterprise",
     price: "5999.00",
     billingCycle: "monthly",
-    limits: { maxVehicles: 1000, maxDrivers: 1000, maxUsers: 50 },
+    limits: { maxVehicles: 1000, maxDrivers: 1000, maxUsers: null },
   },
 ]
 
@@ -76,12 +76,11 @@ const getPlanDescription = (name: string) => {
 }
 
 const getPlanFeatures = (plan: ApiPlan) => {
-  const { maxVehicles, maxDrivers, maxUsers } = plan.limits
+  const { maxVehicles, maxDrivers } = plan.limits
   const vehicleText = maxVehicles >= 1000 ? "Unlimited Vehicles" : `Up to ${maxVehicles} Vehicles`
   const driverText = maxDrivers >= 1000 ? "Unlimited Drivers" : `Up to ${maxDrivers} Drivers`
-  const userText = `Up to ${maxUsers} Ops Users`
 
-  const commonFeatures = [vehicleText, driverText, userText, "Vehicle & Driver Registry", "Trip Lifecycle Management"]
+  const commonFeatures = [vehicleText, driverText, "Vehicle & Driver Registry", "Trip Lifecycle Management"]
 
   if (plan.name.toLowerCase() === "free") {
     return [...commonFeatures, "Driver Mobile App Access", "Standard Email Support"]
@@ -139,7 +138,7 @@ const PricingSection = () => {
             Simple Plans Built for Fleet Growth
           </h2>
           <p className="text-showcase-desc mx-auto text-slate-600">
-            Start with a 14-day free trial. No credit card required. Upgrade or downgrade anytime as your fleet evolves.
+            Start on the Free plan with a 30-day trial. No credit card required. Paid plans start after payment. Upgrade or downgrade anytime as your fleet evolves.
           </p>
         </motion.div>
 
@@ -218,7 +217,7 @@ const PricingSection = () => {
         )}
 
         <p className="text-center text-xs text-slate-500 mt-8 sm:mt-10 px-4">
-          All plans include a 14-day free trial. Prices listed in Indian Rupees (INR). GST applicable.
+          The Free plan includes a 30-day trial. Paid plans require payment to start. Prices listed in Indian Rupees (INR). GST applicable.
         </p>
       </div>
     </section>
