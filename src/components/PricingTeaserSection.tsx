@@ -211,8 +211,8 @@ export default function PricingTeaserSection() {
           </p>
         </div>
 
-        {/* 4 Pricing Cards: 1 col mobile, 2 cols tablet, 4 cols desktop */}
-        <div className="mt-9 grid grid-cols-1 gap-4 sm:mt-11 sm:grid-cols-2 sm:gap-5 lg:grid-cols-4 lg:gap-6">
+        {/* 4 Pricing Cards: 2 cols mobile & tablet, 4 cols desktop */}
+        <div className="mt-9 grid grid-cols-2 gap-3 sm:mt-11 sm:gap-5 lg:grid-cols-4 lg:gap-6">
           {monthlyPlans.map((plan) => {
             const key = plan.name.toLowerCase()
             const isFree = key === "free"
@@ -239,10 +239,10 @@ export default function PricingTeaserSection() {
             return (
               <article
                 key={plan.id}
-                className={`relative flex h-full flex-col rounded-2xl p-5 transition-colors duration-200 sm:p-6 ${cardClasses}`}
+                className={`relative flex h-full flex-col rounded-2xl p-3.5 transition-colors duration-200 sm:p-6 ${cardClasses}`}
               >
                 {isProfessional && (
-                  <span className="absolute -top-2.5 right-5 rounded-full bg-[#2563EB] px-3 py-0.5 text-[10px] font-bold uppercase tracking-wider text-white shadow-sm">
+                  <span className="absolute -top-2.5 right-3 rounded-full bg-[#2563EB] px-2 py-0.5 text-[9px] font-bold uppercase tracking-wider text-white shadow-sm sm:right-5 sm:px-3 sm:text-[10px]">
                     MOST POPULAR
                   </span>
                 )}
@@ -263,11 +263,11 @@ export default function PricingTeaserSection() {
                 </div>
 
                 {/* Price */}
-                <div className="mt-5 flex items-baseline gap-1.5">
-                  <span className="font-manrope text-3xl font-extrabold tracking-tight text-[#102A56] sm:text-[2.15rem]">
+                <div className="mt-4 flex flex-wrap items-baseline gap-1 sm:mt-5 sm:gap-1.5">
+                  <span className="font-manrope text-2xl font-extrabold tracking-tight text-[#102A56] sm:text-[2.15rem]">
                     {formatPrice(plan.price)}
                   </span>
-                  <span className="text-sm font-medium text-slate-500">
+                  <span className="text-xs font-medium text-slate-500 sm:text-sm">
                     / month
                   </span>
                 </div>

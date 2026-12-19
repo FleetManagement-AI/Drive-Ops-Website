@@ -142,60 +142,62 @@ export default function HeroSection() {
 
       {/* Main Hero Container */}
       <div className="relative z-10 mx-auto my-auto w-full max-w-[1440px] px-4 sm:px-6 lg:px-8">
-        <div className="grid grid-cols-1 items-center gap-8 lg:grid-cols-[minmax(0,39fr)_minmax(0,61fr)] lg:gap-0 xl:gap-2">
-          {/* Left Column (~43% on desktop) */}
+        <div className="grid grid-cols-1 items-center gap-6 lg:grid-cols-[minmax(0,39fr)_minmax(0,61fr)] lg:gap-0 xl:gap-2">
+          {/* Left Column (~39% on desktop; `contents` on mobile to interleave illustration) */}
           <motion.div
             initial={prefersReducedMotion ? false : { opacity: 0, y: 14 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.45, ease: "easeOut" }}
-            className="relative z-10 min-w-0"
+            className="contents lg:relative lg:z-10 lg:block lg:min-w-0"
           >
+            <div className="order-1 lg:order-none">
 
 
-            {/* Main Heading */}
-            <h1 className="font-hero-heading mt-4 text-[36px] leading-[1.12] tracking-[-0.015em] text-[#102A56] sm:text-[42px] md:text-[44px] lg:text-[44px] xl:text-[50px] 2xl:text-[54px]">
-              <span className="xl:whitespace-nowrap">Your Fleet. Your Drivers.</span>
-              <br className="hidden sm:inline" /> Your Operations.
-              <br className="hidden sm:inline" />{" "}
-              <span className="relative inline-block text-[#2563EB]">
-                All Connected.
-                <svg
-                  className="pointer-events-none absolute -bottom-1.5 left-0 h-2.5 w-full text-[#2563EB]/85"
-                  viewBox="0 0 260 12"
-                  fill="none"
-                  preserveAspectRatio="none"
-                  aria-hidden="true"
-                >
-                  <path
-                    d="M2 8.5C68 2.5 186 2 258 7.5"
-                    stroke="currentColor"
-                    strokeWidth="3.5"
-                    strokeLinecap="round"
-                  />
-                </svg>
-              </span>
-            </h1>
+              {/* Main Heading */}
+              <h1 className="font-hero-heading mt-4 text-[36px] leading-[1.12] tracking-[-0.015em] text-[#102A56] sm:text-[42px] md:text-[44px] lg:text-[44px] xl:text-[50px] 2xl:text-[54px]">
+                <span className="xl:whitespace-nowrap">Your Fleet. Your Drivers.</span>
+                <br className="hidden sm:inline" /> Your Operations.
+                <br className="hidden sm:inline" />{" "}
+                <span className="relative inline-block text-[#2563EB]">
+                  All Connected.
+                  <svg
+                    className="pointer-events-none absolute -bottom-1.5 left-0 h-2.5 w-full text-[#2563EB]/85"
+                    viewBox="0 0 260 12"
+                    fill="none"
+                    preserveAspectRatio="none"
+                    aria-hidden="true"
+                  >
+                    <path
+                      d="M2 8.5C68 2.5 186 2 258 7.5"
+                      stroke="currentColor"
+                      strokeWidth="3.5"
+                      strokeLinecap="round"
+                    />
+                  </svg>
+                </span>
+              </h1>
 
-            {/* Supporting Description */}
-            <p className="mt-4 max-w-[560px] text-[15.5px] font-medium leading-[1.5] tracking-normal text-[#475569] sm:mt-5 sm:text-[17px]">
-              Manage vehicles, assign trips, coordinate drivers and track operations — all from one powerful platform built for Indian fleet operators.
-            </p>
+              {/* Supporting Description */}
+              <p className="mt-4 max-w-[560px] text-[15.5px] font-medium leading-[1.5] tracking-normal text-[#475569] sm:mt-5 sm:text-[17px]">
+                Manage vehicles, assign trips, coordinate drivers and track operations — all from one powerful platform built for Indian fleet operators.
+              </p>
+            </div>
 
-            {/* 5 Compact Feature Shortcut Tiles */}
-            <div className="mt-5 grid grid-cols-2 gap-2 sm:mt-6 sm:grid-cols-3 lg:grid-cols-5 lg:gap-2.5">
+            {/* 5 Compact Feature Shortcut Tiles (below CTAs on mobile, above CTAs on desktop) */}
+            <div className="order-4 grid grid-cols-2 gap-2 sm:grid-cols-3 lg:order-none lg:mt-6 lg:grid-cols-5 lg:gap-2.5">
               {FEATURE_TILES.map((tile) => {
                 const Icon = tile.icon
                 return (
                   <div
                     key={tile.label}
-                    className={`flex flex-col items-center justify-center gap-1.5 rounded-xl border px-2 py-2.5 text-center shadow-sm backdrop-blur-sm transition-all duration-200 hover:-translate-y-0.5 hover:bg-white hover:shadow-md ${tile.tileClass}`}
+                    className="flex flex-col items-center justify-center gap-1.5 px-1.5 py-1.5 text-center transition-transform duration-200 hover:-translate-y-0.5"
                   >
                     <span
-                      className={`flex h-8 w-8 shrink-0 items-center justify-center rounded-lg ${tile.iconClass}`}
+                      className={`flex h-11 w-11 shrink-0 items-center justify-center rounded-xl shadow-sm ${tile.iconClass}`}
                     >
-                      <Icon className="h-4 w-4" aria-hidden="true" />
+                      <Icon className="h-5 w-5" strokeWidth={2.4} aria-hidden="true" />
                     </span>
-                    <span className="text-[11.5px] font-semibold leading-tight text-[#102A56]">
+                    <span className="text-[12.5px] font-bold leading-tight text-[#102A56]">
                       {tile.label}
                     </span>
                   </div>
@@ -203,48 +205,50 @@ export default function HeroSection() {
               })}
             </div>
 
-            {/* Primary & Secondary CTAs */}
-            <div className="mt-6 flex flex-row items-center gap-2.5 sm:gap-3">
-              <a
-                href={siteConfig.signupUrl}
-                className="inline-flex flex-1 items-center justify-center gap-1.5 whitespace-nowrap rounded-full bg-[#2563EB] px-4 py-3 text-[14px] font-semibold text-white shadow-md shadow-blue-600/25 transition-all hover:bg-[#1D4ED8] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#2563EB] focus-visible:ring-offset-2 sm:flex-initial sm:gap-2 sm:px-6 sm:py-3.5 sm:text-[15px]"
-              >
-                <span>Start Free Trial</span>
-                <ArrowRight className="h-4 w-4 shrink-0" aria-hidden="true" />
-              </a>
-
-              <Link
-                to="/contact"
-                className="inline-flex flex-1 items-center justify-center gap-1.5 whitespace-nowrap rounded-full border border-slate-200/90 bg-white/95 px-4 py-3 text-[14px] font-semibold text-[#102A56] shadow-sm backdrop-blur-sm transition-colors hover:border-blue-300 hover:bg-white hover:text-[#2563EB] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#2563EB] focus-visible:ring-offset-2 sm:flex-initial sm:gap-2 sm:px-6 sm:py-3.5 sm:text-[15px]"
-              >
-                <Calendar className="h-4 w-4 shrink-0 text-[#2563EB]" aria-hidden="true" />
-                <span>Book a Demo</span>
-              </Link>
-            </div>
-
-            {/* Trust Indicators */}
-            <ul className="mt-4 flex flex-wrap items-center gap-x-5 gap-y-2">
-              {TRUST_INDICATORS.map((item) => (
-                <li
-                  key={item}
-                  className="flex items-center gap-1.5 text-xs font-medium text-[#102A56]/80 sm:text-[13px]"
+            {/* Primary & Secondary CTAs + Trust Indicators */}
+            <div className="order-3 lg:order-none lg:mt-6">
+              <div className="flex flex-row items-center gap-2.5 sm:gap-3">
+                <a
+                  href={siteConfig.signupUrl}
+                  className="inline-flex flex-1 items-center justify-center gap-1.5 whitespace-nowrap rounded-full bg-[#2563EB] px-4 py-3 text-[14px] font-semibold text-white shadow-md shadow-blue-600/25 transition-all hover:bg-[#1D4ED8] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#2563EB] focus-visible:ring-offset-2 sm:flex-initial sm:gap-2 sm:px-6 sm:py-3.5 sm:text-[15px]"
                 >
-                  <CheckCircle2
-                    className="h-3.5 w-3.5 shrink-0 text-[#2563EB]"
-                    aria-hidden="true"
-                  />
-                  <span>{item}</span>
-                </li>
-              ))}
-            </ul>
+                  <span>Start Free Trial</span>
+                  <ArrowRight className="h-4 w-4 shrink-0" aria-hidden="true" />
+                </a>
+
+                <Link
+                  to="/contact"
+                  className="inline-flex flex-1 items-center justify-center gap-1.5 whitespace-nowrap rounded-full border border-slate-200/90 bg-white/95 px-4 py-3 text-[14px] font-semibold text-[#102A56] shadow-sm backdrop-blur-sm transition-colors hover:border-blue-300 hover:bg-white hover:text-[#2563EB] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#2563EB] focus-visible:ring-offset-2 sm:flex-initial sm:gap-2 sm:px-6 sm:py-3.5 sm:text-[15px]"
+                >
+                  <Calendar className="h-4 w-4 shrink-0 text-[#2563EB]" aria-hidden="true" />
+                  <span>Book a Demo</span>
+                </Link>
+              </div>
+
+              {/* Trust Indicators */}
+              <ul className="mt-4 flex flex-wrap items-center gap-x-5 gap-y-2">
+                {TRUST_INDICATORS.map((item) => (
+                  <li
+                    key={item}
+                    className="flex items-center gap-1.5 text-xs font-medium text-[#102A56]/80 sm:text-[13px]"
+                  >
+                    <CheckCircle2
+                      className="h-3.5 w-3.5 shrink-0 text-[#2563EB]"
+                      aria-hidden="true"
+                    />
+                    <span>{item}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
           </motion.div>
 
-          {/* Right Column (~57% on desktop) */}
+          {/* Right Column (~61% on desktop; 2nd on mobile right below description) */}
           <motion.div
             initial={prefersReducedMotion ? false : { opacity: 0, scale: 0.98 }}
             animate={{ opacity: 1, scale: 1 }}
             transition={{ duration: 0.5, ease: "easeOut", delay: 0.08 }}
-            className="relative flex min-w-0 items-center justify-center lg:justify-end"
+            className="order-2 relative flex min-w-0 items-center justify-center lg:order-none lg:justify-end"
           >
             {/* Soft radial glow behind illustration */}
             <div
@@ -295,10 +299,11 @@ export default function HeroSection() {
                 )}
                 <div className="flex items-center gap-2 px-1.5">
                   <Icon
-                    className="h-4 w-4 shrink-0 text-[#2563EB]"
+                    className="h-4 w-4 shrink-0 text-[#2563EB] sm:h-[18px] sm:w-[18px]"
+                    strokeWidth={2.4}
                     aria-hidden="true"
                   />
-                  <span className="whitespace-nowrap text-xs font-semibold text-[#102A56] sm:text-[13px]">
+                  <span className="whitespace-nowrap text-xs font-bold text-[#102A56] sm:text-[13.5px]">
                     {item.label}
                   </span>
                 </div>
