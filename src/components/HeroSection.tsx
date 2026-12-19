@@ -153,34 +153,34 @@ export default function HeroSection() {
             <div className="order-1 lg:order-none">
 
 
-              {/* Main Heading */}
-              <h1 className="font-hero-heading mt-4 text-[36px] leading-[1.12] tracking-[-0.015em] text-[#102A56] sm:text-[42px] md:text-[44px] lg:text-[44px] xl:text-[50px] 2xl:text-[54px]">
-                <span className="xl:whitespace-nowrap">Your Fleet. Your Drivers.</span>
-                <br className="hidden sm:inline" /> Your Operations.
-                <br className="hidden sm:inline" />{" "}
-                <span className="relative inline-block text-[#2563EB]">
-                  All Connected.
-                  <svg
-                    className="pointer-events-none absolute -bottom-1.5 left-0 h-2.5 w-full text-[#2563EB]/85"
-                    viewBox="0 0 260 12"
-                    fill="none"
-                    preserveAspectRatio="none"
-                    aria-hidden="true"
-                  >
-                    <path
-                      d="M2 8.5C68 2.5 186 2 258 7.5"
-                      stroke="currentColor"
-                      strokeWidth="3.5"
-                      strokeLinecap="round"
-                    />
-                  </svg>
-                </span>
-              </h1>
+            {/* Main Heading */}
+            <h1 className="font-hero-heading mt-4 text-[36px] leading-[1.12] tracking-[-0.015em] text-[#102A56] sm:text-[42px] md:text-[44px] lg:text-[44px] xl:text-[50px] 2xl:text-[54px]">
+              <span className="xl:whitespace-nowrap">Your Fleet. Your Drivers.</span>
+              <br className="hidden sm:inline" /> Your Operations.
+              <br className="hidden sm:inline" />{" "}
+              <span className="relative inline-block text-[#2563EB]">
+                All Connected.
+                <svg
+                  className="pointer-events-none absolute -bottom-1.5 left-0 h-2.5 w-full text-[#2563EB]/85"
+                  viewBox="0 0 260 12"
+                  fill="none"
+                  preserveAspectRatio="none"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M2 8.5C68 2.5 186 2 258 7.5"
+                    stroke="currentColor"
+                    strokeWidth="3.5"
+                    strokeLinecap="round"
+                  />
+                </svg>
+              </span>
+            </h1>
 
-              {/* Supporting Description */}
-              <p className="mt-4 max-w-[560px] text-[15.5px] font-medium leading-[1.5] tracking-normal text-[#475569] sm:mt-5 sm:text-[17px]">
-                Manage vehicles, assign trips, coordinate drivers and track operations — all from one powerful platform built for Indian fleet operators.
-              </p>
+            {/* Supporting Description */}
+            <p className="mt-4 max-w-[560px] text-[15.5px] font-medium leading-[1.5] tracking-normal text-[#475569] sm:mt-5 sm:text-[17px]">
+              Manage vehicles, assign trips, coordinate drivers and track operations — all from one powerful platform built for Indian fleet operators.
+            </p>
             </div>
 
             {/* 5 Compact Feature Shortcut Tiles (below CTAs on mobile, above CTAs on desktop) */}
@@ -208,37 +208,37 @@ export default function HeroSection() {
             {/* Primary & Secondary CTAs + Trust Indicators */}
             <div className="order-3 lg:order-none lg:mt-6">
               <div className="flex flex-row items-center gap-2.5 sm:gap-3">
-                <a
-                  href={siteConfig.signupUrl}
-                  className="inline-flex flex-1 items-center justify-center gap-1.5 whitespace-nowrap rounded-full bg-[#2563EB] px-4 py-3 text-[14px] font-semibold text-white shadow-md shadow-blue-600/25 transition-all hover:bg-[#1D4ED8] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#2563EB] focus-visible:ring-offset-2 sm:flex-initial sm:gap-2 sm:px-6 sm:py-3.5 sm:text-[15px]"
-                >
-                  <span>Start Free Trial</span>
-                  <ArrowRight className="h-4 w-4 shrink-0" aria-hidden="true" />
-                </a>
+              <a
+                href={siteConfig.signupUrl}
+                className="inline-flex flex-1 items-center justify-center gap-1.5 whitespace-nowrap rounded-full bg-[#2563EB] px-4 py-3 text-[14px] font-semibold text-white shadow-md shadow-blue-600/25 transition-all hover:bg-[#1D4ED8] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#2563EB] focus-visible:ring-offset-2 sm:flex-initial sm:gap-2 sm:px-6 sm:py-3.5 sm:text-[15px]"
+              >
+                <span>Start Free Trial</span>
+                <ArrowRight className="h-4 w-4 shrink-0" aria-hidden="true" />
+              </a>
 
-                <Link
-                  to="/contact"
-                  className="inline-flex flex-1 items-center justify-center gap-1.5 whitespace-nowrap rounded-full border border-slate-200/90 bg-white/95 px-4 py-3 text-[14px] font-semibold text-[#102A56] shadow-sm backdrop-blur-sm transition-colors hover:border-blue-300 hover:bg-white hover:text-[#2563EB] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#2563EB] focus-visible:ring-offset-2 sm:flex-initial sm:gap-2 sm:px-6 sm:py-3.5 sm:text-[15px]"
-                >
-                  <Calendar className="h-4 w-4 shrink-0 text-[#2563EB]" aria-hidden="true" />
-                  <span>Book a Demo</span>
-                </Link>
-              </div>
+              <Link
+                to="/contact"
+                className="inline-flex flex-1 items-center justify-center gap-1.5 whitespace-nowrap rounded-full border border-slate-200/90 bg-white/95 px-4 py-3 text-[14px] font-semibold text-[#102A56] shadow-sm backdrop-blur-sm transition-colors hover:border-blue-300 hover:bg-white hover:text-[#2563EB] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#2563EB] focus-visible:ring-offset-2 sm:flex-initial sm:gap-2 sm:px-6 sm:py-3.5 sm:text-[15px]"
+              >
+                <Calendar className="h-4 w-4 shrink-0 text-[#2563EB]" aria-hidden="true" />
+                <span>Book a Demo</span>
+              </Link>
+            </div>
 
-              {/* Trust Indicators */}
-              <ul className="mt-4 flex flex-wrap items-center gap-x-5 gap-y-2">
-                {TRUST_INDICATORS.map((item) => (
-                  <li
-                    key={item}
-                    className="flex items-center gap-1.5 text-xs font-medium text-[#102A56]/80 sm:text-[13px]"
-                  >
-                    <CheckCircle2
-                      className="h-3.5 w-3.5 shrink-0 text-[#2563EB]"
-                      aria-hidden="true"
-                    />
-                    <span>{item}</span>
-                  </li>
-                ))}
+            {/* Trust Indicators */}
+            <ul className="mt-4 flex flex-wrap items-center gap-x-5 gap-y-2">
+              {TRUST_INDICATORS.map((item) => (
+                <li
+                  key={item}
+                  className="flex items-center gap-1.5 text-xs font-medium text-[#102A56]/80 sm:text-[13px]"
+                >
+                  <CheckCircle2
+                    className="h-3.5 w-3.5 shrink-0 text-[#2563EB]"
+                    aria-hidden="true"
+                  />
+                  <span>{item}</span>
+                </li>
+              ))}
               </ul>
             </div>
           </motion.div>
