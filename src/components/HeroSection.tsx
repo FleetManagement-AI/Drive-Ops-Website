@@ -262,7 +262,7 @@ export default function HeroSection() {
               className="relative z-10 w-full max-w-[960px] lg:w-[112%] lg:-mr-8 lg:max-w-none xl:w-[116%] xl:-mr-12"
             >
               <img
-                src="/images/hero/driveops-fleet-management-dashboard.png"
+                src="/images/hero/driveops-fleet-management-dashboard.webp"
                 alt="DriveOps connected fleet management ecosystem showing the web dashboard on a laptop, the DriveOps Driver mobile app, floating Trip Dispatch, Live Fleet Tracking, and WhatsApp Updates cards, and commercial fleet vehicles"
                 width={1536}
                 height={1024}
