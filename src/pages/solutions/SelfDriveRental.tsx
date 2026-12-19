@@ -140,7 +140,7 @@ export default function SelfDriveRental() {
               <p className="text-slate-600 text-sm leading-relaxed mb-4">
                 Keep vehicle compliance documents vaulted with expiry alerts. OCR is optional and off by default. Not a contracts or inspections product.
               </p>
-              <Link to="/features/fleet-compliance/" className="text-purple-600 text-sm font-semibold inline-flex items-center gap-1 hover:underline">
+              <Link to="/product/compliance/" className="text-purple-600 text-sm font-semibold inline-flex items-center gap-1 hover:underline">
                 Explore compliance vault <ArrowRight className="w-3.5 h-3.5" />
               </Link>
             </div>

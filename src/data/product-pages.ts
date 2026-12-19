@@ -36,7 +36,7 @@ const BASE_PRODUCT_PAGES: ProductPageContent[] = [
     eyebrow: "Fleet Management",
     description:
       "Maintain your fleet registry, vehicle status, and document readiness so dispatch and rentals start from accurate vehicle data.",
-    image: "/images/features/Vehicle Availability and New Reservation.webp",
+    image: "/images/features/vehicle-availability-and-new-reservation.webp",
     imageAlt: "DriveOps vehicle management software showing fleet registry and availability",
     capabilities: [
       "Fleet vehicle CRUD and catalog-backed records",
@@ -46,7 +46,7 @@ const BASE_PRODUCT_PAGES: ProductPageContent[] = [
     ],
     relatedFeatureId: "vehicle-management",
     // Distinct from primary /features/vehicle-management/ title (canonical target)
-    seoTitle: "Fleet Vehicle Registry | DriveOps",
+    seoTitle: "Vehicle Management & Fleet Registry Software | DriveOps",
     seoDescription:
       "Vehicle management software for fleets—registry, imports, issues, and document readiness with DriveOps.",
   },
@@ -68,7 +68,7 @@ const BASE_PRODUCT_PAGES: ProductPageContent[] = [
     ],
     relatedFeatureId: "driver-management",
     // Distinct from primary /features/driver-management/ title (canonical target)
-    seoTitle: "Fleet Driver Registry | DriveOps",
+    seoTitle: "Driver Management & Fleet Registry Software | DriveOps",
     seoDescription:
       "Driver management software for fleets—profiles, duty, imports, and multilingual Driver App access with DriveOps.",
   },
@@ -80,7 +80,7 @@ const BASE_PRODUCT_PAGES: ProductPageContent[] = [
     eyebrow: "Fleet Management",
     description:
       "Trip management software to create trips, allocate drivers and vehicles with availability checks, and confirm via Driver App or WhatsApp accept/reject—human-in-the-loop dispatch, not auto nearest-vehicle.",
-    image: "/images/features/Create Trip Dashboard Mockup.webp",
+    image: "/images/features/create-trip-dashboard-mockup.webp",
     imageAlt: "DriveOps trip management and dispatch workspace showing create trip and allocation",
     capabilities: [
       "Trip types: one-way, round-trip, and full-day",
@@ -110,7 +110,7 @@ const BASE_PRODUCT_PAGES: ProductPageContent[] = [
     eyebrow: "Fleet Management",
     description:
       "Live fleet tracking from Driver App GPS on the ops map, plus secure customer tracking links for active trips—no hardware telematics required.",
-    image: "/images/features/Live Fleet Tracking Dashboard.webp",
+    image: "/images/features/live-fleet-tracking-dashboard.webp",
     imageAlt: "DriveOps live fleet tracking dashboard and GPS map for active vehicles",
     capabilities: [
       "Ops live fleet map (Mapbox) from driver-app GPS",
@@ -131,7 +131,7 @@ const BASE_PRODUCT_PAGES: ProductPageContent[] = [
     eyebrow: "Fleet Management",
     description:
       "Vehicle maintenance management software to log jobs, track service history and costs, and run due scans—practical upkeep, not predictive failure AI.",
-    image: "/images/features/Vehicle Maintenance Dashboard.webp",
+    image: "/images/features/vehicle-maintenance-dashboard.webp",
     imageAlt: "DriveOps vehicle maintenance management dashboard with jobs and service history",
     capabilities: [
       "Maintenance logs and summary views",
@@ -152,7 +152,7 @@ const BASE_PRODUCT_PAGES: ProductPageContent[] = [
     eyebrow: "Fleet Management",
     description:
       "Fleet compliance management software to vault vehicle and driver documents with expiry scanning and WhatsApp alerts. OCR is optional—not always-on AI inspections.",
-    image: "/images/features/Vehicle Maintenance Dashboard.webp",
+    image: "/images/features/vehicle-maintenance-dashboard.webp",
     imageAlt: "DriveOps fleet compliance management vault for RC, insurance, and permits",
     capabilities: [
       "Central document vault for fleet records",
@@ -193,7 +193,7 @@ const BASE_PRODUCT_PAGES: ProductPageContent[] = [
     eyebrow: "Fleet Management",
     description:
       "Link customers to trips, send confirmations with tracking links, and collect WhatsApp review replies into an ops inbox—not Google Business review autopilot.",
-    image: "/images/features/Connected Taxi Tracking Journey.webp",
+    image: "/images/features/connected-taxi-tracking-journey.webp",
     imageAlt: "DriveOps customer trip confirmation and tracking journey",
     capabilities: [
       "Customer records linked to trips",
@@ -213,7 +213,7 @@ const BASE_PRODUCT_PAGES: ProductPageContent[] = [
     eyebrow: "Fleet Management",
     description:
       "Stay oriented with day-to-day operational summaries around trips, fuel, and maintenance. This is not an advanced BI, P&L, or finance analytics suite.",
-    image: "/images/hero/DriveOps Live Fleet Dashboard and app.webp",
+    image: "/images/hero/driveops-live-fleet-dashboard-and-app.webp",
     imageAlt: "DriveOps operational dashboard for day-to-day fleet visibility",
     capabilities: [
       "Operational dashboards for active fleet work",
@@ -233,7 +233,7 @@ const BASE_PRODUCT_PAGES: ProductPageContent[] = [
     eyebrow: "Operations",
     description:
       "Define daily, weekly, or monthly trip schedules and let automatic materialization create upcoming trip instances for dispatch.",
-    image: "/images/features/Five-Step Recurring Trip Workflow.webp",
+    image: "/images/features/five-step-recurring-trip-workflow.webp",
     imageAlt: "DriveOps recurring trip scheduling workflow",
     capabilities: [
       "Recurrence: daily, weekly, monthly",
@@ -253,7 +253,7 @@ const BASE_PRODUCT_PAGES: ProductPageContent[] = [
     eyebrow: "Operations",
     description:
       "Capture post-trip details from drivers and ops so completed trips stay documented for follow-up and customer communication.",
-    image: "/images/features/Fleet Trip Management Workflow Infographic.webp",
+    image: "/images/features/fleet-trip-management-workflow-infographic.webp",
     imageAlt: "DriveOps trip lifecycle including trip sheet capture",
     capabilities: [
       "Trip sheet draft and submit flows",
@@ -261,9 +261,9 @@ const BASE_PRODUCT_PAGES: ProductPageContent[] = [
       "WhatsApp trip sheet messaging where configured",
       "Offline submit is not guaranteed—connectivity matters",
     ],
-    seoTitle: "Digital Trip Sheets | DriveOps",
+    seoTitle: "Digital Trip Sheets for Taxi & Fleet Operators | DriveOps",
     seoDescription:
-      "Capture post-trip sheets from drivers and ops with DriveOps trip sheets.",
+      "Capture post-trip sheets from drivers and ops in the Driver App, submit drafts for review, and share via WhatsApp where configured.",
   },
   {
     slug: "notifications",
@@ -272,7 +272,7 @@ const BASE_PRODUCT_PAGES: ProductPageContent[] = [
     eyebrow: "Operations",
     description:
       "Keep drivers and customers informed through WhatsApp, push, email, and in-app channels for the events DriveOps actually sends. SMS is not implemented.",
-    image: "/images/features/Connected Taxi Tracking Journey.webp",
+    image: "/images/features/connected-taxi-tracking-journey.webp",
     imageAlt: "DriveOps WhatsApp and notification journey for trip operations",
     capabilities: [
       "WhatsApp assignment, confirmation, OTP, compliance, reviews",
@@ -291,7 +291,7 @@ const BASE_PRODUCT_PAGES: ProductPageContent[] = [
     eyebrow: "Operations",
     description:
       "Stay on top of unassigned trips, document expiry, and operational follow-ups that need attention.",
-    image: "/images/hero/Fleet Management Dashboard Cards review alerts.webp",
+    image: "/images/hero/fleet-management-dashboard-cards-review-alerts.webp",
     imageAlt: "DriveOps alerts and review cards for fleet operations",
     capabilities: [
       "Unassigned trip reminder automation",
@@ -334,7 +334,7 @@ const BASE_PRODUCT_PAGES: ProductPageContent[] = [
     eyebrow: "Rentals",
     description:
       "Run self-drive rental operations alongside chauffeur trips: availability, reservations, handover, return inspection fields, and manual payment recording—not a payment gateway or automated invoicing product.",
-    image: "/images/features/Five-Step Vehicle Rental Workflow.webp",
+    image: "/images/features/five-step-vehicle-rental-workflow.webp",
     imageAlt: "DriveOps five-step self-drive rental workflow",
     capabilities: [
       "Vehicle availability for rental inventory",

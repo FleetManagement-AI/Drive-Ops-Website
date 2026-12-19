@@ -110,8 +110,8 @@ export default function FleetManagementIndia() {
   return (
     <div className="min-h-screen bg-[#FBFBFA] text-foreground flex flex-col antialiased">
       <SEO
-        title="Fleet Management Software India | DriveOps"
-        description="Fleet management software for India—trips, dispatch, drivers, vehicles, live tracking, fuel, maintenance, compliance, and rentals. Built for operators including Kerala and Kochi fleets."
+        title="Fleet Management Software India for Taxi & Rental Fleets | DriveOps"
+        description="Fleet management software built for Indian operators: connect vehicles, drivers, trips, rentals, maintenance and compliance in one platform."
         keywords="fleet management software India, fleet management system, fleet operations software, fleet management software Kerala, taxi fleet software India"
         canonicalUrl="/fleet-management-software-india"
         structuredData={structuredData}

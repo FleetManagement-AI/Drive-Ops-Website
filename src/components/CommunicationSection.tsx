@@ -12,7 +12,7 @@ import { FaWhatsapp } from "react-icons/fa"
 import type { IconType } from "react-icons"
 
 const COMMUNICATION_IMAGE =
-  "/images/features/Connected Taxi Tracking Journey.webp"
+  "/images/features/connected-taxi-tracking-journey.webp"
 
 type CapabilityItem = {
   title: string

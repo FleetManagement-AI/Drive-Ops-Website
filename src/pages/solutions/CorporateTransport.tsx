@@ -8,7 +8,7 @@ const page: SolutionPageContent = {
   seoH1: "Corporate Fleet Management Software",
   description:
     "Corporate fleet management software for employee transport—recurring schedules, multi-location ops, driver duty and assignment, live fleet visibility, and trip sheets for contracted routes.",
-  image: "/images/features/Five-Step Recurring Trip Workflow.webp",
+  image: "/images/features/five-step-recurring-trip-workflow.webp",
   imageAlt: "DriveOps corporate fleet management recurring trip workflow for employee transport",
   capabilities: [
     {

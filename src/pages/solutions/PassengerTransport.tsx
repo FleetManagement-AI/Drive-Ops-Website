@@ -133,7 +133,7 @@ export default function PassengerTransport() {
               <p className="text-slate-600 text-sm leading-relaxed mb-4">
                 Allocate trips with candidate and conflict checks. Drivers accept or reject on the Driver App or WhatsApp. No nearest-vehicle auto-dispatch claim.
               </p>
-              <Link to="/features/taxi-dispatch/" className="text-blue-600 text-sm font-semibold inline-flex items-center gap-1 hover:underline">
+              <Link to="/product/trips-dispatch/" className="text-blue-600 text-sm font-semibold inline-flex items-center gap-1 hover:underline">
                 Explore taxi dispatch <ArrowRight className="w-3.5 h-3.5" />
               </Link>
             </div>
@@ -159,7 +159,7 @@ export default function PassengerTransport() {
               <p className="text-slate-600 text-sm leading-relaxed mb-4">
                 Request feedback via WhatsApp after trips and review inbound replies in the ops inbox—not Google Business autopilot.
               </p>
-              <Link to="/features/whatsapp-review-management/" className="text-blue-600 text-sm font-semibold inline-flex items-center gap-1 hover:underline">
+              <Link to="/product/reviews/" className="text-blue-600 text-sm font-semibold inline-flex items-center gap-1 hover:underline">
                 Explore review collection <ArrowRight className="w-3.5 h-3.5" />
               </Link>
             </div>

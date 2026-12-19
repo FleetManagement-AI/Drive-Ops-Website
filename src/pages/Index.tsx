@@ -8,8 +8,9 @@ import FleetConsoleSection from "@/components/FleetConsoleSection"
 import HowDriveOpsWorksFlow from "@/components/HowDriveOpsWorksFlow"
 import ProductShowcaseSection from "@/components/ProductShowcaseSection"
 import FleetCareTeaserSection from "@/components/FleetCareTeaserSection"
+import FinanceExpensesSection from "@/components/FinanceExpensesSection"
+import RentalsSection from "@/components/RentalsSection"
 import PricingTeaserSection from "@/components/PricingTeaserSection"
-import CTASection from "@/components/CTASection"
 import Footer from "@/components/Footer"
 import SEO from "@/components/SEO"
 import { siteConfig } from "@/config/site"
@@ -90,11 +91,11 @@ const homepageStructuredData = {
 const Index = () => (
   <div className="min-h-screen bg-background text-foreground antialiased selection:bg-blue-100 selection:text-blue-900">
     <SEO
-      title="DriveOps | Fleet Management Software for Indian Operators"
-      description="DriveOps fleet management software—trip dispatch, Driver App, live tracking, compliance, fuel, maintenance, WhatsApp ops, and self-drive rentals for taxi, corporate, and rental fleets in India."
+      title="DriveOps | Fleet Management Software for Taxi & Rental Fleets in India"
+      description="Dispatch trips, run the Driver App, track vehicles live and manage compliance, fuel and maintenance in one platform for Indian fleets. 30-day free trial."
       keywords="fleet management software, trip management software, driver app, live fleet tracking, fleet compliance software, taxi management software India"
       canonicalUrl="/"
-      ogImage="/images/hero/DriveOps Live Fleet Management Dashboard.webp"
+      ogImage="/images/hero/driveops-live-fleet-management-dashboard.webp"
       structuredData={{ "@context": "https://schema.org", "@graph": [...homepageStructuredData["@graph"], { "@type": "FAQPage", mainEntity: priorityHomepageFaqs.map(faq => ({ "@type": "Question", name: faq.q, acceptedAnswer: { "@type": "Answer", text: faq.a } })) }] }}
     />
     <Navbar />
@@ -106,9 +107,10 @@ const Index = () => (
       <HowDriveOpsWorksFlow />
       <ProductShowcaseSection />
       <FleetCareTeaserSection />
+      <FinanceExpensesSection />
+      <RentalsSection />
       <ReviewManagementTeaser />
       <PricingTeaserSection />
-      <CTASection />
     </main>
     <Footer />
   </div>

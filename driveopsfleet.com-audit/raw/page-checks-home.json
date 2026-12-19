@@ -1,0 +1,119 @@
+{
+  "url": "https://driveopsfleet.com/",
+  "source": "file",
+  "status_code": null,
+  "headers_available": false,
+  "facts": {
+    "title": "DriveOps | Fleet Management Software for Indian Operators",
+    "title_length": 57,
+    "title_count": 1,
+    "meta_description": "DriveOps fleet management software\u2014trip dispatch, Driver App, live tracking, compliance, fuel, maintenance, WhatsApp ops, and self-drive rentals for taxi, corporate, and rental fleets in India.",
+    "meta_description_length": 193,
+    "h1": [
+      "Run your entire fleet from one place."
+    ],
+    "h1_count": 1,
+    "heading_level_skips": 0,
+    "template_heading_level_skips": 0,
+    "canonical": "https://driveopsfleet.com/",
+    "canonical_status": "self",
+    "canonical_note": null,
+    "meta_robots": "robots: index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
+    "x_robots_tag": null,
+    "x_robots_other_agents": [],
+    "hreflang_count": 0,
+    "lang": "en-IN",
+    "has_doctype": true,
+    "meta_charset": "utf-8",
+    "header_charset": null,
+    "has_viewport": true,
+    "images": {
+      "total": 19,
+      "missing_alt": 0,
+      "empty_alt": 0,
+      "missing_dimensions": 6,
+      "first_image_lazy": false
+    },
+    "links": {
+      "total": 61,
+      "without_text": 0,
+      "generic_anchor": 0,
+      "http_on_https": 0
+    },
+    "mixed_content": 0,
+    "url": {
+      "length": 26,
+      "query_params": []
+    },
+    "html_bytes": 129373,
+    "dom": {
+      "nodes": 910,
+      "max_depth": 15,
+      "max_children": 39,
+      "widest_element": "head"
+    },
+    "open_graph": {
+      "og:type": "website",
+      "og:url": "https://driveopsfleet.com/",
+      "og:site_name": "DriveOps",
+      "og:title": "DriveOps | Fleet Management Software for Indian Operators",
+      "og:description": "DriveOps fleet management software\u2014trip dispatch, Driver App, live tracking, compliance, fuel, maintenance, WhatsApp ops, and self-drive rentals for taxi, corporate, and rental fleets in India.",
+      "og:image": "https://driveopsfleet.com/images/hero/DriveOps Live Fleet Management Dashboard.webp",
+      "og:locale": "en_IN"
+    },
+    "jsonld_blocks": 1,
+    "jsonld_invalid": 0,
+    "word_count": 718,
+    "words_measured": true,
+    "title_relevance": 1.0,
+    "description_relevance": 0.91
+  },
+  "findings": [
+    {
+      "id": "meta-description-too-long",
+      "severity": "Medium",
+      "message": "The meta description is longer than 160 characters and may be truncated in results. This is a display heuristic, not a published search engine limit.",
+      "evidence": "193 characters: DriveOps fleet management software\u2014trip dispatch, Driver App, live tracking, compliance, fuel, maintenance, WhatsApp ops, and self-drive rentals for taxi, corporate, and rental flee..."
+    },
+    {
+      "id": "images-missing-dimensions",
+      "severity": "Medium",
+      "message": "Some images have no width and height attributes, which lets the layout shift while they load.",
+      "evidence": "6 of 19 images: /images/Modern Fleet Management Hero Scene.webp, /images/Modern Fleet Management Hero Scene.webp, /images/solutions/Smart Taxi Fleet, Airport Transfers and..., /images/solutions/Ker...",
+      "count": 6
+    }
+  ],
+  "not_checked": [
+    {
+      "id": "noindex-header",
+      "reason": "no response headers were supplied"
+    },
+    {
+      "id": "charset-mismatch",
+      "reason": "no response headers were supplied"
+    }
+  ],
+  "thresholds": {
+    "title_min_chars": 30,
+    "title_max_chars": 60,
+    "meta_description_min_chars": 120,
+    "meta_description_max_chars": 160,
+    "url_max_chars": 100,
+    "html_max_bytes": 2000000,
+    "thin_content_min_words": 200,
+    "dom_max_depth": 32,
+    "dom_max_children": 60,
+    "title_relevance_min": 0.3,
+    "description_relevance_min": 0.2,
+    "relevance_min_words": 50,
+    "evidence_max_chars": 200
+  },
+  "summary": {
+    "Critical": 0,
+    "High": 0,
+    "Medium": 2,
+    "Low": 0,
+    "total": 2,
+    "checks_run": 45
+  }
+}

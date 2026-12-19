@@ -14,7 +14,7 @@ import {
 import type { LucideIcon } from "lucide-react"
 
 const FINANCIAL_DASHBOARD_IMAGE =
-  "/images/features/DriveOps Fleet Financial Dashboard.webp"
+  "/images/features/driveops-fleet-financial-dashboard.webp"
 
 type BenefitItem = {
   number: string

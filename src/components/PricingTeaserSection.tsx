@@ -1,7 +1,23 @@
-import { useEffect, useState } from "react"
+import { useEffect, useMemo, useState } from "react"
 import { Link } from "react-router-dom"
-import { ArrowRight, Check, Star } from "lucide-react"
+import {
+  ArrowRight,
+  Building2,
+  Car,
+  Check,
+  KeyRound,
+  Layers,
+  MessageSquare,
+  Route,
+  ShieldCheck,
+  Smartphone,
+  Sparkles,
+  Wallet,
+  Wrench,
+  Zap,
+} from "lucide-react"
 import { siteConfig } from "@/config/site"
+import { FaWhatsapp } from "react-icons/fa"
 
 interface ApiPlanLimit {
   maxVehicles: number
@@ -21,13 +37,14 @@ interface ApiPlan {
 
 const SIGNUP_URL = siteConfig.signupUrl
 
-const FALLBACK: ApiPlan[] = [
+const FALLBACK_PLANS: ApiPlan[] = [
   {
     id: "f1a65a31-f78b-40ea-af10-63b649f33b50",
     name: "Free",
     price: "0.00",
     billingCycle: "monthly",
     trialPeriodDays: 30,
+    isActive: true,
     limits: { maxVehicles: 10, maxDrivers: 10, maxUsers: null },
   },
   {
@@ -36,6 +53,7 @@ const FALLBACK: ApiPlan[] = [
     price: "999.00",
     billingCycle: "monthly",
     trialPeriodDays: 0,
+    isActive: true,
     limits: { maxVehicles: 10, maxDrivers: 10, maxUsers: null },
   },
   {
@@ -44,6 +62,7 @@ const FALLBACK: ApiPlan[] = [
     price: "2499.00",
     billingCycle: "monthly",
     trialPeriodDays: 0,
+    isActive: true,
     limits: { maxVehicles: 30, maxDrivers: 30, maxUsers: null },
   },
   {
@@ -52,38 +71,72 @@ const FALLBACK: ApiPlan[] = [
     price: "5999.00",
     billingCycle: "monthly",
     trialPeriodDays: 0,
+    isActive: true,
     limits: { maxVehicles: 1000, maxDrivers: 1000, maxUsers: null },
   },
 ]
 
-function formatPrice(priceStr: string) {
+const SHARED_CAPABILITIES = [
+  { label: "Fleet Management", icon: Car },
+  { label: "Trips & Dispatch", icon: Route },
+  { label: "Driver App", icon: Smartphone },
+  { label: "WhatsApp Operations", icon: FaWhatsapp },
+  { label: "Rental Management", icon: KeyRound },
+  { label: "Finance & Expenses", icon: Wallet },
+  { label: "Maintenance & Compliance", icon: Wrench },
+] as const
+
+function formatPrice(priceStr: string): string {
   const n = parseFloat(priceStr)
-  if (n === 0) return "₹0"
+  if (Number.isNaN(n) || n === 0) return "₹0"
   return `₹${n.toLocaleString("en-IN")}`
 }
 
-function formatLimit(value: number, singular: string, plural: string) {
-  if (value >= 1000) return `Unlimited ${plural}`
-  return `Up to ${value} ${value === 1 ? singular : plural}`
+function getVehicleCountDisplay(maxVehicles: number): {
+  value: string
+  label: string
+} {
+  if (maxVehicles >= 1000) {
+    return { value: "Unlimited", label: "VEHICLES INCLUDED" }
+  }
+  return {
+    value: String(maxVehicles),
+    label: maxVehicles === 1 ? "VEHICLE INCLUDED" : "VEHICLES INCLUDED",
+  }
 }
 
-function billingSuffix(cycle: string) {
-  const c = cycle.toLowerCase()
-  if (c.startsWith("month")) return "/mo"
-  if (c.startsWith("year") || c.startsWith("annual")) return "/yr"
-  return `/${c}`
+function getCtaLabel(name: string): string {
+  switch (name.toLowerCase()) {
+    case "free":
+      return "Start Free"
+    case "basic":
+      return "Choose Basic"
+    case "professional":
+      return "Choose Professional"
+    case "enterprise":
+      return "Contact Sales"
+    default:
+      return `Choose ${name}`
+  }
 }
 
-function isPopular(name: string) {
-  return name.toLowerCase() === "professional"
-}
-
-function isFree(name: string) {
-  return name.toLowerCase() === "free"
+function getPlanIcon(name: string) {
+  switch (name.toLowerCase()) {
+    case "free":
+      return Sparkles
+    case "basic":
+      return ShieldCheck
+    case "professional":
+      return Zap
+    case "enterprise":
+      return Building2
+    default:
+      return Layers
+  }
 }
 
 export default function PricingTeaserSection() {
-  const [plans, setPlans] = useState<ApiPlan[]>(FALLBACK)
+  const [plans, setPlans] = useState<ApiPlan[]>(FALLBACK_PLANS)
 
   useEffect(() => {
     let cancelled = false
@@ -93,10 +146,15 @@ export default function PricingTeaserSection() {
         if (!res.ok) return
         const json = await res.json()
         if (!cancelled && Array.isArray(json?.data) && json.data.length > 0) {
-          setPlans(json.data)
+          const activePlans = json.data.filter(
+            (p: ApiPlan) => p.isActive !== false
+          )
+          if (activePlans.length > 0) {
+            setPlans(activePlans)
+          }
         }
       } catch {
-        /* keep fallback */
+        /* keep fallback plans */
       }
     }
     void load()
@@ -105,113 +163,204 @@ export default function PricingTeaserSection() {
     }
   }, [])
 
+  const monthlyPlans = useMemo(() => {
+    const monthly = plans.filter((p) =>
+      p.billingCycle.toLowerCase().startsWith("month")
+    )
+    return (monthly.length > 0 ? monthly : plans).slice(0, 4)
+  }, [plans])
+
+  const freePlanWithTrial = useMemo(
+    () =>
+      monthlyPlans.find(
+        (p) =>
+          p.name.toLowerCase() === "free" &&
+          typeof p.trialPeriodDays === "number" &&
+          p.trialPeriodDays > 0
+      ),
+    [monthlyPlans]
+  )
+
   return (
     <section
       id="pricing"
-      className="relative border-b border-slate-200/70 bg-[#F8FAFC] py-14 sm:py-16 lg:py-20"
-      aria-label="Pricing preview"
+      aria-label="Pricing"
+      className="relative overflow-hidden border-b border-slate-200/70 bg-gradient-to-b from-[#F3F8FF] to-white py-14 sm:py-16 lg:py-20"
     >
-      <div className="mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8">
-        <div className="mx-auto mb-8 max-w-2xl text-center sm:mb-10">
-          <p className="mb-3 text-xs font-bold uppercase tracking-widest text-blue-600">
-            Pricing
+      {/* Soft decorative background shape */}
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute -top-28 left-1/2 h-72 w-[760px] -translate-x-1/2 rounded-full bg-[#2563EB]/[0.05] blur-3xl"
+      />
+
+      <div className="relative mx-auto w-full max-w-[1400px] px-4 sm:px-6 lg:px-10">
+        {/* Section Heading */}
+        <div className="mx-auto max-w-2xl text-center">
+          <p className="text-xs font-bold uppercase tracking-[0.14em] text-[#2563EB]">
+            PRICING
           </p>
-          <h2 className="font-heading text-2xl font-bold tracking-tight text-slate-900 sm:text-3xl lg:text-[2rem] lg:leading-tight">
-            Simple plans for growing fleets.
+
+          <h2 className="font-manrope mt-3 text-3xl font-extrabold tracking-tight text-[#102A56] sm:text-4xl lg:text-[2.65rem] lg:leading-[1.12]">
+            Pricing that{" "}
+            <span className="text-[#2563EB]">grows with your fleet</span>.
           </h2>
+
+          <p className="mx-auto mt-3.5 max-w-xl text-sm leading-relaxed text-slate-600 sm:text-base">
+            One complete platform for every plan. Choose the vehicle capacity
+            that matches your business.
+          </p>
         </div>
 
-        <div className="mx-auto grid max-w-5xl gap-4 sm:grid-cols-2 lg:grid-cols-4 lg:gap-5">
-          {plans.slice(0, 4).map((plan) => {
-            const popular = isPopular(plan.name)
-            const free = isFree(plan.name)
-            const limits = [
-              formatLimit(plan.limits.maxVehicles, "vehicle", "vehicles"),
-              formatLimit(plan.limits.maxDrivers, "driver", "drivers"),
-            ]
+        {/* 4 Pricing Cards: 1 col mobile, 2 cols tablet, 4 cols desktop */}
+        <div className="mt-9 grid grid-cols-1 gap-4 sm:mt-11 sm:grid-cols-2 sm:gap-5 lg:grid-cols-4 lg:gap-6">
+          {monthlyPlans.map((plan) => {
+            const key = plan.name.toLowerCase()
+            const isFree = key === "free"
+            const isProfessional = key === "professional"
+            const isEnterprise = key === "enterprise"
+
+            const vehicle = getVehicleCountDisplay(plan.limits.maxVehicles)
+            const ctaLabel = getCtaLabel(plan.name)
+            const Icon = getPlanIcon(plan.name)
+            const hasTrial =
+              typeof plan.trialPeriodDays === "number" &&
+              plan.trialPeriodDays > 0
+
+            const cardClasses = isProfessional
+              ? "border border-[#2563EB] bg-white shadow-[0_10px_30px_-10px_rgba(37,99,235,0.22)]"
+              : "border border-slate-200/85 bg-white shadow-[0_2px_10px_-4px_rgba(16,42,86,0.06)] hover:border-blue-200"
+
+            const ctaClasses = isProfessional
+              ? "bg-[#2563EB] text-white shadow-sm hover:bg-blue-700"
+              : isFree
+                ? "bg-[#102A56] text-white hover:bg-[#102A56]/90"
+                : "border border-slate-300 bg-white text-[#102A56] hover:border-[#2563EB] hover:text-[#2563EB]"
 
             return (
               <article
                 key={plan.id}
-                className={`relative flex flex-col rounded-2xl border bg-white p-5 shadow-[0_1px_3px_rgba(15,23,42,0.04)] transition-colors sm:p-6 ${
-                  popular
-                    ? "border-blue-300 ring-1 ring-blue-200"
-                    : "border-slate-200/80 hover:border-blue-200"
-                }`}
+                className={`relative flex h-full flex-col rounded-2xl p-5 transition-colors duration-200 sm:p-6 ${cardClasses}`}
               >
-                {popular && (
-                  <span className="absolute -top-2.5 left-1/2 inline-flex -translate-x-1/2 items-center gap-1 rounded-full bg-blue-600 px-2.5 py-0.5 text-[10px] font-bold uppercase tracking-wide text-white">
-                    <Star className="h-3 w-3 fill-current" aria-hidden="true" />
-                    Most popular
+                {isProfessional && (
+                  <span className="absolute -top-2.5 right-5 rounded-full bg-[#2563EB] px-3 py-0.5 text-[10px] font-bold uppercase tracking-wider text-white shadow-sm">
+                    MOST POPULAR
                   </span>
                 )}
 
-                <p className="text-sm font-semibold text-slate-900 sm:text-[15px]">
-                  {plan.name}
-                </p>
+                {/* Plan Icon & Name */}
+                <div className="flex items-center gap-2.5">
+                  <span
+                    className={`inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-lg ${isProfessional
+                        ? "bg-[#2563EB] text-white"
+                        : "bg-[#EFF6FF] text-[#2563EB]"
+                      }`}
+                  >
+                    <Icon className="h-4 w-4" aria-hidden="true" />
+                  </span>
+                  <h3 className="font-manrope text-base font-bold text-[#102A56] sm:text-lg">
+                    {plan.name}
+                  </h3>
+                </div>
 
-                <p className="mt-3 text-3xl font-bold tracking-tight text-slate-900">
-                  {formatPrice(plan.price)}
+                {/* Price */}
+                <div className="mt-5 flex items-baseline gap-1.5">
+                  <span className="font-manrope text-3xl font-extrabold tracking-tight text-[#102A56] sm:text-[2.15rem]">
+                    {formatPrice(plan.price)}
+                  </span>
                   <span className="text-sm font-medium text-slate-500">
-                    {billingSuffix(plan.billingCycle)}
+                    / month
                   </span>
-                </p>
+                </div>
 
-                {typeof plan.trialPeriodDays === "number" && plan.trialPeriodDays > 0 && (
-                  <p className="mt-2 text-xs font-medium text-blue-600">
-                    {plan.trialPeriodDays}-day free trial
+                {/* Prominent Typographic Vehicle Limit (no nested box) */}
+                <div className="mt-5 border-t border-slate-100 pt-4">
+                  <p className="font-manrope text-2xl font-extrabold leading-none tracking-tight text-[#2563EB] sm:text-[1.75rem]">
+                    {vehicle.value}
                   </p>
-                )}
+                  <span className="mt-1.5 inline-block rounded-full bg-[#EFF6FF] px-2.5 py-0.5 text-[10px] font-bold uppercase tracking-[0.12em] text-[#102A56]">
+                    {vehicle.label}
+                  </span>
+                </div>
 
-                <ul className="mt-5 flex-1 space-y-2.5">
-                  {limits.map((item) => (
-                    <li
-                      key={item}
-                      className="flex items-start gap-2 text-xs leading-snug text-slate-600 sm:text-[13px]"
+                {/* Compact Equal-Feature Indicator */}
+                <div className="mt-4 space-y-1.5">
+                  <div className="flex items-center gap-2 text-sm font-medium text-slate-700">
+                    <Check
+                      className="h-4 w-4 shrink-0 text-[#2563EB]"
+                      strokeWidth={2.5}
+                      aria-hidden="true"
+                    />
+                    <span>All features included</span>
+                  </div>
+
+                  {hasTrial && (
+                    <p className="pl-6 text-xs font-medium text-[#2563EB]">
+                      Includes {plan.trialPeriodDays}-day free trial
+                    </p>
+                  )}
+                </div>
+
+                {/* CTA Button anchored at bottom */}
+                <div className="mt-auto pt-6">
+                  {isEnterprise ? (
+                    <Link
+                      to="/contact/"
+                      className={`inline-flex min-h-[42px] w-full items-center justify-center gap-1.5 rounded-xl px-4 py-2.5 text-sm font-semibold transition-colors ${ctaClasses}`}
                     >
-                      <span className="mt-0.5 inline-flex h-4 w-4 shrink-0 items-center justify-center rounded-full bg-blue-50 text-blue-600">
-                        <Check className="h-2.5 w-2.5" strokeWidth={3} aria-hidden="true" />
-                      </span>
-                      {item}
-                    </li>
-                  ))}
-                </ul>
-
-                {free ? (
-                  <a
-                    href={SIGNUP_URL}
-                    className="mt-6 inline-flex w-full items-center justify-center gap-1.5 rounded-xl bg-blue-600 px-4 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-blue-500"
-                  >
-                    Start free
-                    <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
-                  </a>
-                ) : (
-                  <Link
-                    to="/pricing/"
-                    className={`mt-6 inline-flex w-full items-center justify-center gap-1.5 rounded-xl px-4 py-2.5 text-sm font-semibold transition-colors ${
-                      popular
-                        ? "bg-blue-600 text-white hover:bg-blue-500"
-                        : "border border-slate-200 bg-white text-slate-700 hover:border-blue-300 hover:text-blue-600"
-                    }`}
-                  >
-                    View plan
-                    <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
-                  </Link>
-                )}
+                      <span>{ctaLabel}</span>
+                      <ArrowRight className="h-4 w-4" aria-hidden="true" />
+                    </Link>
+                  ) : (
+                    <a
+                      href={SIGNUP_URL}
+                      className={`inline-flex min-h-[42px] w-full items-center justify-center gap-1.5 rounded-xl px-4 py-2.5 text-sm font-semibold transition-colors ${ctaClasses}`}
+                    >
+                      <span>{ctaLabel}</span>
+                      <ArrowRight className="h-4 w-4" aria-hidden="true" />
+                    </a>
+                  )}
+                </div>
               </article>
             )
           })}
         </div>
 
-        <div className="mt-8 flex justify-center">
-          <Link
-            to="/pricing/"
-            className="inline-flex items-center gap-2 text-sm font-semibold text-blue-600 hover:text-blue-700"
-          >
-            View Pricing
-            <ArrowRight className="h-4 w-4" aria-hidden="true" />
-          </Link>
+        {/* Shared Features Strip */}
+        <div className="mt-8 rounded-2xl bg-[#EFF6FF]/75 px-5 py-5 sm:mt-10 sm:px-8 sm:py-6">
+          <div className="text-center">
+            <h3 className="font-manrope text-base font-bold text-[#102A56] sm:text-lg">
+              Everything included. In every plan.
+            </h3>
+            <p className="mt-1 text-xs text-slate-600 sm:text-sm">
+              The complete DriveOps platform is available across all plans.
+              Only your vehicle capacity changes.
+            </p>
+          </div>
+
+          <ul className="mt-4 flex flex-wrap items-center justify-center gap-x-6 gap-y-2.5 sm:mt-5">
+            {SHARED_CAPABILITIES.map(({ label, icon: CapIcon }) => (
+              <li
+                key={label}
+                className="flex items-center gap-1.5 text-xs font-medium text-[#102A56] sm:text-[13px]"
+              >
+                <CapIcon
+                  className="h-3.5 w-3.5 shrink-0 text-[#2563EB]"
+                  aria-hidden="true"
+                />
+                <span>{label}</span>
+              </li>
+            ))}
+          </ul>
         </div>
+
+        {/* Trial & Billing Clarity Footer */}
+        <p className="mx-auto mt-5 max-w-3xl text-center text-xs leading-relaxed text-slate-500">
+          {freePlanWithTrial
+            ? `The Free plan includes a ${freePlanWithTrial.trialPeriodDays}-day free trial. Paid plans begin directly on subscription.`
+            : "Paid plans begin directly on subscription."}{" "}
+          Prices in INR (GST applicable). Third-party service charges (such as
+          WhatsApp messaging fees) may apply separately.
+        </p>
       </div>
     </section>
   )

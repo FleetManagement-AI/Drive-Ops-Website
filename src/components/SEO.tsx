@@ -22,17 +22,70 @@ export default function SEO({ title, description, canonicalUrl = "/", ogImage, o
   const image = imagePath.startsWith("http") ? imagePath : `${siteUrl}${imagePath.startsWith("/") ? "" : "/"}${imagePath}`
   const parts = path.split("/").filter(Boolean)
   const graph = Array.isArray(structuredData) ? structuredData : structuredData?.["@graph"] || (structuredData ? [structuredData] : [])
-  const additional = (graph as Record<string, unknown>[]).filter(node => !["WebSite", "Organization", "SoftwareApplication", "BreadcrumbList", "WebPage"].includes(node["@type"] as string))
+  const graphNodes = graph as Record<string, unknown>[]
+  const customSoftware = graphNodes.find(node => node["@type"] === "SoftwareApplication")
+  const additional = graphNodes.filter(node => !["WebSite", "Organization", "SoftwareApplication", "BreadcrumbList", "WebPage"].includes(node["@type"] as string))
+  const breadcrumbParentMap: Record<string, string> = {
+    features: `${siteUrl}/product/`,
+    solutions: `${siteUrl}/fleet-management-software-india/`,
+  }
+  const breadcrumbItems = [
+    { "@type": "ListItem", position: 1, name: "Home", item: `${siteUrl}/` },
+    ...parts.map((part, i) => {
+      const isLast = i === parts.length - 1
+      const defaultItem = `${siteUrl}/${parts.slice(0, i + 1).join("/")}/`
+      return {
+        "@type": "ListItem",
+        position: i + 2,
+        name: isLast ? title.split(" | ")[0] : part.charAt(0).toUpperCase() + part.slice(1),
+        item: !isLast && breadcrumbParentMap[part] ? breadcrumbParentMap[part] : defaultItem,
+      }
+    }),
+  ]
   const schema = {
     "@context": "https://schema.org",
     "@graph": [
-      { "@type": "Organization", "@id": `${siteUrl}/#organization`, name: siteConfig.name, url: `${siteUrl}/`, logo: `${siteUrl}/logo/driveops-logo-blue-edited.png`, sameAs: [siteConfig.social.instagram, siteConfig.social.facebook], contactPoint: { "@type": "ContactPoint", telephone: siteConfig.contact.telephone, email: siteConfig.contact.email, contactType: "sales", areaServed: "IN" } },
+      {
+        "@type": "Organization",
+        "@id": `${siteUrl}/#organization`,
+        name: siteConfig.name,
+        url: `${siteUrl}/`,
+        logo: `${siteUrl}/logo/driveops-logo-blue-edited.png`,
+        sameAs: [siteConfig.social.instagram, siteConfig.social.facebook],
+        address: {
+          "@type": "PostalAddress",
+          addressLocality: siteConfig.contact.address.addressLocality,
+          addressRegion: siteConfig.contact.address.addressRegion,
+          addressCountry: siteConfig.contact.address.addressCountry,
+        },
+        contactPoint: {
+          "@type": "ContactPoint",
+          telephone: siteConfig.contact.telephone,
+          email: siteConfig.contact.email,
+          contactType: "sales",
+          areaServed: "IN",
+          availableLanguage: ["en", "ml", "hi"],
+        },
+      },
       { "@type": "WebSite", "@id": `${siteUrl}/#website`, name: siteConfig.name, url: `${siteUrl}/`, publisher: { "@id": `${siteUrl}/#organization` }, inLanguage: "en-IN" },
-      { "@type": "SoftwareApplication", "@id": `${siteUrl}/#software`, name: siteConfig.name, url: `${siteUrl}/`, applicationCategory: "BusinessApplication", operatingSystem: "Web, Android", featureList: ["Trip dispatch", "Driver App", "Live fleet tracking", "Fleet compliance document management", "Fuel logs", "WhatsApp customer review collection", "Maintenance records", "Self-drive rentals"], description: siteConfig.description, provider: { "@id": `${siteUrl}/#organization` } },
-      { "@type": "BreadcrumbList", "@id": `${canonical}#breadcrumb`, itemListElement: [
-        { "@type": "ListItem", position: 1, name: "Home", item: `${siteUrl}/` },
-        ...parts.map((part, i) => ({ "@type": "ListItem", position: i + 2, name: i === parts.length - 1 ? title.split(" | ")[0] : part.charAt(0).toUpperCase() + part.slice(1), item: `${siteUrl}/${parts.slice(0, i + 1).join("/")}/` })),
-      ].filter(item => item.item !== `${siteUrl}/features/` && item.item !== `${siteUrl}/solutions/`).map((item, i) => ({ ...item, position: i + 1 })) },
+      {
+        "@type": "SoftwareApplication",
+        "@id": `${siteUrl}/#software`,
+        name: (customSoftware?.name as string) || siteConfig.name,
+        url: canonical,
+        applicationCategory: "BusinessApplication",
+        operatingSystem: (customSoftware?.operatingSystem as string) || "Web, Android",
+        offers: [
+          { "@type": "Offer", name: "Free (30-day trial)", price: "0", priceCurrency: "INR", url: `${siteUrl}/pricing/`, priceSpecification: { "@type": "UnitPriceSpecification", price: "0", priceCurrency: "INR", billingDuration: 1, unitCode: "MON" } },
+          { "@type": "Offer", name: "Basic", price: "999", priceCurrency: "INR", url: `${siteUrl}/pricing/`, priceSpecification: { "@type": "UnitPriceSpecification", price: "999", priceCurrency: "INR", billingDuration: 1, unitCode: "MON" } },
+          { "@type": "Offer", name: "Professional", price: "2499", priceCurrency: "INR", url: `${siteUrl}/pricing/`, priceSpecification: { "@type": "UnitPriceSpecification", price: "2499", priceCurrency: "INR", billingDuration: 1, unitCode: "MON" } },
+          { "@type": "Offer", name: "Enterprise", price: "5999", priceCurrency: "INR", url: `${siteUrl}/pricing/`, priceSpecification: { "@type": "UnitPriceSpecification", price: "5999", priceCurrency: "INR", billingDuration: 1, unitCode: "MON" } },
+        ],
+        featureList: ["Trip dispatch", "Driver App", "Live fleet tracking", "Fleet compliance document management", "Fuel logs", "WhatsApp customer review collection", "Maintenance records", "Self-drive rentals"],
+        description: (customSoftware?.description as string) || siteConfig.description,
+        provider: { "@id": `${siteUrl}/#organization` },
+      },
+      { "@type": "BreadcrumbList", "@id": `${canonical}#breadcrumb`, itemListElement: breadcrumbItems },
       { "@type": "WebPage", "@id": `${canonical}#webpage`, url: canonical, name: title, description, inLanguage: "en-IN", isPartOf: { "@id": `${siteUrl}/#website` }, about: { "@id": `${siteUrl}/#software` }, breadcrumb: { "@id": `${canonical}#breadcrumb` } },
       ...additional,
     ],

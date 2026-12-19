@@ -15,9 +15,16 @@ export const legacyRoutes: Record<string, string> = {
   // Existing aliases
   "/solutions/passenger-transport/": "/solutions/taxi-cab-fleets/",
   "/solutions/self-drive-rental/": "/solutions/self-drive-rentals/",
-  "/features/customer-review-collection/": "/features/whatsapp-review-management/",
+  "/features/customer-review-collection/": "/product/reviews/",
   "/privacy/": "/privacy-policy/",
   "/terms/": "/terms-and-conditions/",
+  // Consolidated duplicate URL pairs (301)
+  "/solutions/fleet-management/": "/fleet-management-software-india/",
+  "/product/vehicles/": "/features/vehicle-management/",
+  "/product/drivers/": "/features/driver-management/",
+  "/features/taxi-dispatch/": "/product/trips-dispatch/",
+  "/features/fleet-compliance/": "/product/compliance/",
+  "/features/whatsapp-review-management/": "/product/reviews/",
   // Tier 1 short SEO URLs
   "/fleet-management-software/": "/fleet-management-software-india/",
   "/vehicle-management/": "/features/vehicle-management/",
@@ -53,13 +60,7 @@ export const legacyRoutes: Record<string, string> = {
  */
 export const canonicalOverrides: Record<string, string> = {
   "/features/fleet-management/": "/fleet-management-software-india/",
-  "/solutions/fleet-management/": "/fleet-management-software-india/",
-  "/product/vehicles/": "/features/vehicle-management/",
-  "/product/drivers/": "/features/driver-management/",
-  "/features/taxi-dispatch/": "/product/trips-dispatch/",
-  "/features/fleet-compliance/": "/product/compliance/",
   "/features/fleet-expenses/": "/product/fuel/",
-  "/features/whatsapp-review-management/": "/product/reviews/",
   "/features/fleet-tracking/": "/product/live-fleet/",
   "/features/gps-vehicle-tracking/": "/product/live-fleet/",
   "/features/vehicle-maintenance/": "/product/maintenance/",

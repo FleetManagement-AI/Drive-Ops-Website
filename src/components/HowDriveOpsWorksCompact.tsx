@@ -14,7 +14,7 @@ import {
 import type { LucideIcon } from "lucide-react"
 
 const WORKFLOW_IMAGE =
-  "/images/features/Fleet Trip Management Workflow Infographic.webp"
+  "/images/features/fleet-trip-management-workflow-infographic.webp"
 
 type StepItem = {
   label: string

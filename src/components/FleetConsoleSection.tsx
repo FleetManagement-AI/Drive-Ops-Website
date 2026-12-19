@@ -108,14 +108,14 @@ export default function FleetConsoleSection() {
               </span>
             </div>
 
-            <h2 className="font-manrope mt-2.5 text-[30px] font-extrabold leading-[1.06] tracking-[-0.03em] text-[#102A56] sm:text-[36px] md:text-[34px] lg:text-[44px] xl:text-[48px]">
+            <h2 className="font-heading mt-2.5 text-[30px] font-bold leading-[1.2] tracking-[-0.015em] text-[#102A56] sm:text-[36px] md:text-[34px] lg:text-[44px] xl:text-[48px]">
               Your entire fleet.
               <span className="block bg-gradient-to-r from-[#2563EB] via-[#1D4ED8] to-[#0891B2] bg-clip-text text-transparent">
                 One powerful console.
               </span>
             </h2>
 
-            <p className="mt-2.5 max-w-[490px] text-[13.5px] font-normal leading-[1.5] text-[#475569] sm:text-[14px]">
+            <p className="mt-2.5 max-w-[490px] text-[15.5px] font-medium leading-[1.5] tracking-normal text-[#475569] sm:text-[17px]">
               Manage trips, drivers, vehicles, rentals, compliance, maintenance
               and daily operations — all in one place.
             </p>
@@ -146,10 +146,10 @@ export default function FleetConsoleSection() {
                       />
                     </div>
                     <div className="min-w-0">
-                      <h3 className="font-manrope text-[15px] font-extrabold leading-snug tracking-[-0.015em] text-[#102A56] sm:text-[16px]">
+                      <h3 className="font-heading text-[16px] font-bold leading-snug tracking-[-0.01em] text-[#102A56] sm:text-[19px]">
                         {feature.title}
                       </h3>
-                      <p className="mt-0.5 text-[12.5px] font-normal leading-[1.4] text-[#475569] sm:text-[13px]">
+                      <p className="mt-0.5 text-[14.5px] font-medium leading-[1.5] tracking-normal text-[#475569] sm:text-[15px]">
                         {feature.description}
                       </p>
                     </div>

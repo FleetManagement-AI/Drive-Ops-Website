@@ -8,7 +8,7 @@ const page: SolutionPageContent = {
   seoH1: "Taxi Management Software",
   description:
     "Taxi management software for cab fleets—create trips, allocate drivers and vehicles with conflict checks, confirm via Driver App or WhatsApp accept/reject, share tracking links, capture trip sheets, and collect WhatsApp reviews.",
-  image: "/images/features/Create Trip Dashboard Mockup.webp",
+  image: "/images/features/create-trip-dashboard-mockup.webp",
   imageAlt: "DriveOps taxi management software showing trip creation and cab fleet dispatch",
   capabilities: [
     {

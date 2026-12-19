@@ -31,11 +31,11 @@ import { siteConfig } from "@/config/site"
 const SIGNUP_URL = siteConfig.signupUrl
 
 const OLD_WAY_IMAGE =
-  "/images/features/Stressed Office Worker’s Task Overload.webp"
+  "/images/features/stressed-office-workers-task-overload.webp"
 const DRIVEOPS_IMAGE =
-  "/images/features/DriveOps Fleet Dashboard Workspace.webp"
+  "/images/features/driveops-fleet-dashboard-workspace.webp"
 const FLEET_SUNSET_IMAGE =
-  "/images/features/SUV Fleet Overlooking the Skyline at Sunset.webp"
+  "/images/features/suv-fleet-overlooking-the-skyline-at-sunset.webp"
 
 type ListIcon = LucideIcon | IconType
 

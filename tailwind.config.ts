@@ -14,14 +14,15 @@ export default {
     },
     extend: {
       fontFamily: {
-        sans: ["Inter", "ui-sans-serif", "system-ui", "sans-serif"],
-        heading: ["Inter", "ui-sans-serif", "system-ui", "sans-serif"],
+        sans: ["var(--font-sans)"],
+        heading: ["var(--font-heading)"],
       },
       fontWeight: {
-        // Keep Tailwind scale; marketing headings normalize 800/900 → 700 in base CSS
+        // Keep Tailwind scale; marketing headings normalize 800/900 → 700 in base CSS (except hero 800)
         medium: "500",
         semibold: "600",
         bold: "700",
+        extrabold: "800",
       },
       colors: {
         border: "hsl(var(--border))",

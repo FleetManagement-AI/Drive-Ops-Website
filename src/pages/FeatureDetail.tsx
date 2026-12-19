@@ -13,19 +13,19 @@ import { resolveCanonicalPath } from "@/config/routes"
 const FEATURE_PRODUCT_LINKS: Record<string, { productSlug: string; ogImage: string }> = {
   "fleet-tracking": {
     productSlug: "live-fleet",
-    ogImage: "/images/features/Live Fleet Tracking Dashboard.webp",
+    ogImage: "/images/features/live-fleet-tracking-dashboard.webp",
   },
   "gps-vehicle-tracking": {
     productSlug: "live-fleet",
-    ogImage: "/images/features/Live Fleet Tracking Dashboard.webp",
+    ogImage: "/images/features/live-fleet-tracking-dashboard.webp",
   },
   "vehicle-management": {
     productSlug: "vehicles",
-    ogImage: "/images/features/Vehicle Availability and New Reservation.webp",
+    ogImage: "/images/features/vehicle-availability-and-new-reservation.webp",
   },
   "fleet-management": {
     productSlug: "trips-dispatch",
-    ogImage: "/images/hero/DriveOps Live Fleet Management Dashboard.webp",
+    ogImage: "/images/hero/driveops-live-fleet-management-dashboard.webp",
   },
   "driver-management": {
     productSlug: "drivers",
@@ -33,11 +33,11 @@ const FEATURE_PRODUCT_LINKS: Record<string, { productSlug: string; ogImage: stri
   },
   "vehicle-maintenance": {
     productSlug: "maintenance",
-    ogImage: "/images/features/Vehicle Maintenance Dashboard.webp",
+    ogImage: "/images/features/vehicle-maintenance-dashboard.webp",
   },
   "fleet-maintenance": {
     productSlug: "maintenance",
-    ogImage: "/images/features/Vehicle Maintenance Dashboard.webp",
+    ogImage: "/images/features/vehicle-maintenance-dashboard.webp",
   },
   "fleet-expenses": {
     productSlug: "fuel",
@@ -45,27 +45,27 @@ const FEATURE_PRODUCT_LINKS: Record<string, { productSlug: string; ogImage: stri
   },
   "fleet-profitability": {
     productSlug: "analytics",
-    ogImage: "/images/hero/DriveOps Live Fleet Dashboard and app.webp",
+    ogImage: "/images/hero/driveops-live-fleet-dashboard-and-app.webp",
   },
   "fleet-analytics": {
     productSlug: "analytics",
-    ogImage: "/images/hero/DriveOps Live Fleet Dashboard and app.webp",
+    ogImage: "/images/hero/driveops-live-fleet-dashboard-and-app.webp",
   },
   "taxi-dispatch": {
     productSlug: "trips-dispatch",
-    ogImage: "/images/features/Create Trip Dashboard Mockup.webp",
+    ogImage: "/images/features/create-trip-dashboard-mockup.webp",
   },
   "whatsapp-review-management": {
     productSlug: "reviews",
-    ogImage: "/images/hero/Fleet Management Dashboard Cards review alerts.webp",
+    ogImage: "/images/hero/fleet-management-dashboard-cards-review-alerts.webp",
   },
   "customer-review-collection": {
     productSlug: "reviews",
-    ogImage: "/images/features/Connected Taxi Tracking Journey.webp",
+    ogImage: "/images/features/connected-taxi-tracking-journey.webp",
   },
   "fleet-compliance": {
     productSlug: "compliance",
-    ogImage: "/images/features/Vehicle Maintenance Dashboard.webp",
+    ogImage: "/images/features/vehicle-maintenance-dashboard.webp",
   },
 }
 

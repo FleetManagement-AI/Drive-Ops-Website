@@ -57,8 +57,8 @@ export default function GoodsTransport() {
   return (
     <div className="min-h-screen bg-[#FBFBFA] text-foreground flex flex-col antialiased">
       <SEO
-        title="Truck Fleet Management Software | DriveOps"
-        description="Goods transport and truck fleet management software—multi-stop trips, driver accept/reject, live tracking from the Driver App, fuel logs, and maintenance in DriveOps."
+        title="Truck & Goods Transport Fleet Software | DriveOps"
+        description="Manage trucks, multi-stop trips, driver accept/reject, live tracking, fuel logs and maintenance for Indian goods-transport fleets in DriveOps."
         keywords="goods transport software, truck fleet management software, logistics fleet tracking India, commercial vehicle software"
         canonicalUrl="/solutions/goods-transport"
         structuredData={structuredData}
@@ -173,7 +173,7 @@ export default function GoodsTransport() {
               <Link to="/solutions/self-drive-rentals/" className="bg-slate-800 hover:bg-slate-700 text-slate-200 px-4 py-2 rounded-lg text-sm transition-colors">
                 Self-Drive Rental →
               </Link>
-              <Link to="/solutions/fleet-management/" className="bg-slate-800 hover:bg-slate-700 text-slate-200 px-4 py-2 rounded-lg text-sm transition-colors">
+              <Link to="/fleet-management-software-india/" className="bg-slate-800 hover:bg-slate-700 text-slate-200 px-4 py-2 rounded-lg text-sm transition-colors">
                 Fleet Management Platform →
               </Link>
               <Link to="/fleet-management-software-india/" className="bg-emerald-600 hover:bg-emerald-500 text-white px-4 py-2 rounded-lg text-sm font-semibold transition-colors">

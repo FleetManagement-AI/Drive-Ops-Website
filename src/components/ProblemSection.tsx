@@ -15,9 +15,9 @@ import {
 import type { LucideIcon } from "lucide-react"
 
 const PROBLEM_IMAGE =
-  "/images/features/Overloaded Office Workflow Chaos.webp"
+  "/images/features/overloaded-office-workflow-chaos.webp"
 const SOLUTION_IMAGE =
-  "/images/features/DriveOps Fleet Management Showcase.webp"
+  "/images/features/driveops-fleet-management-showcase.webp"
 const LOGO_SRC = "/logo/driveops-logo-blue-edited.png"
 
 type ComparisonItem = {

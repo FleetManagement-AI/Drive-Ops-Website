@@ -7,7 +7,7 @@ const page: SolutionPageContent = {
   highlight: "your chauffeur fleet.",
   description:
     "Manage vehicle availability, reservations and holds, handover, return/inspection fields, and manual payment recording in the same platform as trips—without a payment gateway or automated invoicing.",
-  image: "/images/features/Five-Step Vehicle Rental Workflow.webp",
+  image: "/images/features/five-step-vehicle-rental-workflow.webp",
   imageAlt: "DriveOps self-drive rental workflow from availability to settlement",
   capabilities: [
     {

@@ -31,7 +31,7 @@ const SOLUTIONS: SolutionCard[] = [
     ],
     href: "/solutions/taxi-cab-fleets/",
     icon: Car,
-    image: "/images/solutions/Smart Taxi Fleet, Airport Transfers and Trip Dashboard.webp",
+    image: "/images/solutions/smart-taxi-fleet-airport-transfers-and-trip-dashboard.webp",
     imageAlt:
       "Taxi and cab fleet operations with airport transfers and today's trips dashboard",
   },
@@ -46,7 +46,7 @@ const SOLUTIONS: SolutionCard[] = [
     ],
     href: "/solutions/travel-tour-operators/",
     icon: Compass,
-    image: "/images/solutions/Kerala Tour Schedule Showcase.webp",
+    image: "/images/solutions/kerala-tour-schedule-showcase.webp",
     imageAlt: "Travel and tour operator scheduling showcase",
   },
   {
@@ -60,7 +60,7 @@ const SOLUTIONS: SolutionCard[] = [
     ],
     href: "/solutions/corporate-transport/",
     icon: Building2,
-    image: "/images/solutions/Employee Transport Corporate Scene.webp",
+    image: "/images/solutions/employee-transport-corporate-scene.webp",
     imageAlt: "Corporate employee transport operations scene",
   },
   {
@@ -74,7 +74,7 @@ const SOLUTIONS: SolutionCard[] = [
     ],
     href: "/solutions/self-drive-rentals/",
     icon: KeyRound,
-    image: "/images/solutions/Vehicle Booking in Paradise.webp",
+    image: "/images/solutions/vehicle-booking-in-paradise.webp",
     imageAlt: "Self-drive vehicle booking and rental operations",
   },
 ]

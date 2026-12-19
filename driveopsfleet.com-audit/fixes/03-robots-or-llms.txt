@@ -1,0 +1,31 @@
+# ===== robots.txt (keep as is; policy unchanged: all crawlers allowed) =====
+User-agent: *
+Allow: /
+
+Sitemap: https://driveopsfleet.com/sitemap.xml
+
+# ===== /llms.txt (optional; ignored by Google Search, harmless for other assistants) =====
+# DriveOps
+> Fleet management software for Indian taxi, corporate-transport, goods-transport, tour-operator and self-drive rental fleets: trip dispatch, Driver App, live tracking, compliance, fuel, maintenance, WhatsApp ops and customer reviews.
+
+## Product
+- [Platform overview](https://driveopsfleet.com/product/)
+- [Trips & dispatch](https://driveopsfleet.com/product/trips-dispatch/)
+- [Driver App](https://driveopsfleet.com/product/driver-app/)
+- [Live fleet tracking](https://driveopsfleet.com/product/live-fleet/)
+- [Compliance & document expiry](https://driveopsfleet.com/product/compliance/)
+- [Fuel logs](https://driveopsfleet.com/product/fuel/)
+- [Maintenance](https://driveopsfleet.com/product/maintenance/)
+- [Review management](https://driveopsfleet.com/product/reviews/)
+
+## Solutions
+- [Taxi & cab fleets](https://driveopsfleet.com/solutions/taxi-cab-fleets/)
+- [Corporate transport](https://driveopsfleet.com/solutions/corporate-transport/)
+- [Goods transport](https://driveopsfleet.com/solutions/goods-transport/)
+- [Self-drive rentals](https://driveopsfleet.com/solutions/self-drive-rentals/)
+- [Travel & tour operators](https://driveopsfleet.com/solutions/travel-tour-operators/)
+
+## Company
+- [Pricing](https://driveopsfleet.com/pricing/)
+- [FAQ](https://driveopsfleet.com/faq/)
+- [Contact](https://driveopsfleet.com/contact/)

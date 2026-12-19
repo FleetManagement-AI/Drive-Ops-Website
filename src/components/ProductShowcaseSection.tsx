@@ -13,12 +13,13 @@ import {
 import type { LucideIcon } from "lucide-react"
 
 const SHOWCASE_IMAGE =
-  "/images/features/Modern Driver Fleet App Interface.webp"
+  "/images/features/driver_app_features.webp"
 
 type DriverAppFeature = {
   title: string
   description: string
   icon: LucideIcon
+
   iconColorClass: string
   iconBgClass: string
 }
@@ -117,37 +118,37 @@ export default function ProductShowcaseSection() {
               </span>
             </div>
 
-            <h2 className="font-manrope mt-4 text-[30px] font-extrabold leading-[1.1] tracking-[-0.03em] text-[#102A56] sm:text-[36px] md:text-[34px] lg:text-[48px] xl:text-[52px]">
+            <h2 className="font-heading mt-4 text-[30px] font-bold leading-[1.2] tracking-[-0.015em] text-[#102A56] sm:text-[36px] md:text-[34px] lg:text-[46px] xl:text-[50px]">
               Your drivers. One app.
               <span className="block text-[#2563EB]">
                 Every trip connected.
               </span>
             </h2>
 
-            <p className="mt-5 max-w-[650px] text-[16px] font-normal leading-[1.5] text-[#475569] sm:text-[17px] lg:text-[18px]">
+            <p className="mt-5 max-w-[650px] text-[16px] font-medium leading-[1.5] tracking-normal text-[#475569] sm:text-[17px]">
               Give your drivers everything they need to manage trips, duty and
               vehicle updates on the go.
             </p>
 
-            {/* Feature list: 2-column on mobile, 3-column on desktop */}
-            <ul className="mt-7 grid grid-cols-2 gap-x-4 gap-y-5 sm:gap-x-6 sm:gap-y-6 lg:grid-cols-3 lg:gap-x-6 lg:gap-y-6 xl:gap-x-7">
+            {/* Feature list: aligned like FleetCareTeaserSection */}
+            <ul className="mt-6 grid grid-cols-1 gap-4 sm:grid-cols-2 sm:gap-x-6 sm:gap-y-4">
               {DRIVER_APP_FEATURES.map((feature) => {
                 const Icon = feature.icon
                 return (
-                  <li key={feature.title} className="flex items-start gap-2.5 sm:items-center sm:gap-3">
+                  <li key={feature.title} className="flex items-start gap-3.5">
                     <span
-                      className={`flex h-10 w-10 shrink-0 items-center justify-center rounded-xl sm:h-12 sm:w-12 sm:rounded-2xl xl:h-14 xl:w-14 ${feature.iconBgClass}`}
+                      className={`flex h-[52px] w-[52px] shrink-0 items-center justify-center rounded-2xl lg:h-14 lg:w-14 ${feature.iconBgClass}`}
                     >
                       <Icon
-                        className={`h-5 w-5 sm:h-6 sm:w-6 ${feature.iconColorClass}`}
+                        className={`h-6 w-6 lg:h-7 lg:w-7 ${feature.iconColorClass}`}
                         aria-hidden="true"
                       />
                     </span>
                     <div className="min-w-0">
-                      <h3 className="font-manrope text-[14px] font-bold leading-snug tracking-[-0.015em] text-[#102A56] sm:text-[15.5px] xl:text-[16.5px]">
+                      <h3 className="font-heading text-[18px] font-bold leading-snug tracking-[-0.01em] text-[#102A56] sm:text-[19px]">
                         {feature.title}
                       </h3>
-                      <p className="mt-0.5 text-[12.5px] font-normal leading-snug text-[#475569] sm:text-[13.5px] xl:text-[14px]">
+                      <p className="mt-1 text-[15px] font-medium leading-[1.5] tracking-normal text-[#475569]">
                         {feature.description}
                       </p>
                     </div>

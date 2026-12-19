@@ -21,7 +21,10 @@ describe("public URL contract", () => {
   it("exports every product and keeps aliases out of canonical routes", () => {
     const paths = publicRoutes.map(route => route.path)
     expect(new Set(paths).size).toBe(paths.length)
-    for (const product of PRODUCT_PAGES) expect(paths).toContain(`/product/${product.slug}/`)
+    for (const product of PRODUCT_PAGES) {
+      const productPath = `/product/${product.slug}/`
+      if (!legacyRoutes[productPath]) expect(paths).toContain(productPath)
+    }
     for (const [alias, destination] of Object.entries(legacyRoutes)) {
       expect(paths).not.toContain(alias)
       expect(paths).toContain(destination)
@@ -47,10 +50,11 @@ describe("public URL contract", () => {
 
   it("resolves topic canonical overrides and keeps primaries self-canonical", () => {
     expect(resolveCanonicalPath("/features/vehicle-management/")).toBe("/features/vehicle-management/")
-    expect(resolveCanonicalPath("/product/vehicles/")).toBe("/features/vehicle-management/")
+    expect(legacyRoutes["/product/vehicles/"]).toBe("/features/vehicle-management/")
     expect(resolveCanonicalPath("/product/trips-dispatch/")).toBe("/product/trips-dispatch/")
-    expect(resolveCanonicalPath("/features/taxi-dispatch/")).toBe("/product/trips-dispatch/")
+    expect(legacyRoutes["/features/taxi-dispatch/"]).toBe("/product/trips-dispatch/")
     expect(resolveCanonicalPath("/fleet-management-software-india/")).toBe("/fleet-management-software-india/")
+    expect(legacyRoutes["/solutions/fleet-management/"]).toBe("/fleet-management-software-india/")
     for (const [from, to] of Object.entries(canonicalOverrides)) {
       expect(resolveCanonicalPath(from)).toBe(to)
       expect(isSitemapRoute({ path: from, indexable: true, lastmod: "2026-11-04" })).toBe(false)

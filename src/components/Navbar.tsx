@@ -44,8 +44,8 @@ const productColumns: { title: string; links: NavLinkItem[] }[] = [
   {
     title: "Fleet Management",
     links: [
-      { label: "Vehicles", href: "/product/vehicles/", icon: Car, iconColor: "text-emerald-600" },
-      { label: "Drivers", href: "/product/drivers/", icon: UserRound, iconColor: "text-violet-600" },
+      { label: "Vehicles", href: "/features/vehicle-management/", icon: Car, iconColor: "text-emerald-600" },
+      { label: "Drivers", href: "/features/driver-management/", icon: UserRound, iconColor: "text-violet-600" },
       { label: "Trips & Dispatch", href: "/product/trips-dispatch/", icon: Route, iconColor: "text-blue-600" },
       { label: "Live Fleet", href: "/product/live-fleet/", icon: MapPin, iconColor: "text-cyan-600" },
       { label: "Maintenance", href: "/product/maintenance/", icon: Wrench, iconColor: "text-amber-600" },
@@ -98,7 +98,7 @@ const Navbar = () => {
   const location = useLocation()
 
   const isHomepage = location.pathname === "/"
-  const isFloating = scrolled || !isHomepage
+  const isFloating = true
   const isDarkNav = false
 
   const scrollToSection = useCallback((targetId: string) => {
@@ -173,10 +173,10 @@ const Navbar = () => {
       }`}
     >
       <div
-        className={`mx-auto max-w-7xl transition-all duration-300 ${
-          isFloating
-            ? "rounded-2xl border border-slate-200/70 bg-white/90 shadow-[0_8px_30px_rgba(15,23,42,0.08)] backdrop-blur-md"
-            : "rounded-none border-0 bg-transparent shadow-none backdrop-blur-none"
+        className={`mx-auto max-w-[1440px] transition-all duration-300 ${
+          scrolled || !isHomepage
+            ? "rounded-2xl border border-slate-200/80 bg-white/95 shadow-[0_8px_30px_rgba(15,23,42,0.08)] backdrop-blur-md"
+            : "rounded-2xl border border-white/85 bg-white/88 shadow-[0_8px_28px_rgba(16,42,86,0.06)] backdrop-blur-md"
         }`}
       >
         <div
@@ -230,7 +230,7 @@ const Navbar = () => {
             >
               <Link
                 to="/product/"
-                className={`flex items-center gap-1 px-3 py-2 rounded-lg text-[15px] font-medium transition-colors ${
+                className={`flex items-center gap-1 px-3 py-2 rounded-lg text-[14px] font-medium tracking-normal transition-colors ${
                   isDarkNav
                     ? "text-slate-200 hover:text-white hover:bg-white/10"
                     : "text-slate-600 hover:text-blue-600 hover:bg-slate-50"
@@ -303,7 +303,7 @@ const Navbar = () => {
               <Link
                 to="/#solutions"
                 onClick={(e) => handleNavClick(e, "/#solutions")}
-                className={`flex items-center gap-1 px-3 py-2 rounded-lg text-[15px] font-medium transition-colors ${
+                className={`flex items-center gap-1 px-3 py-2 rounded-lg text-[14px] font-medium tracking-normal transition-colors ${
                   isDarkNav
                     ? "text-slate-200 hover:text-white hover:bg-white/10"
                     : "text-slate-600 hover:text-blue-600 hover:bg-slate-50"
@@ -350,21 +350,21 @@ const Navbar = () => {
             <Link
               to="/#how-it-works"
               onClick={(e) => handleNavClick(e, "/#how-it-works")}
-              className="rounded-lg px-3 py-2 text-[15px] font-medium text-slate-600 transition-colors hover:bg-slate-50 hover:text-blue-600"
+              className="rounded-lg px-3 py-2 text-[14px] font-medium tracking-normal text-slate-600 transition-colors hover:bg-slate-50 hover:text-blue-600"
             >
               How It Works
             </Link>
 
             <Link
               to="/pricing/"
-              className="rounded-lg px-3 py-2 text-[15px] font-medium text-slate-600 transition-colors hover:bg-slate-50 hover:text-blue-600"
+              className="rounded-lg px-3 py-2 text-[14px] font-medium tracking-normal text-slate-600 transition-colors hover:bg-slate-50 hover:text-blue-600"
             >
               Pricing
             </Link>
 
             <Link
               to="/faq/"
-              className="rounded-lg px-3 py-2 text-[15px] font-medium text-slate-600 transition-colors hover:bg-slate-50 hover:text-blue-600"
+              className="rounded-lg px-3 py-2 text-[14px] font-medium tracking-normal text-slate-600 transition-colors hover:bg-slate-50 hover:text-blue-600"
             >
               FAQ
             </Link>
@@ -373,19 +373,20 @@ const Navbar = () => {
           <div className="hidden items-center gap-2 sm:flex sm:gap-3">
             <a
               href={siteConfig.loginUrl}
-              className="rounded-lg px-3 py-2 text-xs font-medium text-slate-600 transition-colors hover:text-slate-900 sm:text-sm"
+              className="rounded-lg px-3 py-2 text-[14px] font-medium tracking-normal text-slate-600 transition-colors hover:text-slate-900"
             >
               Sign in
             </a>
             <Link
               to="/contact/"
-              className="flex items-center rounded-xl border border-slate-200 bg-white px-3.5 py-2 text-xs font-semibold text-slate-700 transition-all hover:border-blue-300 hover:text-blue-600 sm:text-sm"
+              className="flex items-center gap-1.5 rounded-xl border border-slate-200 bg-white px-3.5 py-2 text-[14px] font-semibold tracking-normal text-slate-700 transition-all hover:border-blue-300 hover:text-blue-600"
             >
-              Book Demo
+              <Calendar className="h-3.5 w-3.5 text-blue-600" aria-hidden="true" />
+              <span>Book a Demo</span>
             </Link>
             <a
               href={siteConfig.signupAccountUrl}
-              className="flex min-h-[38px] items-center gap-1.5 rounded-xl bg-blue-600 px-4 py-2 text-xs font-semibold text-white shadow-sm shadow-blue-500/25 transition-all hover:bg-blue-500 sm:px-5 sm:text-sm"
+              className="flex min-h-[38px] items-center gap-1.5 rounded-xl bg-blue-600 px-4 py-2 text-[14px] font-semibold tracking-normal text-white shadow-sm shadow-blue-500/25 transition-all hover:bg-blue-500 sm:px-5"
             >
               <span>Start Free</span>
               <ArrowRight size={13} aria-hidden="true" />
@@ -500,7 +501,7 @@ const Navbar = () => {
                     onClick={() => setMobileOpen(false)}
                     className="rounded-xl border border-slate-200 py-3 text-center text-sm font-semibold text-slate-700 hover:bg-slate-50"
                   >
-                    Book Demo
+                    Book a Demo
                   </Link>
                   <a
                     href={siteConfig.signupUrl}

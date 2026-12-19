@@ -28,7 +28,7 @@ export default function FAQPage() {
         description="Answers about DriveOps trips, dispatch, Driver App, live tracking, WhatsApp ops, rentals, compliance, and plans."
         keywords="DriveOps FAQ, fleet software questions, trip dispatch FAQ, driver app FAQ"
         canonicalUrl="/faq"
-        ogImage="/images/hero/DriveOps Live Fleet Management Dashboard.webp"
+        ogImage="/images/hero/driveops-live-fleet-management-dashboard.webp"
         structuredData={structuredData}
       />
       <Navbar />

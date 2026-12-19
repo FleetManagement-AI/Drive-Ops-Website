@@ -250,13 +250,13 @@ export default function HowDriveOpsWorksFlow() {
 
           <h2
             id="how-driveops-works-heading"
-            className="font-manrope mt-3 text-[26px] font-bold leading-[1.14] tracking-[-0.025em] text-white sm:text-[34px] lg:text-[40px] xl:text-[42px]"
+            className="font-heading mt-3 text-[26px] font-bold leading-[1.2] tracking-[-0.015em] text-white sm:text-[34px] lg:text-[40px] xl:text-[42px]"
           >
             From enquiry to completed trip.{" "}
             <span className="text-[#60A5FA]">A simple, connected flow.</span>
           </h2>
 
-          <p className="mx-auto mt-2.5 max-w-2xl text-[14px] font-normal leading-relaxed text-blue-100/80 sm:text-[15.5px]">
+          <p className="mx-auto mt-2.5 max-w-2xl text-[16px] font-medium leading-[1.5] tracking-normal text-blue-100/90 sm:text-[17px]">
             Manage your bookings, drivers, trips and customer updates in one place.
           </p>
         </header>
@@ -291,10 +291,10 @@ export default function HowDriveOpsWorksFlow() {
 
                   {/* Title & description */}
                   <div className="mt-3 flex-1">
-                    <h3 className="font-manrope text-[19px] font-bold leading-[1.25] tracking-[-0.015em] text-[#0F172A] xl:text-[20px]">
+                    <h3 className="font-heading text-[19px] font-bold leading-[1.25] tracking-[-0.01em] text-[#0F172A]">
                       {step.title}
                     </h3>
-                    <p className="mt-2 text-[14px] font-normal leading-[1.5] text-[#475569] xl:text-[14.5px]">
+                    <p className="mt-2 text-[15px] font-medium leading-[1.5] tracking-normal text-[#475569]">
                       {step.description}
                     </p>
                   </div>
@@ -354,12 +354,12 @@ export default function HowDriveOpsWorksFlow() {
                   >
                     {step.renderIllustration("mobile")}
                   </div>
-                  <h3 className="font-manrope text-[19px] font-bold leading-[1.22] tracking-[-0.015em] text-[#0F172A]">
+                  <h3 className="font-heading text-[19px] font-bold leading-[1.22] tracking-[-0.01em] text-[#0F172A]">
                     {step.title}
                   </h3>
                 </div>
 
-                <p className="mt-2 text-[14px] font-normal leading-[1.5] text-[#475569]">
+                <p className="mt-2 text-[15px] font-medium leading-[1.5] tracking-normal text-[#475569]">
                   {step.description}
                 </p>
 

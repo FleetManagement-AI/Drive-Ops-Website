@@ -7,7 +7,7 @@ const page: SolutionPageContent = {
   highlight: "from one ops workspace.",
   description:
     "Plan scheduled and recurring trips, coordinate drivers and vehicles, keep customers informed with confirmations and tracking links, and run connected tour-day operations. Package records are supported where configured—verify pricing packaging needs in a demo.",
-  image: "/images/features/Airport Trip Scheduling Dashboard.webp",
+  image: "/images/features/airport-trip-scheduling-dashboard.webp",
   imageAlt: "DriveOps scheduling dashboard for travel and tour operations",
   capabilities: [
     {

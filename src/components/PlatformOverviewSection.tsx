@@ -205,14 +205,14 @@ export default function PlatformOverviewSection() {
               WHY DRIVEOPS
             </span>
 
-            <h2 className="font-manrope mt-4 text-[clamp(1.75rem,3.1vw+0.6rem,3.125rem)] font-extrabold leading-[1.12] tracking-[-0.03em] text-[#102A56]">
+            <h2 className="font-heading mt-4 text-[clamp(1.75rem,3.1vw+0.6rem,3.125rem)] font-bold leading-[1.2] tracking-[-0.015em] text-[#102A56]">
               Everything your fleet needs.
               <span className="mt-1 block text-[#2563EB]">
                 One platform. Complete control.
               </span>
             </h2>
 
-            <p className="mx-auto mt-4 max-w-2xl text-[clamp(0.95rem,0.5vw+0.85rem,1.125rem)] font-normal leading-[1.6] text-[#475569]">
+            <p className="mx-auto mt-4 max-w-2xl text-[16px] font-medium leading-[1.5] tracking-normal text-[#475569] sm:text-[17px]">
               Manage trips, drivers, vehicles and daily operations through one
               connected fleet management platform.
             </p>
@@ -235,11 +235,11 @@ export default function PlatformOverviewSection() {
                     />
                   </div>
 
-                  <h3 className="font-manrope mt-3.5 text-[clamp(0.95rem,0.4vw+0.84rem,1.15rem)] font-bold leading-snug tracking-[-0.015em] text-[#102A56] sm:mt-4">
+                  <h3 className="font-heading mt-3.5 text-[16px] font-bold leading-snug tracking-[-0.01em] text-[#102A56] sm:mt-4 sm:text-[19px]">
                     {item.title}
                   </h3>
 
-                  <p className="mt-1.5 text-[clamp(0.8rem,0.22vw+0.74rem,0.9375rem)] font-normal leading-[1.55] text-[#475569]">
+                  <p className="mt-2 text-[14px] font-medium leading-[1.5] tracking-normal text-[#475569] sm:text-[15px]">
                     {item.description}
                   </p>
                 </article>
@@ -268,11 +268,11 @@ export default function PlatformOverviewSection() {
               />
             </div>
 
-            <h2 className="font-manrope mt-3.5 text-[clamp(1.5rem,2.2vw+0.7rem,2.5rem)] font-extrabold leading-[1.15] tracking-[-0.025em] text-[#102A56]">
+            <h2 className="font-heading mt-3.5 text-[clamp(1.5rem,2.2vw+0.7rem,2.5rem)] font-bold leading-[1.2] tracking-[-0.015em] text-[#102A56]">
               One platform. Built for every journey.
             </h2>
 
-            <p className="mx-auto mt-3.5 max-w-2xl text-[clamp(0.95rem,0.45vw+0.85rem,1.0625rem)] font-normal leading-[1.6] text-[#475569]">
+            <p className="mx-auto mt-3.5 max-w-2xl text-[16px] font-medium leading-[1.5] tracking-normal text-[#475569] sm:text-[17px]">
               Whether you manage taxi services, travel operations, corporate
               transportation or vehicle rentals, DriveOps brings your fleet
               operations together.
@@ -293,6 +293,8 @@ export default function PlatformOverviewSection() {
                   <img
                     src={card.image}
                     alt={card.imageAlt}
+                    width={543}
+                    height={724}
                     className="h-full w-full object-cover object-center transition-transform duration-300 group-hover:scale-[1.03] motion-reduce:transition-none motion-reduce:group-hover:scale-100"
                     loading="lazy"
                     decoding="async"
@@ -302,10 +304,10 @@ export default function PlatformOverviewSection() {
                 {/* Lower white content panel */}
                 <div className="flex flex-1 flex-col justify-between bg-white p-3.5 sm:p-6">
                   <div>
-                    <h3 className="font-manrope text-[clamp(0.9rem,0.4vw+0.82rem,1.2rem)] font-bold leading-snug tracking-[-0.02em] text-[#102A56]">
+                    <h3 className="font-heading text-[16px] font-bold leading-snug tracking-[-0.01em] text-[#102A56] sm:text-[19px]">
                       {card.title}
                     </h3>
-                    <p className="mt-1.5 text-[clamp(0.75rem,0.22vw+0.7rem,0.9375rem)] font-normal leading-[1.55] text-[#475569] sm:mt-2 sm:leading-[1.6]">
+                    <p className="mt-1.5 text-[14px] font-medium leading-[1.5] tracking-normal text-[#475569] sm:mt-2 sm:text-[15px]">
                       {card.description}
                     </p>
                   </div>

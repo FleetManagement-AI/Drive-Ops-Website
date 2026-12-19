@@ -1,0 +1,1283 @@
+{
+  "meta": {
+    "start_url": "https://driveopsfleet.com/",
+    "canonical_host": "driveopsfleet.com",
+    "pages_crawled": 40,
+    "max_pages": 100,
+    "robots_skipped": 0,
+    "robots_status": "ok",
+    "robots_http_status": 200,
+    "robots_error": null,
+    "crawl_blocked_reason": null,
+    "errors_count": 6,
+    "sitemap_urls_count": 31,
+    "depth_limited": false,
+    "rate_limited": false,
+    "truncated": false,
+    "crawl_complete": false
+  },
+  "summary": {
+    "status_counts": {
+      "200": 34,
+      "301": 6
+    },
+    "duplicate_titles": [],
+    "duplicate_descriptions": [],
+    "duplicate_h1s": [],
+    "missing_titles": [],
+    "missing_descriptions": [],
+    "thin_pages_under_300w": [
+      "https://driveopsfleet.com/contact",
+      "https://driveopsfleet.com/features/fleet-analytics",
+      "https://driveopsfleet.com/features/taxi-dispatch",
+      "https://driveopsfleet.com/product/alerts",
+      "https://driveopsfleet.com/product/analytics",
+      "https://driveopsfleet.com/product/compliance",
+      "https://driveopsfleet.com/product/customers",
+      "https://driveopsfleet.com/product/fuel",
+      "https://driveopsfleet.com/product/maintenance",
+      "https://driveopsfleet.com/product/notifications",
+      "https://driveopsfleet.com/product/recurring-trips",
+      "https://driveopsfleet.com/product/rentals",
+      "https://driveopsfleet.com/product/reviews",
+      "https://driveopsfleet.com/product/trip-sheets",
+      "https://driveopsfleet.com/solutions/corporate-transport",
+      "https://driveopsfleet.com/solutions/self-drive-rentals",
+      "https://driveopsfleet.com/solutions/travel-tour-operators"
+    ],
+    "redirect_chains": [],
+    "broken_internal_links": [],
+    "orphan_urls": [],
+    "orphans_verified": false,
+    "unverified_orphan_candidates": [],
+    "uncrawled_sitemap_urls": [],
+    "ai_directive_pages": [],
+    "top_linked_pages": [
+      {
+        "url": "https://driveopsfleet.com/",
+        "inlinks": 33
+      },
+      {
+        "url": "https://driveopsfleet.com/contact",
+        "inlinks": 33
+      },
+      {
+        "url": "https://driveopsfleet.com/faq",
+        "inlinks": 33
+      },
+      {
+        "url": "https://driveopsfleet.com/fleet-management-software-india",
+        "inlinks": 33
+      },
+      {
+        "url": "https://driveopsfleet.com/pricing",
+        "inlinks": 33
+      },
+      {
+        "url": "https://driveopsfleet.com/privacy-policy",
+        "inlinks": 33
+      },
+      {
+        "url": "https://driveopsfleet.com/product",
+        "inlinks": 33
+      },
+      {
+        "url": "https://driveopsfleet.com/product/compliance",
+        "inlinks": 33
+      },
+      {
+        "url": "https://driveopsfleet.com/product/driver-app",
+        "inlinks": 33
+      },
+      {
+        "url": "https://driveopsfleet.com/product/fuel",
+        "inlinks": 33
+      }
+    ],
+    "least_linked_pages": [
+      {
+        "url": "https://driveopsfleet.com/features/fleet-analytics",
+        "inlinks": 1
+      },
+      {
+        "url": "https://driveopsfleet.com/features/fleet-compliance",
+        "inlinks": 1
+      },
+      {
+        "url": "https://driveopsfleet.com/features/taxi-dispatch",
+        "inlinks": 1
+      },
+      {
+        "url": "https://driveopsfleet.com/features/whatsapp-review-management",
+        "inlinks": 1
+      },
+      {
+        "url": "https://driveopsfleet.com/product/alerts",
+        "inlinks": 1
+      },
+      {
+        "url": "https://driveopsfleet.com/product/customers",
+        "inlinks": 1
+      },
+      {
+        "url": "https://driveopsfleet.com/product/drivers",
+        "inlinks": 1
+      },
+      {
+        "url": "https://driveopsfleet.com/product/notifications",
+        "inlinks": 1
+      },
+      {
+        "url": "https://driveopsfleet.com/product/recurring-trips",
+        "inlinks": 1
+      },
+      {
+        "url": "https://driveopsfleet.com/product/trip-sheets",
+        "inlinks": 1
+      }
+    ]
+  },
+  "pages": [
+    {
+      "url": "https://driveopsfleet.com/",
+      "final_url": "https://driveopsfleet.com/",
+      "status": 200,
+      "depth": 0,
+      "redirect_hops": 0,
+      "title": "DriveOps | Fleet Management Software for Indian Operators",
+      "title_len": 57,
+      "meta_description": "DriveOps fleet management software\u2014trip dispatch, Driver App, live tracking, compliance, fuel, maintenance, WhatsApp ops, and self-drive rentals for taxi, corporate, and rental fleets in India.",
+      "desc_len": 193,
+      "h1": [
+        "Run your entire fleet from one place."
+      ],
+      "h1_count": 1,
+      "word_count": 707,
+      "canonical": "https://driveopsfleet.com/",
+      "inlinks": 33,
+      "outlinks": 19,
+      "images_total": 31,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "Organization",
+        "SoftwareApplication",
+        "WebPage",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://driveopsfleet.com/contact",
+      "final_url": "https://driveopsfleet.com/contact",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Contact DriveOps | Sales & Support for Fleet Operations",
+      "title_len": 55,
+      "meta_description": "Get in touch with DriveOps. Our fleet management experts are ready to help you streamline your taxi operations and business growth.",
+      "desc_len": 131,
+      "h1": [
+        "Contact Our Fleet Experts"
+      ],
+      "h1_count": 1,
+      "word_count": 69,
+      "canonical": "https://driveopsfleet.com/contact/",
+      "inlinks": 33,
+      "outlinks": 19,
+      "images_total": 3,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "Organization",
+        "SoftwareApplication",
+        "WebPage",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://driveopsfleet.com/faq",
+      "final_url": "https://driveopsfleet.com/faq",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Frequently Asked Questions | DriveOps",
+      "title_len": 37,
+      "meta_description": "Answers about DriveOps trips, dispatch, Driver App, live tracking, WhatsApp ops, rentals, compliance, and plans.",
+      "desc_len": 112,
+      "h1": [
+        "Frequently asked questions"
+      ],
+      "h1_count": 1,
+      "word_count": 477,
+      "canonical": "https://driveopsfleet.com/faq/",
+      "inlinks": 33,
+      "outlinks": 19,
+      "images_total": 3,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "Organization",
+        "SoftwareApplication",
+        "WebPage",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://driveopsfleet.com/features/driver-management",
+      "final_url": "https://driveopsfleet.com/features/driver-management",
+      "status": 301,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": null,
+      "title_len": 0,
+      "meta_description": null,
+      "desc_len": 0,
+      "h1": [],
+      "h1_count": 0,
+      "word_count": 0,
+      "canonical": null,
+      "inlinks": 8,
+      "outlinks": 0,
+      "images_total": 0,
+      "images_missing_alt": 0,
+      "schema_types": [],
+      "ai_directives_count": 0,
+      "error": "cross-origin or scheme/port redirect refused: driveopsfleet.com"
+    },
+    {
+      "url": "https://driveopsfleet.com/features/fleet-analytics",
+      "final_url": "https://driveopsfleet.com/features/fleet-analytics",
+      "status": 200,
+      "depth": 3,
+      "redirect_hops": 0,
+      "title": "Fleet Operational Insights | DriveOps",
+      "title_len": 37,
+      "meta_description": "Practical operational insights from trips, fuel, and maintenance. Not an advanced analytics or BI suite.",
+      "desc_len": 104,
+      "h1": [
+        "Insights That Matter Day-to-Day"
+      ],
+      "h1_count": 1,
+      "word_count": 223,
+      "canonical": "https://driveopsfleet.com/features/fleet-analytics/",
+      "inlinks": 1,
+      "outlinks": 23,
+      "images_total": 3,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "Organization",
+        "SoftwareApplication",
+        "WebPage",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://driveopsfleet.com/features/fleet-compliance",
+      "final_url": "https://driveopsfleet.com/features/fleet-compliance",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Vehicle Document Expiry Tracking & Reminders | DriveOps",
+      "title_len": 55,
+      "meta_description": "Track vehicle insurance, permits, PUC, fitness certificates and driver licence expiry dates. Keep documents together and send configured WhatsApp alerts.",
+      "desc_len": 153,
+      "h1": [
+        "Vehicle document expiry tracking"
+      ],
+      "h1_count": 1,
+      "word_count": 336,
+      "canonical": "https://driveopsfleet.com/product/compliance/",
+      "inlinks": 1,
+      "outlinks": 22,
+      "images_total": 3,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "Organization",
+        "SoftwareApplication",
+        "WebPage",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://driveopsfleet.com/features/fleet-expenses",
+      "final_url": "https://driveopsfleet.com/features/fleet-expenses",
+      "status": 301,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": null,
+      "title_len": 0,
+      "meta_description": null,
+      "desc_len": 0,
+      "h1": [],
+      "h1_count": 0,
+      "word_count": 0,
+      "canonical": null,
+      "inlinks": 4,
+      "outlinks": 0,
+      "images_total": 0,
+      "images_missing_alt": 0,
+      "schema_types": [],
+      "ai_directives_count": 0,
+      "error": "cross-origin or scheme/port redirect refused: driveopsfleet.com"
+    },
+    {
+      "url": "https://driveopsfleet.com/features/fleet-profitability",
+      "final_url": "https://driveopsfleet.com/features/fleet-profitability",
+      "status": 301,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": null,
+      "title_len": 0,
+      "meta_description": null,
+      "desc_len": 0,
+      "h1": [],
+      "h1_count": 0,
+      "word_count": 0,
+      "canonical": null,
+      "inlinks": 2,
+      "outlinks": 0,
+      "images_total": 0,
+      "images_missing_alt": 0,
+      "schema_types": [],
+      "ai_directives_count": 0,
+      "error": "cross-origin or scheme/port redirect refused: driveopsfleet.com"
+    },
+    {
+      "url": "https://driveopsfleet.com/features/fleet-tracking",
+      "final_url": "https://driveopsfleet.com/features/fleet-tracking",
+      "status": 301,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": null,
+      "title_len": 0,
+      "meta_description": null,
+      "desc_len": 0,
+      "h1": [],
+      "h1_count": 0,
+      "word_count": 0,
+      "canonical": null,
+      "inlinks": 4,
+      "outlinks": 0,
+      "images_total": 0,
+      "images_missing_alt": 0,
+      "schema_types": [],
+      "ai_directives_count": 0,
+      "error": "cross-origin or scheme/port redirect refused: driveopsfleet.com"
+    },
+    {
+      "url": "https://driveopsfleet.com/features/taxi-dispatch",
+      "final_url": "https://driveopsfleet.com/features/taxi-dispatch",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Taxi Dispatch Software with Accept/Reject | DriveOps",
+      "title_len": 52,
+      "meta_description": "Allocate trips with candidate and conflict checks. Assign via WhatsApp or Driver App. Drivers accept or reject. No nearest-vehicle auto-dispatch claim.",
+      "desc_len": 151,
+      "h1": [
+        "Taxi & Passenger Dispatch Software"
+      ],
+      "h1_count": 1,
+      "word_count": 259,
+      "canonical": "https://driveopsfleet.com/product/trips-dispatch/",
+      "inlinks": 1,
+      "outlinks": 22,
+      "images_total": 3,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "Organization",
+        "SoftwareApplication",
+        "WebPage",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://driveopsfleet.com/features/vehicle-maintenance",
+      "final_url": "https://driveopsfleet.com/features/vehicle-maintenance",
+      "status": 301,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": null,
+      "title_len": 0,
+      "meta_description": null,
+      "desc_len": 0,
+      "h1": [],
+      "h1_count": 0,
+      "word_count": 0,
+      "canonical": null,
+      "inlinks": 3,
+      "outlinks": 0,
+      "images_total": 0,
+      "images_missing_alt": 0,
+      "schema_types": [],
+      "ai_directives_count": 0,
+      "error": "cross-origin or scheme/port redirect refused: driveopsfleet.com"
+    },
+    {
+      "url": "https://driveopsfleet.com/features/vehicle-management",
+      "final_url": "https://driveopsfleet.com/features/vehicle-management",
+      "status": 301,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": null,
+      "title_len": 0,
+      "meta_description": null,
+      "desc_len": 0,
+      "h1": [],
+      "h1_count": 0,
+      "word_count": 0,
+      "canonical": null,
+      "inlinks": 8,
+      "outlinks": 0,
+      "images_total": 0,
+      "images_missing_alt": 0,
+      "schema_types": [],
+      "ai_directives_count": 0,
+      "error": "cross-origin or scheme/port redirect refused: driveopsfleet.com"
+    },
+    {
+      "url": "https://driveopsfleet.com/features/whatsapp-review-management",
+      "final_url": "https://driveopsfleet.com/features/whatsapp-review-management",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "WhatsApp Review Collection for Transport Operators | DriveOps",
+      "title_len": 61,
+      "meta_description": "Request passenger feedback after trips through WhatsApp and review replies in the DriveOps operations inbox. Keep customer feedback connected to your team.",
+      "desc_len": 155,
+      "h1": [
+        "WhatsApp review collection after trips"
+      ],
+      "h1_count": 1,
+      "word_count": 342,
+      "canonical": "https://driveopsfleet.com/product/reviews/",
+      "inlinks": 1,
+      "outlinks": 22,
+      "images_total": 3,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "Organization",
+        "SoftwareApplication",
+        "WebPage",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://driveopsfleet.com/fleet-management-software-india",
+      "final_url": "https://driveopsfleet.com/fleet-management-software-india",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Fleet Management Software India | DriveOps",
+      "title_len": 42,
+      "meta_description": "Fleet management software for India\u2014trips, dispatch, drivers, vehicles, live tracking, fuel, maintenance, compliance, and rentals. Built for operators including Kerala and Kochi fleets.",
+      "desc_len": 185,
+      "h1": [
+        "Fleet Management Software for Businesses in India"
+      ],
+      "h1_count": 1,
+      "word_count": 680,
+      "canonical": "https://driveopsfleet.com/fleet-management-software-india/",
+      "inlinks": 33,
+      "outlinks": 26,
+      "images_total": 3,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "Organization",
+        "SoftwareApplication",
+        "WebPage",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://driveopsfleet.com/pricing",
+      "final_url": "https://driveopsfleet.com/pricing",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Fleet Management Software Pricing | DriveOps",
+      "title_len": 44,
+      "meta_description": "Fleet management software pricing for Indian operators\u2014transparent Free, Basic, Professional, and Enterprise plans for taxi, corporate, and rental fleets. No hidden fees.",
+      "desc_len": 170,
+      "h1": [
+        "Fleet Management Software Pricing"
+      ],
+      "h1_count": 1,
+      "word_count": 727,
+      "canonical": "https://driveopsfleet.com/pricing/",
+      "inlinks": 33,
+      "outlinks": 19,
+      "images_total": 3,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "Organization",
+        "SoftwareApplication",
+        "WebPage",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://driveopsfleet.com/privacy-policy",
+      "final_url": "https://driveopsfleet.com/privacy-policy",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Privacy Policy | DriveOps",
+      "title_len": 25,
+      "meta_description": "How DriveOps collects, uses, and shares information for fleet operators, drivers, and related users of the DriveOps platform.",
+      "desc_len": 125,
+      "h1": [
+        "Privacy Policy"
+      ],
+      "h1_count": 1,
+      "word_count": 2410,
+      "canonical": "https://driveopsfleet.com/privacy-policy/",
+      "inlinks": 33,
+      "outlinks": 19,
+      "images_total": 3,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "Organization",
+        "SoftwareApplication",
+        "WebPage",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://driveopsfleet.com/product",
+      "final_url": "https://driveopsfleet.com/product",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "DriveOps Product | Fleet Operations Platform",
+      "title_len": 44,
+      "meta_description": "Explore fleet operations software for trips, drivers, live tracking, compliance management, fuel logs, customer reviews and self-drive rentals.",
+      "desc_len": 143,
+      "h1": [
+        "One platform for fleet operations"
+      ],
+      "h1_count": 1,
+      "word_count": 476,
+      "canonical": "https://driveopsfleet.com/product/",
+      "inlinks": 33,
+      "outlinks": 27,
+      "images_total": 3,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "Organization",
+        "SoftwareApplication",
+        "WebPage",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://driveopsfleet.com/product/alerts",
+      "final_url": "https://driveopsfleet.com/product/alerts",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Fleet Alerts & Follow-ups | DriveOps",
+      "title_len": 36,
+      "meta_description": "Unassigned trip reminders, document expiry alerts, and review inbox follow-ups in DriveOps.",
+      "desc_len": 91,
+      "h1": [
+        "Alerts"
+      ],
+      "h1_count": 1,
+      "word_count": 88,
+      "canonical": "https://driveopsfleet.com/product/alerts/",
+      "inlinks": 1,
+      "outlinks": 20,
+      "images_total": 4,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "Organization",
+        "SoftwareApplication",
+        "WebPage",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://driveopsfleet.com/product/analytics",
+      "final_url": "https://driveopsfleet.com/product/analytics",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Fleet Operational Visibility | DriveOps",
+      "title_len": 39,
+      "meta_description": "Day-to-day operational visibility for trips, fuel, and maintenance with DriveOps\u2014not a BI suite.",
+      "desc_len": 96,
+      "h1": [
+        "Operational visibility"
+      ],
+      "h1_count": 1,
+      "word_count": 264,
+      "canonical": "https://driveopsfleet.com/product/analytics/",
+      "inlinks": 2,
+      "outlinks": 21,
+      "images_total": 4,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "Organization",
+        "SoftwareApplication",
+        "WebPage",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://driveopsfleet.com/product/compliance",
+      "final_url": "https://driveopsfleet.com/product/compliance",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Fleet Compliance Management Software | DriveOps",
+      "title_len": 47,
+      "meta_description": "Manage fleet documents, vehicle insurance, permits and driver licences in DriveOps. Track expiry dates and receive configured WhatsApp renewal alerts.",
+      "desc_len": 150,
+      "h1": [
+        "Fleet Compliance Management Software"
+      ],
+      "h1_count": 1,
+      "word_count": 294,
+      "canonical": "https://driveopsfleet.com/product/compliance/",
+      "inlinks": 33,
+      "outlinks": 20,
+      "images_total": 4,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "Organization",
+        "SoftwareApplication",
+        "WebPage",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://driveopsfleet.com/product/customers",
+      "final_url": "https://driveopsfleet.com/product/customers",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Fleet Customer Management | DriveOps",
+      "title_len": 36,
+      "meta_description": "Manage trip customer records, WhatsApp confirmations and secure customer tracking links with DriveOps.",
+      "desc_len": 102,
+      "h1": [
+        "Customer management"
+      ],
+      "h1_count": 1,
+      "word_count": 99,
+      "canonical": "https://driveopsfleet.com/product/customers/",
+      "inlinks": 1,
+      "outlinks": 20,
+      "images_total": 4,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "Organization",
+        "SoftwareApplication",
+        "WebPage",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://driveopsfleet.com/product/driver-app",
+      "final_url": "https://driveopsfleet.com/product/driver-app",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Driver App for Fleet Management | DriveOps",
+      "title_len": 42,
+      "meta_description": "Driver app for fleets\u2014duty, trips, GPS, trip sheets, fuel logs, and push notifications in English, Malayalam, and Hindi.",
+      "desc_len": 120,
+      "h1": [
+        "Driver App for Fleet Management"
+      ],
+      "h1_count": 1,
+      "word_count": 344,
+      "canonical": "https://driveopsfleet.com/product/driver-app/",
+      "inlinks": 33,
+      "outlinks": 20,
+      "images_total": 4,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "Organization",
+        "SoftwareApplication",
+        "WebPage",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://driveopsfleet.com/product/drivers",
+      "final_url": "https://driveopsfleet.com/product/drivers",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Fleet Driver Registry | DriveOps",
+      "title_len": 32,
+      "meta_description": "Driver management software for fleets\u2014profiles, duty, imports, and multilingual Driver App access with DriveOps.",
+      "desc_len": 112,
+      "h1": [
+        "Driver Management Software"
+      ],
+      "h1_count": 1,
+      "word_count": 325,
+      "canonical": "https://driveopsfleet.com/features/driver-management/",
+      "inlinks": 1,
+      "outlinks": 21,
+      "images_total": 4,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "Organization",
+        "SoftwareApplication",
+        "WebPage",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://driveopsfleet.com/product/fuel",
+      "final_url": "https://driveopsfleet.com/product/fuel",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Fleet Fuel Management & Fuel Logs | DriveOps",
+      "title_len": 44,
+      "meta_description": "Record vehicle fuel purchases, diesel logs, odometer readings and receipts. Manage fuel entries from drivers and office teams with DriveOps.",
+      "desc_len": 140,
+      "h1": [
+        "Fleet Fuel Management Software"
+      ],
+      "h1_count": 1,
+      "word_count": 288,
+      "canonical": "https://driveopsfleet.com/product/fuel/",
+      "inlinks": 33,
+      "outlinks": 20,
+      "images_total": 4,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "Organization",
+        "SoftwareApplication",
+        "WebPage",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://driveopsfleet.com/product/live-fleet",
+      "final_url": "https://driveopsfleet.com/product/live-fleet",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Live Fleet Tracking Software | DriveOps",
+      "title_len": 39,
+      "meta_description": "Live fleet tracking software with an ops GPS map and customer tracking links\u2014powered by the Driver App, not hardware trackers.",
+      "desc_len": 126,
+      "h1": [
+        "Live Fleet Tracking Software"
+      ],
+      "h1_count": 1,
+      "word_count": 320,
+      "canonical": "https://driveopsfleet.com/product/live-fleet/",
+      "inlinks": 33,
+      "outlinks": 20,
+      "images_total": 4,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "Organization",
+        "SoftwareApplication",
+        "WebPage",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://driveopsfleet.com/product/maintenance",
+      "final_url": "https://driveopsfleet.com/product/maintenance",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Vehicle Maintenance Management Software | DriveOps",
+      "title_len": 50,
+      "meta_description": "Vehicle maintenance management software for fleets\u2014log jobs, track costs, and run due scans with DriveOps.",
+      "desc_len": 106,
+      "h1": [
+        "Vehicle Maintenance Management Software"
+      ],
+      "h1_count": 1,
+      "word_count": 265,
+      "canonical": "https://driveopsfleet.com/product/maintenance/",
+      "inlinks": 33,
+      "outlinks": 20,
+      "images_total": 4,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "Organization",
+        "SoftwareApplication",
+        "WebPage",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://driveopsfleet.com/product/notifications",
+      "final_url": "https://driveopsfleet.com/product/notifications",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Fleet Notifications & WhatsApp Ops | DriveOps",
+      "title_len": 45,
+      "meta_description": "WhatsApp, push, email, and in-app notifications for DriveOps fleet operations\u2014without SMS claims.",
+      "desc_len": 97,
+      "h1": [
+        "Notifications"
+      ],
+      "h1_count": 1,
+      "word_count": 101,
+      "canonical": "https://driveopsfleet.com/product/notifications/",
+      "inlinks": 1,
+      "outlinks": 20,
+      "images_total": 4,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "Organization",
+        "SoftwareApplication",
+        "WebPage",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://driveopsfleet.com/product/recurring-trips",
+      "final_url": "https://driveopsfleet.com/product/recurring-trips",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Recurring Trip Scheduling Software | DriveOps",
+      "title_len": 45,
+      "meta_description": "Schedule recurring daily, weekly, or monthly trips with automatic materialization in DriveOps.",
+      "desc_len": 94,
+      "h1": [
+        "Recurring trips"
+      ],
+      "h1_count": 1,
+      "word_count": 97,
+      "canonical": "https://driveopsfleet.com/product/recurring-trips/",
+      "inlinks": 1,
+      "outlinks": 20,
+      "images_total": 4,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "Organization",
+        "SoftwareApplication",
+        "WebPage",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://driveopsfleet.com/product/rentals",
+      "final_url": "https://driveopsfleet.com/product/rentals",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Self-Drive Rental Management | DriveOps",
+      "title_len": 39,
+      "meta_description": "Manage self-drive availability, reservations, handover, return, and manual payment recording with DriveOps.",
+      "desc_len": 107,
+      "h1": [
+        "Self-drive rentals"
+      ],
+      "h1_count": 1,
+      "word_count": 172,
+      "canonical": "https://driveopsfleet.com/product/rentals/",
+      "inlinks": 33,
+      "outlinks": 19,
+      "images_total": 4,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "Organization",
+        "SoftwareApplication",
+        "WebPage",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://driveopsfleet.com/product/reviews",
+      "final_url": "https://driveopsfleet.com/product/reviews",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Fleet Customer Review Management | DriveOps",
+      "title_len": 43,
+      "meta_description": "Fleet customer review management\u2014collect WhatsApp passenger feedback and review replies in the DriveOps operations inbox.",
+      "desc_len": 121,
+      "h1": [
+        "Fleet Customer Review Management"
+      ],
+      "h1_count": 1,
+      "word_count": 292,
+      "canonical": "https://driveopsfleet.com/product/reviews/",
+      "inlinks": 33,
+      "outlinks": 20,
+      "images_total": 4,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "Organization",
+        "SoftwareApplication",
+        "WebPage",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://driveopsfleet.com/product/trip-sheets",
+      "final_url": "https://driveopsfleet.com/product/trip-sheets",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Digital Trip Sheets | DriveOps",
+      "title_len": 30,
+      "meta_description": "Capture post-trip sheets from drivers and ops with DriveOps trip sheets.",
+      "desc_len": 72,
+      "h1": [
+        "Trip sheets"
+      ],
+      "h1_count": 1,
+      "word_count": 98,
+      "canonical": "https://driveopsfleet.com/product/trip-sheets/",
+      "inlinks": 1,
+      "outlinks": 20,
+      "images_total": 4,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "Organization",
+        "SoftwareApplication",
+        "WebPage",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://driveopsfleet.com/product/trips-dispatch",
+      "final_url": "https://driveopsfleet.com/product/trips-dispatch",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Trip Management Software | DriveOps",
+      "title_len": 35,
+      "meta_description": "Trip management and taxi dispatch software\u2014create trips, allocate with conflict checks, and confirm driver accept/reject in DriveOps.",
+      "desc_len": 133,
+      "h1": [
+        "Trip Management Software"
+      ],
+      "h1_count": 1,
+      "word_count": 325,
+      "canonical": "https://driveopsfleet.com/product/trips-dispatch/",
+      "inlinks": 33,
+      "outlinks": 20,
+      "images_total": 4,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "Organization",
+        "SoftwareApplication",
+        "WebPage",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://driveopsfleet.com/product/vehicles",
+      "final_url": "https://driveopsfleet.com/product/vehicles",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Fleet Vehicle Registry | DriveOps",
+      "title_len": 33,
+      "meta_description": "Vehicle management software for fleets\u2014registry, imports, issues, and document readiness with DriveOps.",
+      "desc_len": 103,
+      "h1": [
+        "Vehicle Management Software"
+      ],
+      "h1_count": 1,
+      "word_count": 309,
+      "canonical": "https://driveopsfleet.com/features/vehicle-management/",
+      "inlinks": 1,
+      "outlinks": 21,
+      "images_total": 4,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "Organization",
+        "SoftwareApplication",
+        "WebPage",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://driveopsfleet.com/solutions/corporate-transport",
+      "final_url": "https://driveopsfleet.com/solutions/corporate-transport",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Corporate Fleet Management Software | DriveOps",
+      "title_len": 46,
+      "meta_description": "Corporate fleet management software for employee transport\u2014recurring schedules, multi-location ops, drivers, live fleet, and trip sheets.",
+      "desc_len": 137,
+      "h1": [
+        "Corporate Fleet Management Software"
+      ],
+      "h1_count": 1,
+      "word_count": 297,
+      "canonical": "https://driveopsfleet.com/solutions/corporate-transport/",
+      "inlinks": 33,
+      "outlinks": 19,
+      "images_total": 4,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "Organization",
+        "SoftwareApplication",
+        "WebPage",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://driveopsfleet.com/solutions/fleet-management",
+      "final_url": "https://driveopsfleet.com/solutions/fleet-management",
+      "status": 200,
+      "depth": 3,
+      "redirect_hops": 0,
+      "title": "Fleet Operations for Multi-Location Fleets | DriveOps",
+      "title_len": 53,
+      "meta_description": "Cloud fleet operations software for Indian operators. Track vehicles, manage drivers, run trips and dispatch, log fuel and maintenance, and vault compliance documents.",
+      "desc_len": 167,
+      "h1": [
+        "The complete OS for modern fleet businesses."
+      ],
+      "h1_count": 1,
+      "word_count": 328,
+      "canonical": "https://driveopsfleet.com/fleet-management-software-india/",
+      "inlinks": 1,
+      "outlinks": 27,
+      "images_total": 3,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "Organization",
+        "SoftwareApplication",
+        "WebPage",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://driveopsfleet.com/solutions/goods-transport",
+      "final_url": "https://driveopsfleet.com/solutions/goods-transport",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Truck Fleet Management Software | DriveOps",
+      "title_len": 42,
+      "meta_description": "Goods transport and truck fleet management software\u2014multi-stop trips, driver accept/reject, live tracking from the Driver App, fuel logs, and maintenance in DriveOps.",
+      "desc_len": 166,
+      "h1": [
+        "Truck Fleet Management Software"
+      ],
+      "h1_count": 1,
+      "word_count": 331,
+      "canonical": "https://driveopsfleet.com/solutions/goods-transport/",
+      "inlinks": 2,
+      "outlinks": 24,
+      "images_total": 3,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "Organization",
+        "SoftwareApplication",
+        "WebPage",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://driveopsfleet.com/solutions/self-drive-rentals",
+      "final_url": "https://driveopsfleet.com/solutions/self-drive-rentals",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Self-Drive Rental Software | DriveOps",
+      "title_len": 37,
+      "meta_description": "Self-drive rental software for availability, reservations, handover, return inspection, and manual payment recording with DriveOps.",
+      "desc_len": 131,
+      "h1": [
+        "Self-Drive Rental Software"
+      ],
+      "h1_count": 1,
+      "word_count": 268,
+      "canonical": "https://driveopsfleet.com/solutions/self-drive-rentals/",
+      "inlinks": 33,
+      "outlinks": 19,
+      "images_total": 4,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "Organization",
+        "SoftwareApplication",
+        "WebPage",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://driveopsfleet.com/solutions/taxi-cab-fleets",
+      "final_url": "https://driveopsfleet.com/solutions/taxi-cab-fleets",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Taxi Management Software | DriveOps",
+      "title_len": 35,
+      "meta_description": "Taxi management software for cab fleets\u2014trip dispatch, Driver App accept/reject, live tracking, trip sheets, and WhatsApp review collection in India.",
+      "desc_len": 149,
+      "h1": [
+        "Taxi Management Software"
+      ],
+      "h1_count": 1,
+      "word_count": 328,
+      "canonical": "https://driveopsfleet.com/solutions/taxi-cab-fleets/",
+      "inlinks": 33,
+      "outlinks": 19,
+      "images_total": 4,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "Organization",
+        "SoftwareApplication",
+        "WebPage",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://driveopsfleet.com/solutions/travel-tour-operators",
+      "final_url": "https://driveopsfleet.com/solutions/travel-tour-operators",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Tour Operator Software | DriveOps",
+      "title_len": 33,
+      "meta_description": "Tour operator software for scheduled trips, recurring tours, driver assignment, and customer tracking links with DriveOps.",
+      "desc_len": 122,
+      "h1": [
+        "Tour Operator Fleet Software"
+      ],
+      "h1_count": 1,
+      "word_count": 288,
+      "canonical": "https://driveopsfleet.com/solutions/travel-tour-operators/",
+      "inlinks": 33,
+      "outlinks": 19,
+      "images_total": 4,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "Organization",
+        "SoftwareApplication",
+        "WebPage",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://driveopsfleet.com/terms-and-conditions",
+      "final_url": "https://driveopsfleet.com/terms-and-conditions",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Terms & Conditions | DriveOps",
+      "title_len": 29,
+      "meta_description": "Terms governing use of the DriveOps fleet operations SaaS platform, Driver App, trials, and related services.",
+      "desc_len": 109,
+      "h1": [
+        "Terms & Conditions"
+      ],
+      "h1_count": 1,
+      "word_count": 1787,
+      "canonical": "https://driveopsfleet.com/terms-and-conditions/",
+      "inlinks": 33,
+      "outlinks": 19,
+      "images_total": 3,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "Organization",
+        "SoftwareApplication",
+        "WebPage",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    }
+  ]
+}

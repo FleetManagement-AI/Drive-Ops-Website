@@ -11,9 +11,9 @@ import type { LucideIcon } from "lucide-react"
 import { siteConfig } from "@/config/site"
 
 const RECURRING_TRIPS_IMAGE =
-  "/images/features/Airport Trip Scheduling Dashboard.webp"
+  "/images/features/airport-trip-scheduling-dashboard.webp"
 const WORKFLOW_IMAGE =
-  "/images/features/Five-Step Recurring Trip Workflow.webp"
+  "/images/features/five-step-recurring-trip-workflow.webp"
 
 const SIGNUP_URL = siteConfig.signupUrl
 

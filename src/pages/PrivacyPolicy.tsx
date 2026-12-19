@@ -12,7 +12,7 @@ export default function PrivacyPolicyPage() {
         description={privacyPolicy.description}
         keywords="DriveOps privacy policy, fleet software privacy, GPS tracking privacy, WhatsApp fleet ops"
         canonicalUrl="/privacy-policy"
-        ogImage="/images/hero/DriveOps Live Fleet Management Dashboard.webp"
+        ogImage="/images/hero/driveops-live-fleet-management-dashboard.webp"
       />
       <Navbar />
       <main className="pt-20">

@@ -1,0 +1,70 @@
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "@id": "https://driveopsfleet.com/#software",
+  "name": "DriveOps",
+  "url": "https://driveopsfleet.com/",
+  "applicationCategory": "BusinessApplication",
+  "operatingSystem": "Web, Android",
+  "offers": [
+    {
+      "@type": "Offer",
+      "name": "Free",
+      "price": "0",
+      "priceCurrency": "INR",
+      "url": "https://driveopsfleet.com/pricing/",
+      "priceSpecification": {
+        "@type": "UnitPriceSpecification",
+        "price": "0",
+        "priceCurrency": "INR",
+        "billingDuration": 1,
+        "unitCode": "MON"
+      }
+    },
+    {
+      "@type": "Offer",
+      "name": "Basic",
+      "price": "999",
+      "priceCurrency": "INR",
+      "url": "https://driveopsfleet.com/pricing/",
+      "priceSpecification": {
+        "@type": "UnitPriceSpecification",
+        "price": "999",
+        "priceCurrency": "INR",
+        "billingDuration": 1,
+        "unitCode": "MON"
+      }
+    },
+    {
+      "@type": "Offer",
+      "name": "Professional",
+      "price": "2499",
+      "priceCurrency": "INR",
+      "url": "https://driveopsfleet.com/pricing/",
+      "priceSpecification": {
+        "@type": "UnitPriceSpecification",
+        "price": "2499",
+        "priceCurrency": "INR",
+        "billingDuration": 1,
+        "unitCode": "MON"
+      }
+    },
+    {
+      "@type": "Offer",
+      "name": "Enterprise",
+      "price": "5999",
+      "priceCurrency": "INR",
+      "url": "https://driveopsfleet.com/pricing/",
+      "priceSpecification": {
+        "@type": "UnitPriceSpecification",
+        "price": "5999",
+        "priceCurrency": "INR",
+        "billingDuration": 1,
+        "unitCode": "MON"
+      }
+    }
+  ],
+  "provider": {
+    "@id": "https://driveopsfleet.com/#organization"
+  }
+}

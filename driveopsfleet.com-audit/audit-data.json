@@ -1,0 +1,975 @@
+{
+  "meta": {
+    "domain": "driveopsfleet.com",
+    "url": "https://driveopsfleet.com/",
+    "audit_date": "2026-12-09",
+    "pages_crawled": 40,
+    "html_pages": 34,
+    "sitemap_urls": 31,
+    "data_sources": [
+      "render_page",
+      "sitemap_discovery",
+      "crawl_site",
+      "transport_check",
+      "page_checks",
+      "WebSearch (3 queries)",
+      "curl"
+    ],
+    "unavailable": [
+      "GSC",
+      "GA4",
+      "CrUX",
+      "PSI",
+      "DataForSEO",
+      "Playwright screenshots",
+      "Backlink APIs"
+    ]
+  },
+  "summary": {
+    "health_score": 72,
+    "business_type": "B2B SaaS (fleet management, India)",
+    "top_findings": [
+      "No content/blog and no third-party proof, so the brand is invisible in category and brand searches",
+      "Slashless URLs redirect through http:// and HSTS is missing",
+      "Six duplicate URL pairs rely on canonicals; several product pages under 100 words",
+      "Schema is solid but lacks offers, address and strong sameAs"
+    ],
+    "quick_wins": [
+      "Fix nginx absolute redirects and add HSTS",
+      "Shorten 5 meta descriptions (fix kit 04)",
+      "Add Offer schema (fix kit 02)",
+      "Create LinkedIn page and directory listings",
+      "Add image width/height on homepage"
+    ]
+  },
+  "categories": [
+    {
+      "name": "Technical SEO",
+      "score": 78,
+      "weight": 22,
+      "what_works": [
+        "HTTPS with valid Let's Encrypt cert (74 days left), TLS 1.3",
+        "www redirects to apex; robots.txt allows all and declares sitemap",
+        "Sitemap valid, 31 URLs, all canonical-clean",
+        "Unknown URLs return a real 404",
+        "Static assets: 1-year immutable cache",
+        "Pages are server-rendered (title, canonical, JSON-LD in raw HTML)"
+      ],
+      "findings": [
+        {
+          "title": "Slashless URLs redirect via http:// (2 hops)",
+          "severity": "Medium",
+          "description": "/contact, /faq, /product/drivers etc. 301 to http://driveopsfleet.com/<path>/ then 301 to https. Seen with curl -IL on 8 sampled URLs.",
+          "recommendation": "Set nginx absolute_redirect off so the first 301 stays on https.",
+          "effort": "Low",
+          "surface": "Hosting/DNS",
+          "verify_check": "curl -sIL https://driveopsfleet.com/contact shows one 301, no http:// Location."
+        },
+        {
+          "title": "No HSTS header",
+          "severity": "Medium",
+          "description": "transport_check: Strict-Transport-Security not sent. Also no Referrer-Policy, CSP or Permissions-Policy.",
+          "recommendation": "Add HSTS and Referrer-Policy (fix kit 05).",
+          "effort": "Low",
+          "surface": "Hosting/DNS",
+          "verify_check": "curl -sI shows strict-transport-security."
+        },
+        {
+          "title": "6 duplicate URL pairs rely on canonicals only",
+          "severity": "Medium",
+          "description": "e.g. /product/drivers/ canonical -> /features/driver-management/, /solutions/fleet-management/ -> /fleet-management-software-india/. All return 200 and are crawlable; crawl hit 6 more 301s from slashless variants.",
+          "recommendation": "301 the non-canonical twin and update internal links.",
+          "effort": "Medium",
+          "surface": "Codebase/CMS",
+          "verify_check": "Twin URLs return 301; crawl shows no canonical-to-other-URL pages."
+        },
+        {
+          "title": "Slashless URL variants are crawled",
+          "severity": "Low",
+          "description": "Crawler discovered both /faq and /faq/ forms (40 crawled vs 31 sitemap URLs). Internal links should use the final trailing-slash URL.",
+          "recommendation": "Link internally to trailing-slash URLs only.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "No internal link produces a 301 in a re-crawl."
+        }
+      ]
+    },
+    {
+      "name": "Content Quality",
+      "score": 62,
+      "weight": 23,
+      "what_works": [
+        "Clear category positioning (fleet software for Indian operators)",
+        "Dedicated page per feature and per vertical (31 indexable pages)",
+        "Local relevance: Malayalam/Hindi Driver App, WhatsApp-first workflows, INR pricing"
+      ],
+      "findings": [
+        {
+          "title": "No blog or educational content",
+          "severity": "High",
+          "description": "Zero guides, comparisons or how-to pages. Competitors in searches (Fleetx blog, TeleCRM guide) win informational queries.",
+          "recommendation": "Publish 6-10 pillar/support articles (see content gaps).",
+          "effort": "High",
+          "surface": "Codebase/CMS",
+          "verify_check": "Pages indexed and receiving impressions in GSC within 60 days."
+        },
+        {
+          "title": "Thin product pages",
+          "severity": "Medium",
+          "description": "Word counts: trip-sheets 98, alerts 88, recurring-trips 97, notifications 101, customers 99, contact 69 (crawl word_count).",
+          "recommendation": "Expand each to 300+ words with use case, workflow steps, screenshot and FAQ.",
+          "effort": "Medium",
+          "surface": "Codebase/CMS",
+          "verify_check": "word_count >= 300 on re-crawl."
+        },
+        {
+          "title": "No proof / E-E-A-T signals",
+          "severity": "High",
+          "description": "No customer names, case studies, testimonials, founder/team page, or founding details found. Only Instagram and Facebook profiles.",
+          "recommendation": "Add 2-3 customer stories (with permission), an About/team page and review-directory listings. Never fabricate numbers.",
+          "effort": "Medium",
+          "surface": "Codebase/CMS",
+          "verify_check": "About page and case studies live and linked from footer."
+        },
+        {
+          "title": "Header/footer brand spelled 'Drive Ops'",
+          "severity": "Low",
+          "description": "Wordmark text reads 'Drive Ops' while titles/schema say 'DriveOps'.",
+          "recommendation": "Standardise on DriveOps.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "Single spelling site-wide."
+        }
+      ]
+    },
+    {
+      "name": "On-Page SEO",
+      "score": 80,
+      "weight": 20,
+      "what_works": [
+        "All 31 indexable pages have one title, one H1, canonical",
+        "Titles 25-61 chars, consistent '| DriveOps' pattern",
+        "Clean heading hierarchy, zero skipped levels on homepage"
+      ],
+      "findings": [
+        {
+          "title": "Over-long meta descriptions",
+          "severity": "Medium",
+          "description": "Homepage 193 chars, fleet-management-software-india 185, pricing 170, goods-transport 166, solutions/fleet-management 167.",
+          "recommendation": "Shorten to 120-155 chars (fix kit 04).",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "desc_len <= 160 on re-crawl."
+        },
+        {
+          "title": "Very short description",
+          "severity": "Low",
+          "description": "/product/trip-sheets 72 chars, alerts 91, recurring-trips 94, notifications 97.",
+          "recommendation": "Write 120-155 char descriptions.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "desc_len >= 110."
+        },
+        {
+          "title": "Generic titles on product pages",
+          "severity": "Low",
+          "description": "Several titles omit the search phrase (e.g. 'Fleet Driver Registry', 'Fleet Operational Insights').",
+          "recommendation": "Lead with searcher phrasing, e.g. 'Driver Management Software for Fleets'.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "Titles match target keywords."
+        }
+      ]
+    },
+    {
+      "name": "Schema / Structured Data",
+      "score": 70,
+      "weight": 10,
+      "what_works": [
+        "Valid JSON-LD graph on every page: Organization, WebSite, SoftwareApplication, WebPage, BreadcrumbList",
+        "FAQPage on 22 pages, FAQ answers visible on page"
+      ],
+      "findings": [
+        {
+          "title": "SoftwareApplication lacks offers",
+          "severity": "Medium",
+          "description": "Prices (Free, 999, 2,499, 5,999 INR) are on the pricing page but not in schema.",
+          "recommendation": "Add Offer nodes (fix kit 02).",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "Rich Results Test / validator shows offers."
+        },
+        {
+          "title": "Organization sameAs limited, no address",
+          "severity": "Low",
+          "description": "sameAs lists only Instagram and a Facebook profile.php URL; no address or LinkedIn.",
+          "recommendation": "Apply fix kit 01; add LinkedIn and directory profiles once they exist.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "sameAs has 3+ verified profiles."
+        },
+        {
+          "title": "Same 5-node graph repeated on every page, breadcrumbs one level deep",
+          "severity": "Low",
+          "description": "Inner pages carry a SoftwareApplication node describing the whole product; breadcrumb on homepage has a single item.",
+          "recommendation": "Use page-specific WebPage/Service nodes and real multi-level BreadcrumbList.",
+          "effort": "Medium",
+          "surface": "Codebase/CMS",
+          "verify_check": "Breadcrumb depth matches URL depth."
+        },
+        {
+          "title": "FAQPage markup gives no Google rich result",
+          "severity": "Info",
+          "description": "Google limits FAQ rich results to authoritative government/health sites since 2023; markup is harmless but not a ranking lever.",
+          "recommendation": "Keep visible FAQs for users and AI answers; do not expect SERP expansion.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "n/a"
+        }
+      ]
+    },
+    {
+      "name": "Performance (CWV)",
+      "score": 74,
+      "weight": 10,
+      "what_works": [
+        "Hero image preloaded with fetchpriority=high",
+        "HTML 129 KB (gzip), immutable asset caching",
+        "Preconnect for fonts"
+      ],
+      "findings": [
+        {
+          "title": "No field or lab CWV data collected (estimated score)",
+          "severity": "Info",
+          "description": "No CrUX, PSI key or GSC available this run; score is a structural estimate only.",
+          "recommendation": "Run PageSpeed Insights / connect CrUX and GSC.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "LCP <2.5s, INP <200ms, CLS <0.1 on mobile."
+        },
+        {
+          "title": "6 of 19 homepage images missing width/height",
+          "severity": "Medium",
+          "description": "e.g. /images/Modern Fleet Management Hero Scene.webp and solution tiles.",
+          "recommendation": "Add width and height attributes.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "page_checks images.missing_dimensions = 0."
+        },
+        {
+          "title": "GTM and GA4 both injected",
+          "severity": "Low",
+          "description": "Home loads gtm.js (GTM-NKVP9HBB) and gtag.js (G-2YPW68FRJK) separately; duplicate tag loading adds requests.",
+          "recommendation": "Load GA4 through GTM only (or drop GTM).",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "One analytics loader in network panel."
+        }
+      ]
+    },
+    {
+      "name": "AI Search Readiness",
+      "score": 58,
+      "weight": 10,
+      "what_works": [
+        "robots.txt allows all crawlers incl. AI bots",
+        "Server-rendered content readable without JS",
+        "Direct, plain-language answers in FAQs"
+      ],
+      "findings": [
+        {
+          "title": "No llms.txt",
+          "severity": "Low",
+          "description": "/llms.txt returns 404. Optional and ignored by Google Search.",
+          "recommendation": "Publish draft from fix kit 03 if desired.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "/llms.txt returns 200."
+        },
+        {
+          "title": "Brand not found in assistant-style searches",
+          "severity": "High",
+          "description": "3 WebSearch checks (brand, taxi software India pricing, self-drive rental software India) returned no result for driveopsfleet.com; results were dominated by Capterra, SoftwareSuggest, Fleetx.",
+          "recommendation": "Build third-party presence: directory listings, case studies, comparison content.",
+          "effort": "High",
+          "surface": "Off-Site Accounts",
+          "verify_check": "Brand query returns the site within 30 days of indexing."
+        },
+        {
+          "title": "Thin entity footprint",
+          "severity": "Medium",
+          "description": "Only Instagram and an ID-based Facebook URL; no LinkedIn, GBP, directories, Wikidata.",
+          "recommendation": "Create profiles per fix kit 05.",
+          "effort": "Medium",
+          "surface": "Off-Site Accounts",
+          "verify_check": "3+ matching profiles link back."
+        }
+      ]
+    },
+    {
+      "name": "Images",
+      "score": 80,
+      "weight": 5,
+      "what_works": [
+        "0 images missing alt on homepage",
+        "WebP used for hero and solutions"
+      ],
+      "findings": [
+        {
+          "title": "Image file names contain spaces",
+          "severity": "Low",
+          "description": "e.g. /images/hero/DriveOps Live Fleet Management Dashboard.webp, also used unencoded in og:image.",
+          "recommendation": "Rename to hyphenated lowercase and update references.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "og:image URL has no spaces; Facebook debugger fetches it."
+        },
+        {
+          "title": "OG image is a dashboard screenshot",
+          "severity": "Info",
+          "description": "og:image reuses the hero UI screenshot on pages checked; dimensions not verified.",
+          "recommendation": "Use 1200x630 branded share image per section.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "Share preview renders correctly."
+        }
+      ]
+    }
+  ],
+  "keyword_opportunities": {
+    "data_source": "WebSearch (zero-paid-tool fallback)",
+    "note": "Monthly search volume, difficulty and positions are unmeasured without a paid keyword tool or GSC; difficulty is qualitative from observed SERPs.",
+    "items": [
+      {
+        "keyword": "fleet management software india",
+        "cluster": "Core",
+        "intent": "Commercial",
+        "est_difficulty": "High (SERP-inferred: Fleetx, Capterra, SoftwareSuggest)",
+        "opportunity": "Medium",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "current_ranking": "Not in top 10 (WebSearch)",
+        "serp_features": [],
+        "recommended_action": "Optimize existing URL",
+        "target_url": "https://driveopsfleet.com/fleet-management-software-india/"
+      },
+      {
+        "keyword": "taxi fleet management software india",
+        "cluster": "Taxi",
+        "intent": "Commercial",
+        "est_difficulty": "Medium",
+        "opportunity": "High",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "current_ranking": "Not in top 10 (WebSearch)",
+        "serp_features": [],
+        "recommended_action": "Optimize existing URL",
+        "target_url": "https://driveopsfleet.com/solutions/taxi-cab-fleets/"
+      },
+      {
+        "keyword": "taxi dispatch software india",
+        "cluster": "Taxi",
+        "intent": "Commercial",
+        "est_difficulty": "Medium",
+        "opportunity": "High",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "current_ranking": "Not checked (no paid tool)",
+        "serp_features": [],
+        "recommended_action": "Optimize existing URL",
+        "target_url": "https://driveopsfleet.com/product/trips-dispatch/"
+      },
+      {
+        "keyword": "cab operator software",
+        "cluster": "Taxi",
+        "intent": "Commercial",
+        "est_difficulty": "Medium",
+        "opportunity": "Medium",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "current_ranking": "Not checked (no paid tool)",
+        "serp_features": [],
+        "recommended_action": "Optimize existing URL",
+        "target_url": "https://driveopsfleet.com/solutions/taxi-cab-fleets/"
+      },
+      {
+        "keyword": "self drive car rental software india",
+        "cluster": "Rental",
+        "intent": "Commercial",
+        "est_difficulty": "Medium",
+        "opportunity": "High",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "current_ranking": "Not in top 10 (WebSearch)",
+        "serp_features": [],
+        "recommended_action": "Optimize existing URL",
+        "target_url": "https://driveopsfleet.com/solutions/self-drive-rentals/"
+      },
+      {
+        "keyword": "car rental management software",
+        "cluster": "Rental",
+        "intent": "Commercial",
+        "est_difficulty": "Medium",
+        "opportunity": "Medium",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "current_ranking": "Not checked (no paid tool)",
+        "serp_features": [],
+        "recommended_action": "Optimize existing URL",
+        "target_url": "https://driveopsfleet.com/product/rentals/"
+      },
+      {
+        "keyword": "travel agency vehicle management software",
+        "cluster": "Tour",
+        "intent": "Commercial",
+        "est_difficulty": "Low",
+        "opportunity": "Medium",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "current_ranking": "Not checked (no paid tool)",
+        "serp_features": [],
+        "recommended_action": "Optimize existing URL",
+        "target_url": "https://driveopsfleet.com/solutions/travel-tour-operators/"
+      },
+      {
+        "keyword": "corporate employee transport software",
+        "cluster": "Corporate",
+        "intent": "Commercial",
+        "est_difficulty": "Medium",
+        "opportunity": "Medium",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "current_ranking": "Not checked (no paid tool)",
+        "serp_features": [],
+        "recommended_action": "Optimize existing URL",
+        "target_url": "https://driveopsfleet.com/solutions/corporate-transport/"
+      },
+      {
+        "keyword": "truck fleet management software india",
+        "cluster": "Goods",
+        "intent": "Commercial",
+        "est_difficulty": "High",
+        "opportunity": "Low",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "current_ranking": "Not checked (no paid tool)",
+        "serp_features": [],
+        "recommended_action": "Optimize existing URL",
+        "target_url": "https://driveopsfleet.com/solutions/goods-transport/"
+      },
+      {
+        "keyword": "vehicle document expiry tracking software",
+        "cluster": "Compliance",
+        "intent": "Commercial",
+        "est_difficulty": "Low",
+        "opportunity": "High",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "current_ranking": "Not checked (no paid tool)",
+        "serp_features": [],
+        "recommended_action": "Optimize existing URL",
+        "target_url": "https://driveopsfleet.com/product/compliance/"
+      },
+      {
+        "keyword": "driver app for taxi fleet",
+        "cluster": "Driver App",
+        "intent": "Commercial",
+        "est_difficulty": "Low",
+        "opportunity": "Medium",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "current_ranking": "Not checked (no paid tool)",
+        "serp_features": [],
+        "recommended_action": "Optimize existing URL",
+        "target_url": "https://driveopsfleet.com/product/driver-app/"
+      },
+      {
+        "keyword": "fleet fuel log software",
+        "cluster": "Fuel",
+        "intent": "Commercial",
+        "est_difficulty": "Low",
+        "opportunity": "Medium",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "current_ranking": "Not checked (no paid tool)",
+        "serp_features": [],
+        "recommended_action": "Optimize existing URL",
+        "target_url": "https://driveopsfleet.com/product/fuel/"
+      },
+      {
+        "keyword": "vehicle maintenance management software india",
+        "cluster": "Maintenance",
+        "intent": "Commercial",
+        "est_difficulty": "Medium",
+        "opportunity": "Medium",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "current_ranking": "Not checked (no paid tool)",
+        "serp_features": [],
+        "recommended_action": "Optimize existing URL",
+        "target_url": "https://driveopsfleet.com/product/maintenance/"
+      },
+      {
+        "keyword": "whatsapp review collection for taxi operators",
+        "cluster": "Reviews",
+        "intent": "Commercial",
+        "est_difficulty": "Low",
+        "opportunity": "High",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "current_ranking": "Not checked (no paid tool)",
+        "serp_features": [],
+        "recommended_action": "Optimize existing URL",
+        "target_url": "https://driveopsfleet.com/product/reviews/"
+      },
+      {
+        "keyword": "fleet management software pricing india",
+        "cluster": "Pricing",
+        "intent": "Transactional",
+        "est_difficulty": "Medium",
+        "opportunity": "Medium",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "current_ranking": "Not checked (no paid tool)",
+        "serp_features": [],
+        "recommended_action": "Optimize existing URL",
+        "target_url": "https://driveopsfleet.com/pricing/"
+      },
+      {
+        "keyword": "DriveOps",
+        "cluster": "Brand",
+        "intent": "Navigational",
+        "est_difficulty": "Low",
+        "opportunity": "High",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "current_ranking": "Not in top 10 (WebSearch)",
+        "serp_features": [],
+        "recommended_action": "Optimize existing URL",
+        "target_url": "https://driveopsfleet.com/"
+      },
+      {
+        "keyword": "taxi trip sheet format",
+        "cluster": "Education",
+        "intent": "Informational",
+        "est_difficulty": "Low",
+        "opportunity": "High",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "current_ranking": "Not checked (no paid tool)",
+        "serp_features": [],
+        "recommended_action": "Create dedicated page",
+        "target_url": "https://driveopsfleet.com/blog/taxi-trip-sheet-format/"
+      },
+      {
+        "keyword": "how to track vehicle document expiry",
+        "cluster": "Education",
+        "intent": "Informational",
+        "est_difficulty": "Low",
+        "opportunity": "High",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "current_ranking": "Not checked (no paid tool)",
+        "serp_features": [],
+        "recommended_action": "Create dedicated page",
+        "target_url": "https://driveopsfleet.com/blog/vehicle-document-expiry-tracking/"
+      }
+    ]
+  },
+  "paa_and_questions": {
+    "data_source": "Question-mining fallback (live Google PAA box hidden in WebSearch)",
+    "items": [
+      {
+        "question": "How much does fleet management software cost in India?",
+        "source_type": "inferred_question",
+        "intent": "Commercial",
+        "funnel_stage": "MOFU",
+        "answered_on_site": true,
+        "target_url": "https://driveopsfleet.com/pricing/",
+        "serp_format": "Comparison table"
+      },
+      {
+        "question": "What is a trip sheet for a taxi operator?",
+        "source_type": "inferred_question",
+        "intent": "Informational",
+        "funnel_stage": "TOFU",
+        "answered_on_site": false,
+        "target_url": "https://driveopsfleet.com/blog/taxi-trip-sheet-format/",
+        "serp_format": "Direct answer block"
+      },
+      {
+        "question": "How do I track vehicle insurance and permit expiry?",
+        "source_type": "inferred_question",
+        "intent": "Informational",
+        "funnel_stage": "TOFU",
+        "answered_on_site": true,
+        "target_url": "https://driveopsfleet.com/product/compliance/",
+        "serp_format": "How-to steps"
+      },
+      {
+        "question": "Can a fleet app work in Malayalam or Hindi?",
+        "source_type": "inferred_question",
+        "intent": "Informational",
+        "funnel_stage": "MOFU",
+        "answered_on_site": true,
+        "target_url": "https://driveopsfleet.com/product/driver-app/",
+        "serp_format": "Direct answer block"
+      },
+      {
+        "question": "What software do self-drive rental businesses need?",
+        "source_type": "inferred_question",
+        "intent": "Commercial",
+        "funnel_stage": "MOFU",
+        "answered_on_site": false,
+        "target_url": "https://driveopsfleet.com/solutions/self-drive-rentals/",
+        "serp_format": "Checklist"
+      },
+      {
+        "question": "Does review collection on WhatsApp publish to Google?",
+        "source_type": "inferred_question",
+        "intent": "Informational",
+        "funnel_stage": "BOFU",
+        "answered_on_site": true,
+        "target_url": "https://driveopsfleet.com/product/reviews/",
+        "serp_format": "Direct answer block"
+      },
+      {
+        "question": "How do I dispatch trips to drivers with accept/reject?",
+        "source_type": "inferred_question",
+        "intent": "Informational",
+        "funnel_stage": "MOFU",
+        "answered_on_site": true,
+        "target_url": "https://driveopsfleet.com/product/trips-dispatch/",
+        "serp_format": "How-to steps"
+      },
+      {
+        "question": "DriveOps vs Zoyride or FleetUp?",
+        "source_type": "inferred_question",
+        "intent": "Commercial",
+        "funnel_stage": "BOFU",
+        "answered_on_site": false,
+        "target_url": "https://driveopsfleet.com/compare/",
+        "serp_format": "Comparison table"
+      }
+    ]
+  },
+  "competitor_comparison": {
+    "selection_method": "Vendors appearing in WebSearch results for India taxi, fleet and self-drive rental software queries",
+    "competitors": [
+      "fleetx.io",
+      "Zoyride",
+      "FleetUp India"
+    ],
+    "dimensions": [
+      {
+        "dimension": "Educational content",
+        "your_site": "None",
+        "competitors": "Fleetx runs an extensive blog and guides",
+        "winner": "Competitors"
+      },
+      {
+        "dimension": "Third-party listings",
+        "your_site": "Not found on Capterra India / SoftwareSuggest",
+        "competitors": "All three listed on Capterra or SoftwareSuggest",
+        "winner": "Competitors"
+      },
+      {
+        "dimension": "Published pricing",
+        "your_site": "Four INR tiers on page",
+        "competitors": "Most hide pricing (per WebSearch)",
+        "winner": "DriveOps"
+      },
+      {
+        "dimension": "Vertical landing pages",
+        "your_site": "5 solution pages",
+        "competitors": "Mixed; FleetUp targets chauffeur rentals only",
+        "winner": "Comparable"
+      }
+    ]
+  },
+  "content_gaps": [
+    {
+      "topic": "Competitor comparison / alternatives pages",
+      "gap_type": "Missing comparison",
+      "funnel_stage": "BOFU",
+      "why_it_matters": "Directory results show buyers compare Zoyride, FleetUp, MyTaxiCRM",
+      "recommended_format": "Comparison page",
+      "priority": "High",
+      "effort": "Medium"
+    },
+    {
+      "topic": "Taxi trip sheet and duty slip guide",
+      "gap_type": "Missing page",
+      "funnel_stage": "TOFU",
+      "why_it_matters": "Own product has trip sheets but no educational entry point",
+      "recommended_format": "Guide + template",
+      "priority": "High",
+      "effort": "Low"
+    },
+    {
+      "topic": "Vehicle document compliance checklist (India)",
+      "gap_type": "Missing page",
+      "funnel_stage": "TOFU",
+      "why_it_matters": "Compliance page is 294 words and sole coverage",
+      "recommended_format": "Guide",
+      "priority": "High",
+      "effort": "Medium"
+    },
+    {
+      "topic": "Customer proof and case studies",
+      "gap_type": "Missing proof",
+      "funnel_stage": "BOFU",
+      "why_it_matters": "No testimonials or customers shown",
+      "recommended_format": "Case study",
+      "priority": "High",
+      "effort": "Medium"
+    },
+    {
+      "topic": "Fleet software buyer's guide for Indian operators",
+      "gap_type": "Missing page",
+      "funnel_stage": "MOFU",
+      "why_it_matters": "Category queries are won by listicles and vendor blogs",
+      "recommended_format": "Guide",
+      "priority": "Medium",
+      "effort": "High"
+    },
+    {
+      "topic": "About / team page",
+      "gap_type": "Missing proof",
+      "funnel_stage": "BOFU",
+      "why_it_matters": "No entity or authorship signals",
+      "recommended_format": "About page",
+      "priority": "Medium",
+      "effort": "Low"
+    }
+  ],
+  "ai_readiness": {
+    "summary": "Crawlable and server-rendered with open robots policy, but near-zero third-party footprint and no llms.txt.",
+    "score": 58,
+    "citability_score": null,
+    "agentic_fraction": "Not measured",
+    "llms_txt": "Missing",
+    "crawlers": {
+      "*": "Allowed (robots.txt Allow: /)"
+    }
+  },
+  "assistant_visibility": {
+    "tested_date": "2026-12-09",
+    "recheck_date": "2027-01-08",
+    "method": "Search & Entity Grounding Check (WebSearch Proxy)",
+    "disclaimer": "Point-in-time directional snapshot from a web-search proxy, not a live assistant scrape; results vary by session and location.",
+    "queries": [
+      {
+        "query": "DriveOps fleet management software India driveopsfleet.com",
+        "query_type": "Brand",
+        "appeared": false,
+        "domain_cited": false,
+        "sources_cited": [
+          "blog.fleetx.io",
+          "capterra.in",
+          "softwaresuggest.com"
+        ],
+        "factual_errors": "None observed (brand absent)"
+      },
+      {
+        "query": "fleet management software for taxi operators India pricing",
+        "query_type": "Category",
+        "appeared": false,
+        "domain_cited": false,
+        "sources_cited": [
+          "capterra.in",
+          "slashdot.org",
+          "sourceforge.net"
+        ],
+        "factual_errors": "None"
+      },
+      {
+        "query": "self drive car rental management software India",
+        "query_type": "Use-Case",
+        "appeared": false,
+        "domain_cited": false,
+        "sources_cited": [
+          "capterra.in",
+          "provab.com",
+          "telecrm.in"
+        ],
+        "factual_errors": "None"
+      }
+    ]
+  },
+  "offsite_entity": {
+    "canonical_name": "DriveOps",
+    "alternate_names": [
+      "Drive Ops"
+    ],
+    "profiles": [
+      {
+        "platform": "Instagram",
+        "url": "https://www.instagram.com/driveopsfleet",
+        "links_to_site": null,
+        "name_match": "Exact",
+        "facts_status": "Not verified",
+        "notes": "Not fetched in this audit"
+      },
+      {
+        "platform": "Facebook",
+        "url": "https://www.facebook.com/profile.php?id=61593885576574",
+        "links_to_site": null,
+        "name_match": "Not verified",
+        "facts_status": "Not verified",
+        "notes": "ID-based URL; claim vanity URL"
+      }
+    ],
+    "fact_contradictions": []
+  },
+  "fix_kit": {
+    "fixes_dir": "fixes/",
+    "unconfirmed_facts": [
+      "Plan prices still current",
+      "LinkedIn company page URL",
+      "Directory profile URLs",
+      "24/7 support and Kochi office visits",
+      "Founding year, customer counts, ratings",
+      "Descriptions for goods-transport and trip-sheets"
+    ],
+    "files": [
+      {
+        "filename": "01-organization-schema.jsonld",
+        "type": "jsonld",
+        "title": "Organization JSON-LD",
+        "target": "Homepage head",
+        "impact": "Medium",
+        "effort": "Low",
+        "ready_to_paste": false
+      },
+      {
+        "filename": "02-software-schema.jsonld",
+        "type": "jsonld",
+        "title": "SoftwareApplication with Offers",
+        "target": "Homepage head",
+        "impact": "Medium",
+        "effort": "Low",
+        "ready_to_paste": false
+      },
+      {
+        "filename": "03-robots-or-llms.txt",
+        "type": "txt",
+        "title": "robots.txt and llms.txt",
+        "target": "Site root",
+        "impact": "Low",
+        "effort": "Low",
+        "ready_to_paste": false
+      },
+      {
+        "filename": "04-titles-and-descriptions.csv",
+        "type": "csv",
+        "title": "Titles and descriptions",
+        "target": "Helmet metadata",
+        "impact": "Medium",
+        "effort": "Low",
+        "ready_to_paste": false
+      },
+      {
+        "filename": "05-copy-and-offsite.md",
+        "type": "md",
+        "title": "Redirect, HSTS, copy, profiles",
+        "target": "nginx / site / off-site",
+        "impact": "High",
+        "effort": "Low",
+        "ready_to_paste": false
+      }
+    ]
+  },
+  "supplementary": {
+    "backlinks": {
+      "status": "Not collected"
+    },
+    "sxo": {
+      "note": "Pages match SaaS product intent; missing comparison/informational page types seen in SERPs"
+    },
+    "visual_mobile": {
+      "status": "Not collected (no Playwright screenshots)"
+    }
+  },
+  "limitations": [
+    "No GSC/GA4/CrUX/PSI: no traffic, indexation or CWV field data.",
+    "Keyword volumes/positions unmeasured; SERP checks via 3 WebSearch queries only.",
+    "Specialist subagents not spawned; analysis run inline on a 40-page crawl.",
+    "No screenshots or backlink data; Instagram/Facebook profiles not fetched.",
+    "Performance score is a structural estimate."
+  ],
+  "recheck": {
+    "target_date": "2027-01-08",
+    "checks": [
+      "Re-run the 3 assistant queries plus 3 new ones",
+      "Rich Results Test on homepage",
+      "curl redirect and HSTS checks",
+      "Search Console indexation and impressions"
+    ]
+  },
+  "action_plan": {
+    "phases": [
+      {
+        "name": "Phase 1: Critical Fixes",
+        "timeframe": "Week 1",
+        "items": [
+          "Fix http:// redirect hop",
+          "Add HSTS and Referrer-Policy",
+          "Shorten 5 meta descriptions",
+          "Image width/height on homepage"
+        ]
+      },
+      {
+        "name": "Phase 2: High-Impact Improvements",
+        "timeframe": "Weeks 2-3",
+        "items": [
+          "Offer schema and Organization update",
+          "301 six duplicate URL pairs",
+          "Expand 6 thin pages",
+          "Create LinkedIn page and directory listings"
+        ]
+      },
+      {
+        "name": "Phase 3: Content & Authority",
+        "timeframe": "Month 2",
+        "items": [
+          "About page and 2-3 case studies",
+          "Trip sheet and compliance guides",
+          "Comparison pages"
+        ]
+      },
+      {
+        "name": "Phase 4: Monitoring & Iteration",
+        "timeframe": "Ongoing",
+        "items": [
+          "Connect GSC and GA4",
+          "30-day recheck",
+          "Monthly content cadence"
+        ]
+      }
+    ]
+  },
+  "artifacts": {
+    "findings_dir": "findings/",
+    "screenshots_dir": "screenshots/",
+    "fixes_dir": "fixes/"
+  }
+}

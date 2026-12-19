@@ -10,7 +10,7 @@ import {
 import type { LucideIcon } from "lucide-react"
 
 const FLEET_CARE_IMAGE =
-  "/images/features/Vehicle Maintenance Dashboard.webp"
+  "/images/features/vehicle-maintenance-dashboard.webp"
 
 type CapabilityItem = {
   title: string

@@ -122,14 +122,14 @@ export default function WhatsAppOpsSection() {
               </span>
             </div>
 
-            <h2 className="font-manrope mt-2.5 text-[30px] font-extrabold leading-[1.06] tracking-[-0.03em] text-[#102A56] sm:text-[36px] lg:text-[40px] xl:text-[44px]">
+            <h2 className="font-heading mt-2.5 text-[30px] font-bold leading-[1.2] tracking-[-0.015em] text-[#102A56] sm:text-[36px] lg:text-[42px] xl:text-[44px]">
               Your WhatsApp. Your customers.{" "}
               <span className="block bg-gradient-to-r from-[#2563EB] via-[#1D4ED8] to-[#0891B2] bg-clip-text text-transparent">
                 Your entire fleet business.
               </span>
             </h2>
 
-            <p className="mt-2.5 max-w-[490px] text-[13.5px] font-normal leading-[1.5] text-[#475569] sm:text-[14px]">
+            <p className="mt-2.5 max-w-[490px] text-[15.5px] font-medium leading-[1.5] tracking-normal text-[#475569] sm:text-[17px]">
               Connect your own WhatsApp Business account and manage
               conversations, enquiries, bookings, trip updates, reviews and
               promotions — directly from DriveOps.
@@ -153,10 +153,10 @@ export default function WhatsAppOpsSection() {
                       />
                     </div>
                     <div className="min-w-0">
-                      <h3 className="font-manrope text-[15px] font-extrabold leading-snug tracking-[-0.015em] text-[#102A56] sm:text-[16px]">
+                      <h3 className="font-heading text-[16px] font-bold leading-snug tracking-[-0.01em] text-[#102A56] sm:text-[19px]">
                         {feature.title}
                       </h3>
-                      <p className="mt-0.5 text-[12.5px] font-normal leading-[1.4] text-[#475569] sm:text-[13px]">
+                      <p className="mt-0.5 text-[14.5px] font-medium leading-[1.5] tracking-normal text-[#475569] sm:text-[15px]">
                         {feature.description}
                       </p>
                     </div>
@@ -172,6 +172,8 @@ export default function WhatsAppOpsSection() {
               <img
                 src="/images/features/whatsapp_features.webp"
                 alt="DriveOps WhatsApp Inbox dashboard showing customer conversations, trip update notification, booking confirmation card, and customer review request card"
+                width={1536}
+                height={1024}
                 className="block h-auto w-full max-w-full object-contain"
                 loading="lazy"
                 decoding="async"
@@ -241,6 +243,8 @@ export default function WhatsAppOpsSection() {
                 <img
                   src="/images/features/whatsapp_campaign_phone_message.webp"
                   alt="WhatsApp promotional campaign preview from DriveOps Travel showing Explore Kerala with us travel banner, holiday packages message, and View Packages button"
+                  width={1086}
+                  height={1448}
                   className="block h-auto w-full object-contain"
                   loading="lazy"
                   decoding="async"

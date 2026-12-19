@@ -1,125 +1,229 @@
 import { Link } from "react-router-dom"
+import { motion, useReducedMotion } from "framer-motion"
 import {
   ArrowRight,
+  BarChart3,
+  Calendar,
+  CalendarCheck,
+  Car,
   CheckCircle2,
-  Monitor,
+  IndianRupee,
+  Layers,
   Smartphone,
+  Wrench,
+  Zap,
 } from "lucide-react"
 import { FaWhatsapp } from "react-icons/fa"
 import { siteConfig } from "@/config/site"
 
-const PRODUCT_PILLARS = [
+const FEATURE_TILES = [
   {
-    icon: Monitor,
-    title: "Fleet Console",
-    subtitle: "Run & manage operations",
-    cardClass: "border-blue-200/90 bg-blue-50/90",
-    iconClass: "bg-blue-100 text-[#2563EB]",
+    icon: Car,
+    label: "Fleet Management",
+    tileClass: "bg-blue-50/90 border-blue-200/80",
+    iconClass: "bg-blue-100/90 text-[#2563EB]",
+  },
+  {
+    icon: CalendarCheck,
+    label: "Trips & Dispatch",
+    tileClass: "bg-sky-50/90 border-sky-200/80",
+    iconClass: "bg-sky-100/90 text-[#2563EB]",
   },
   {
     icon: Smartphone,
-    title: "Driver App",
-    subtitle: "On-road operations",
-    cardClass: "border-indigo-200/90 bg-indigo-50/90",
-    iconClass: "bg-indigo-100 text-indigo-600",
+    label: "Driver App",
+    tileClass: "bg-indigo-50/90 border-indigo-200/80",
+    iconClass: "bg-indigo-100/90 text-indigo-600",
   },
   {
     icon: FaWhatsapp,
-    title: "WhatsApp First",
-    subtitle: "Instant trip & status updates",
-    cardClass: "border-emerald-200/90 bg-emerald-50/90",
-    iconClass: "bg-emerald-100 text-[#16A34A]",
+    label: "WhatsApp Operations",
+    tileClass: "bg-emerald-50/90 border-emerald-200/80",
+    iconClass: "bg-emerald-100/90 text-[#16A34A]",
+  },
+  {
+    icon: BarChart3,
+    label: "Reports & Analytics",
+    tileClass: "bg-violet-50/90 border-violet-200/80",
+    iconClass: "bg-violet-100/90 text-indigo-600",
   },
 ] as const
 
 const TRUST_INDICATORS = [
-  "No credit card",
   "Quick setup",
+  "No credit card required",
   "Built for Indian operators",
 ] as const
 
+const CAPABILITY_ITEMS = [
+  { icon: Zap, label: "Fleet Operations" },
+  { icon: IndianRupee, label: "Finance & Expenses" },
+  { icon: Wrench, label: "Maintenance & Compliance" },
+  { icon: Car, label: "Rental Management" },
+  { icon: Layers, label: "Unified Platform" },
+] as const
+
 export default function HeroSection() {
+  const prefersReducedMotion = useReducedMotion()
+
   return (
     <section
-      className="relative flex min-h-[82vh] w-full items-center overflow-x-clip pt-24 pb-10 sm:pt-28 sm:pb-12 lg:min-h-[calc(100vh-1rem)] lg:pt-24 lg:pb-12 xl:pt-28 xl:pb-14"
+      className="relative flex w-full flex-col justify-between overflow-x-clip pt-24 pb-6 sm:pt-28 sm:pb-8 lg:min-h-[820px] lg:pt-24 lg:pb-7 xl:pt-28"
       style={{
         background:
-          "linear-gradient(115deg, #A7C2FF 0%, #B9DFFF 38%, #A5E9F7 72%, #72E3F5 100%)",
+          "linear-gradient(135deg, #F0F7FF 0%, #DFEEFF 42%, #CBEBFF 74%, #BAE6FD 100%)",
       }}
       aria-label="DriveOps product overview"
     >
-      {/* Subtle radial light highlights for airy depth */}
-      <div
-        className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_16%_20%,rgba(244,250,255,0.65)_0%,transparent_54%)]"
-        aria-hidden="true"
-      />
-      <div
-        className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_76%_54%,rgba(244,250,255,0.55)_0%,transparent_52%)]"
-        aria-hidden="true"
-      />
+      {/* Layered atmospheric sky, mountains, greenery and curved road */}
+      <div className="pointer-events-none absolute inset-0 overflow-hidden" aria-hidden="true">
+        {/* Soft radial highlights for text contrast and airy depth */}
+        <div className="absolute -left-24 -top-24 h-[460px] w-[620px] rounded-full bg-[radial-gradient(ellipse_at_center,rgba(255,255,255,0.82)_0%,transparent_70%)]" />
+        <div className="absolute right-[8%] top-[12%] h-[420px] w-[540px] rounded-full bg-[radial-gradient(ellipse_at_center,rgba(255,255,255,0.68)_0%,transparent_72%)]" />
 
-      <div className="relative z-10 mx-auto w-full max-w-[1640px] px-5 sm:px-8 lg:pl-10 lg:pr-3 xl:pl-12 xl:pr-4">
-        <div className="grid grid-cols-1 items-center gap-8 md:grid-cols-[minmax(0,43fr)_minmax(0,57fr)] md:gap-4 lg:grid-cols-[minmax(0,40fr)_minmax(0,60fr)] lg:gap-4">
-          {/* Left column — ~40% on desktop */}
-          <div className="relative z-10 min-w-0">
-            <h1 className="font-manrope-hero text-[36px] leading-[1.04] tracking-[-0.035em] text-[#102A56] sm:text-[44px] md:text-[42px] lg:text-[56px] xl:text-[62px] 2xl:text-[64px]">
-              Your fleet. Your drivers. Your operations.{" "}
-              <span className="bg-gradient-to-r from-[#2563EB] via-[#1D4ED8] to-[#0891B2] bg-clip-text text-transparent">
-                All connected.
+        {/* Subtle white clouds */}
+        <svg
+          className="absolute left-[42%] top-14 hidden h-20 w-56 text-white/75 md:block"
+          viewBox="0 0 220 80"
+          fill="currentColor"
+        >
+          <path d="M36 66h146c15 0 26-10 26-23 0-12-9-22-21-23-5-12-17-20-31-20-16 0-30 10-35 24-4-2-9-3-14-3-14 0-26 10-28 24-2 0-4-1-6-1-12 0-22 9-22 21 0 1 0 1 1 1z" />
+        </svg>
+        <svg
+          className="absolute right-[4%] top-20 hidden h-24 w-64 text-white/65 lg:block"
+          viewBox="0 0 240 90"
+          fill="currentColor"
+        >
+          <path d="M40 74h160c16 0 28-11 28-25 0-13-10-24-23-25-6-14-20-23-36-23-18 0-33 11-39 27-5-2-10-3-16-3-16 0-29 11-31 27-2 0-5-1-7-1-13 0-24 10-24 23h-12z" />
+        </svg>
+
+        {/* Distant mountain & landscape silhouettes */}
+        <svg
+          className="absolute bottom-0 left-0 h-[52%] w-full object-cover"
+          viewBox="0 0 1440 420"
+          preserveAspectRatio="none"
+          fill="none"
+        >
+          {/* Distant pale-blue mountain ridge */}
+          <path
+            d="M0 320 L180 260 L340 295 L530 225 L710 280 L900 205 L1080 265 L1260 215 L1440 250 L1440 420 L0 420 Z"
+            fill="rgba(186, 220, 253, 0.42)"
+          />
+          {/* Midground soft hill */}
+          <path
+            d="M0 355 Q360 315 720 345 T1440 310 L1440 420 L0 420 Z"
+            fill="rgba(219, 238, 255, 0.65)"
+          />
+          {/* Subtle curved road sweeping behind the right-side illustration */}
+          <path
+            d="M420 410 Q780 330 1120 355 T1460 315"
+            stroke="rgba(148, 184, 224, 0.45)"
+            strokeWidth="34"
+            strokeLinecap="round"
+          />
+          <path
+            d="M420 410 Q780 330 1120 355 T1460 315"
+            stroke="rgba(255, 255, 255, 0.7)"
+            strokeWidth="3"
+            strokeDasharray="14 14"
+            strokeLinecap="round"
+          />
+          {/* Soft greenery & palm silhouettes on far right */}
+          <g opacity="0.28" fill="#64B59A">
+            <ellipse cx="1370" cy="340" rx="75" ry="26" />
+            <ellipse cx="1415" cy="328" rx="45" ry="20" />
+            <path d="M1392 330 C1390 290 1396 260 1404 240" stroke="#4E9C82" strokeWidth="5" strokeLinecap="round" />
+            <path d="M1404 240 C1382 232 1365 240 1356 252 C1374 248 1390 248 1404 240 Z" />
+            <path d="M1404 240 C1424 228 1442 234 1450 246 C1434 244 1418 245 1404 240 Z" />
+            <path d="M1404 240 C1394 218 1404 202 1416 196 C1412 212 1408 226 1404 240 Z" />
+          </g>
+        </svg>
+      </div>
+
+      {/* Main Hero Container */}
+      <div className="relative z-10 mx-auto my-auto w-full max-w-[1440px] px-4 sm:px-6 lg:px-8">
+        <div className="grid grid-cols-1 items-center gap-8 lg:grid-cols-[minmax(0,39fr)_minmax(0,61fr)] lg:gap-0 xl:gap-2">
+          {/* Left Column (~43% on desktop) */}
+          <motion.div
+            initial={prefersReducedMotion ? false : { opacity: 0, y: 14 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.45, ease: "easeOut" }}
+            className="relative z-10 min-w-0"
+          >
+
+
+            {/* Main Heading */}
+            <h1 className="font-hero-heading mt-4 text-[36px] leading-[1.12] tracking-[-0.015em] text-[#102A56] sm:text-[42px] md:text-[44px] lg:text-[44px] xl:text-[50px] 2xl:text-[54px]">
+              <span className="xl:whitespace-nowrap">Your Fleet. Your Drivers.</span>
+              <br className="hidden sm:inline" /> Your Operations.
+              <br className="hidden sm:inline" />{" "}
+              <span className="relative inline-block text-[#2563EB]">
+                All Connected.
+                <svg
+                  className="pointer-events-none absolute -bottom-1.5 left-0 h-2.5 w-full text-[#2563EB]/85"
+                  viewBox="0 0 260 12"
+                  fill="none"
+                  preserveAspectRatio="none"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M2 8.5C68 2.5 186 2 258 7.5"
+                    stroke="currentColor"
+                    strokeWidth="3.5"
+                    strokeLinecap="round"
+                  />
+                </svg>
               </span>
             </h1>
 
-            <p className="mt-5 max-w-[540px] text-[17px] leading-[1.6] text-[#102A56]/85 sm:text-[18px]">
-              Manage vehicles, assign trips, coordinate drivers and track operations — all from one platform built for Indian fleet operators.
+            {/* Supporting Description */}
+            <p className="mt-4 max-w-[560px] text-[15.5px] font-medium leading-[1.5] tracking-normal text-[#475569] sm:mt-5 sm:text-[17px]">
+              Manage vehicles, assign trips, coordinate drivers and track operations — all from one powerful platform built for Indian fleet operators.
             </p>
 
-            {/* Three compact product pillars */}
-            <div className="mt-6 grid grid-cols-1 gap-2.5 sm:grid-cols-3 sm:gap-3">
-              {PRODUCT_PILLARS.map((pillar) => {
-                const Icon = pillar.icon
+            {/* 5 Compact Feature Shortcut Tiles */}
+            <div className="mt-5 grid grid-cols-2 gap-2 sm:mt-6 sm:grid-cols-3 lg:grid-cols-5 lg:gap-2.5">
+              {FEATURE_TILES.map((tile) => {
+                const Icon = tile.icon
                 return (
                   <div
-                    key={pillar.title}
-                    className={`flex items-center gap-2.5 rounded-xl border px-3 py-2.5 shadow-sm backdrop-blur-sm sm:flex-col sm:items-start sm:gap-1.5 sm:p-3 ${pillar.cardClass}`}
+                    key={tile.label}
+                    className={`flex flex-col items-center justify-center gap-1.5 rounded-xl border px-2 py-2.5 text-center shadow-sm backdrop-blur-sm transition-all duration-200 hover:-translate-y-0.5 hover:bg-white hover:shadow-md ${tile.tileClass}`}
                   >
                     <span
-                      className={`flex h-9 w-9 shrink-0 items-center justify-center rounded-xl ${pillar.iconClass}`}
+                      className={`flex h-8 w-8 shrink-0 items-center justify-center rounded-lg ${tile.iconClass}`}
                     >
-                      <Icon className="h-5 w-5" aria-hidden="true" />
+                      <Icon className="h-4 w-4" aria-hidden="true" />
                     </span>
-                    <div className="min-w-0">
-                      <p className="text-[13px] font-semibold leading-tight text-[#102A56]">
-                        {pillar.title}
-                      </p>
-                      <p className="mt-0.5 text-[11.5px] leading-snug text-[#102A56]/70">
-                        {pillar.subtitle}
-                      </p>
-                    </div>
+                    <span className="text-[11.5px] font-semibold leading-tight text-[#102A56]">
+                      {tile.label}
+                    </span>
                   </div>
                 )
               })}
             </div>
 
             {/* Primary & Secondary CTAs */}
-            <div className="mt-7 flex flex-col gap-3 sm:flex-row sm:items-center">
+            <div className="mt-6 flex flex-row items-center gap-2.5 sm:gap-3">
               <a
                 href={siteConfig.signupUrl}
-                className="inline-flex w-full items-center justify-center gap-2 rounded-full bg-gradient-to-r from-[#2563EB] to-[#1D4ED8] px-6 py-3.5 text-[15px] font-semibold text-white shadow-md shadow-blue-700/25 transition-all hover:brightness-105 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#2563EB] focus-visible:ring-offset-2 sm:w-auto"
+                className="inline-flex flex-1 items-center justify-center gap-1.5 whitespace-nowrap rounded-full bg-[#2563EB] px-4 py-3 text-[14px] font-semibold text-white shadow-md shadow-blue-600/25 transition-all hover:bg-[#1D4ED8] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#2563EB] focus-visible:ring-offset-2 sm:flex-initial sm:gap-2 sm:px-6 sm:py-3.5 sm:text-[15px]"
               >
-                Start Free Trial
-                <ArrowRight className="h-4 w-4" aria-hidden="true" />
+                <span>Start Free Trial</span>
+                <ArrowRight className="h-4 w-4 shrink-0" aria-hidden="true" />
               </a>
 
               <Link
                 to="/contact"
-                className="inline-flex w-full items-center justify-center rounded-full border border-white/90 bg-white/90 px-6 py-3.5 text-[15px] font-semibold text-[#102A56] shadow-sm backdrop-blur-sm transition-colors hover:bg-white hover:text-[#2563EB] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#2563EB] focus-visible:ring-offset-2 sm:w-auto"
+                className="inline-flex flex-1 items-center justify-center gap-1.5 whitespace-nowrap rounded-full border border-slate-200/90 bg-white/95 px-4 py-3 text-[14px] font-semibold text-[#102A56] shadow-sm backdrop-blur-sm transition-colors hover:border-blue-300 hover:bg-white hover:text-[#2563EB] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#2563EB] focus-visible:ring-offset-2 sm:flex-initial sm:gap-2 sm:px-6 sm:py-3.5 sm:text-[15px]"
               >
-                Book a Demo
+                <Calendar className="h-4 w-4 shrink-0 text-[#2563EB]" aria-hidden="true" />
+                <span>Book a Demo</span>
               </Link>
             </div>
 
-            {/* Trust indicators */}
-            <ul className="mt-5 flex flex-wrap items-center gap-x-5 gap-y-2">
+            {/* Trust Indicators */}
+            <ul className="mt-4 flex flex-wrap items-center gap-x-5 gap-y-2">
               {TRUST_INDICATORS.map((item) => (
                 <li
                   key={item}
@@ -133,28 +237,74 @@ export default function HeroSection() {
                 </li>
               ))}
             </ul>
-          </div>
+          </motion.div>
 
-          {/* Right column — ~57% on desktop */}
-          <div className="relative flex min-w-0 items-center justify-center">
-            {/* Soft white/light-blue radial highlight so illustration blends naturally */}
+          {/* Right Column (~57% on desktop) */}
+          <motion.div
+            initial={prefersReducedMotion ? false : { opacity: 0, scale: 0.98 }}
+            animate={{ opacity: 1, scale: 1 }}
+            transition={{ duration: 0.5, ease: "easeOut", delay: 0.08 }}
+            className="relative flex min-w-0 items-center justify-center lg:justify-end"
+          >
+            {/* Soft radial glow behind illustration */}
             <div
-              className="pointer-events-none absolute inset-4 -z-0 rounded-full bg-[radial-gradient(ellipse_at_center,rgba(244,250,255,0.85)_0%,rgba(244,250,255,0.35)_50%,transparent_75%)] blur-2xl"
+              className="pointer-events-none absolute inset-4 -z-0 rounded-full bg-[radial-gradient(ellipse_at_center,rgba(255,255,255,0.8)_0%,rgba(239,246,255,0.35)_52%,transparent_76%)] blur-2xl"
               aria-hidden="true"
             />
 
-            <img
-              src="/images/hero/driveops-hero-ecosystem.webp"
-              alt="DriveOps connected fleet operations ecosystem showing the web Fleet Console on a laptop, the Driver App on a smartphone, and floating workflow cards for trip planning, driver dispatch, live tracking, fleet care, driver connection, and rentals"
-              width={1024}
-              height={683}
-              fetchPriority="high"
-              loading="eager"
-              decoding="async"
-              draggable={false}
-              className="relative z-10 h-auto w-full max-w-full object-contain object-center select-none"
-            />
-          </div>
+            <motion.div
+              animate={prefersReducedMotion ? undefined : { y: [0, -6, 0] }}
+              transition={
+                prefersReducedMotion
+                  ? undefined
+                  : { duration: 6, repeat: Infinity, ease: "easeInOut" }
+              }
+              className="relative z-10 w-full max-w-[960px] lg:w-[112%] lg:-mr-8 lg:max-w-none xl:w-[116%] xl:-mr-12"
+            >
+              <img
+                src="/images/hero/driveops-fleet-management-dashboard.png"
+                alt="DriveOps connected fleet management ecosystem showing the web dashboard on a laptop, the DriveOps Driver mobile app, floating Trip Dispatch, Live Fleet Tracking, and WhatsApp Updates cards, and commercial fleet vehicles"
+                width={1536}
+                height={1024}
+                fetchPriority="high"
+                loading="eager"
+                decoding="async"
+                draggable={false}
+                className="h-auto w-full max-w-full object-contain object-center select-none drop-shadow-[0_18px_36px_rgba(16,42,86,0.12)]"
+              />
+            </motion.div>
+          </motion.div>
+        </div>
+      </div>
+
+      {/* Bottom Capability Strip */}
+      <div className="relative z-10 mx-auto mt-6 w-full max-w-[1440px] px-4 sm:mt-8 sm:px-6 lg:mt-6 lg:px-8">
+        <div className="mx-auto flex max-w-[1120px] flex-wrap items-center justify-center gap-x-4 gap-y-2.5 rounded-2xl border border-white/90 bg-white/80 px-4 py-3 shadow-[0_8px_28px_rgba(16,42,86,0.06)] backdrop-blur-md sm:px-6 lg:flex-nowrap lg:justify-between lg:gap-x-0 lg:py-3">
+          {CAPABILITY_ITEMS.map((item, idx) => {
+            const Icon = item.icon
+            return (
+              <div
+                key={item.label}
+                className="flex items-center lg:flex-1 lg:justify-center"
+              >
+                {idx > 0 && (
+                  <span
+                    className="mr-4 hidden h-5 w-px bg-slate-200/90 lg:block"
+                    aria-hidden="true"
+                  />
+                )}
+                <div className="flex items-center gap-2 px-1.5">
+                  <Icon
+                    className="h-4 w-4 shrink-0 text-[#2563EB]"
+                    aria-hidden="true"
+                  />
+                  <span className="whitespace-nowrap text-xs font-semibold text-[#102A56] sm:text-[13px]">
+                    {item.label}
+                  </span>
+                </div>
+              </div>
+            )
+          })}
         </div>
       </div>
     </section>

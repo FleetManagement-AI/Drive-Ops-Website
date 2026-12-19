@@ -9,8 +9,8 @@ const Pricing = () => {
   return (
     <div className="min-h-screen bg-background text-foreground flex flex-col antialiased">
       <SEO 
-        title="Fleet Management Software Pricing | DriveOps"
-        description="Fleet management software pricing for Indian operators—transparent Free, Basic, Professional, and Enterprise plans for taxi, corporate, and rental fleets. No hidden fees."
+        title="Fleet Management Software Pricing in INR | DriveOps"
+        description="DriveOps plans in INR: Free (30-day trial), Basic ₹999/mo, Professional ₹2,499/mo and Enterprise ₹5,999/mo. Compare trips, drivers and fleet features."
         keywords="fleet management software pricing, fleet software pricing, fleet management plans, taxi fleet management software cost"
         canonicalUrl="/pricing"
       />
