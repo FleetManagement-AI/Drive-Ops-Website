@@ -164,8 +164,8 @@ export default function ReviewManagementTeaser() {
               className="mx-auto block h-auto w-full max-w-[420px] object-contain"
               loading="lazy"
               decoding="async"
-              width={1401}
-              height={1123}
+              width={840}
+              height={673}
             />
           </div>
 

@@ -18,7 +18,7 @@ describe("Footer", () => {
 
     expect(screen.getByAltText("DriveOps Logo")).toHaveAttribute(
       "src",
-      "/logo/driveops-logo-white-edited.png",
+      "/logo/driveops-logo-white-edited.webp",
     )
     expect(screen.getByText("Manage and operate your fleet from one platform.")).toBeInTheDocument()
     expect(

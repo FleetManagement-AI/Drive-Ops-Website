@@ -201,7 +201,7 @@ const Navbar = () => {
             aria-label="DriveOps – Go to top"
           >
             <img
-              src="/logo/driveops-logo-blue-edited.png"
+              src="/logo/driveops-logo-blue-edited.webp"
               alt="DriveOps Logo"
               className={`w-auto transition-all duration-300 ${isFloating ? "h-10 sm:h-11" : "h-11 sm:h-14"
                 }`}
@@ -440,7 +440,7 @@ const Navbar = () => {
                   className="flex items-center gap-2.5"
                 >
                   <img
-                    src="/logo/driveops-logo-blue-edited.png"
+                    src="/logo/driveops-logo-blue-edited.webp"
                     alt="DriveOps Logo"
                     className="h-9 w-auto"
                     width="72"

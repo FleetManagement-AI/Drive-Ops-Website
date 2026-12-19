@@ -103,7 +103,7 @@ export default function Footer() {
               className="inline-flex items-center gap-3 rounded-md focus:outline-none focus-visible:ring-2 focus-visible:ring-[#2563EB]"
             >
               <img
-                src="/logo/driveops-logo-white-edited.png"
+                src="/logo/driveops-logo-white-edited.webp"
                 alt="DriveOps Logo"
                 className="h-9 w-auto object-contain"
                 width="90"
