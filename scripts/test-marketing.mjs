@@ -96,8 +96,8 @@ try {
   }
   await client.goto(base + '/')
   await client.waitForLoadState('networkidle')
-  await client.waitForSelector('main details')
-  assert(await client.getByRole('heading', { name: 'Bring passenger feedback into your operations inbox.' }).isVisible())
+  await client.getByRole('heading', { name: /Everything you need to know about DriveOps\./i }).waitFor({ state: 'visible' })
+  assert(await client.getByRole('tablist', { name: 'FAQ categories' }).isVisible())
   assert.equal(await client.evaluate(() => document.documentElement.scrollWidth > innerWidth), false, 'Homepage overflows on mobile')
   assert.deepEqual(errors, [])
   console.log('Marketing browser checks passed: all direct routes, real 404s, no-JS FAQs, legacy redirects, mobile review navigation, CTA analytics, and responsive priority pages.')
