@@ -35,7 +35,7 @@ export const HERO_SLIDES: HeroSlide[] = [
     ],
     description:
       "Fleet management software for Indian operators—connect vehicles, drivers, trips, rentals, maintenance, compliance, and live fleet ops in one platform.",
-    image: "/images/hero/driveops-live-fleet-management-dashboard.webp",
+    image: "/images/hero/driveops-fleet-management-dashboard.webp",
     imageAlt:
       "DriveOps fleet management software dashboard showing today's trips, active vehicles, drivers on duty, and live fleet map",
     primaryCta: {
@@ -57,7 +57,7 @@ export const HERO_SLIDES: HeroSlide[] = [
     ],
     description:
       "Create trips, manage schedules, find the right driver and vehicle, and dispatch without jumping between calls and spreadsheets.",
-    image: "/images/hero/trip-planner-dashboard-mockup.webp",
+    image: "/images/features/create-trip-dashboard-mockup.webp",
     imageAlt:
       "DriveOps trip planner showing create trip form with recommended driver and vehicle assignment",
     primaryCta: {
@@ -78,7 +78,7 @@ export const HERO_SLIDES: HeroSlide[] = [
     ],
     description:
       "Send trip assignments through WhatsApp and let drivers manage their trips from the Driver App.",
-    image: "/images/hero/whatsapp-trip-assignment-to-mobile-app.webp",
+    image: "/images/features/trip-assignment-app-flow.webp",
     imageAlt:
       "WhatsApp trip assignment with Accept and Reject alongside the DriveOps Driver App My Trips screen",
     primaryCta: {
@@ -100,7 +100,7 @@ export const HERO_SLIDES: HeroSlide[] = [
     ],
     description:
       "See active vehicles on the map and stay updated while drivers are on the road.",
-    image: "/images/hero/driveops-live-fleet-dashboard-and-app.webp",
+    image: "/images/features/live-fleet-tracking-dashboard.webp",
     imageAlt:
       "DriveOps live fleet map with vehicle markers and Driver App live location view",
     primaryCta: { label: "Preview Fleet Map", href: "/fleet-map" },
@@ -117,7 +117,7 @@ export const HERO_SLIDES: HeroSlide[] = [
     ],
     description:
       "Manage fuel records, maintenance jobs, vehicle documents and driver compliance from one place.",
-    image: "/images/hero/fleet-care-fuel-transparent.webp",
+    image: "/images/features/fleet-care-fuel-transparent.webp",
     imageAlt:
       "DriveOps fleet care cards for fuel management, maintenance, compliance, and maintenance schedule",
     primaryCta: {
@@ -138,7 +138,7 @@ export const HERO_SLIDES: HeroSlide[] = [
     ],
     description:
       "Automate trip sheets, collect customer feedback and stay informed when trips need attention.",
-    image: "/images/hero/fleet-management-dashboard-cards-review-alerts.webp",
+    image: "/images/features/fleet_features_dashboard.webp",
     imageAlt:
       "DriveOps cards for trip sheet management, customer reviews, and unassigned trip alerts",
     primaryCta: {
@@ -159,7 +159,7 @@ export const HERO_SLIDES: HeroSlide[] = [
     ],
     description:
       "Manage vehicle availability, bookings, handover, return and rental operations from the same platform.",
-    image: "/images/hero/vehicle-availability-dashboard.webp",
+    image: "/images/features/vehicle-availability-and-new-reservation.webp",
     imageAlt:
       "DriveOps self-drive rental availability calendar and reservation workspace",
     primaryCta: { label: "Explore Rentals", href: "/product/rentals" },

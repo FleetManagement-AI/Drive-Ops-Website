@@ -25,7 +25,7 @@ const FEATURE_PRODUCT_LINKS: Record<string, { productSlug: string; ogImage: stri
   },
   "fleet-management": {
     productSlug: "trips-dispatch",
-    ogImage: "/images/hero/driveops-live-fleet-management-dashboard.webp",
+    ogImage: "/images/hero/driveops-fleet-management-dashboard.webp",
   },
   "driver-management": {
     productSlug: "drivers",
@@ -41,15 +41,15 @@ const FEATURE_PRODUCT_LINKS: Record<string, { productSlug: string; ogImage: stri
   },
   "fleet-expenses": {
     productSlug: "fuel",
-    ogImage: "/images/hero/fleet-care-fuel-transparent.webp",
+    ogImage: "/images/features/fleet-care-fuel-transparent.webp",
   },
   "fleet-profitability": {
     productSlug: "analytics",
-    ogImage: "/images/hero/driveops-live-fleet-dashboard-and-app.webp",
+    ogImage: "/images/features/live-fleet-tracking-dashboard.webp",
   },
   "fleet-analytics": {
     productSlug: "analytics",
-    ogImage: "/images/hero/driveops-live-fleet-dashboard-and-app.webp",
+    ogImage: "/images/features/live-fleet-tracking-dashboard.webp",
   },
   "taxi-dispatch": {
     productSlug: "trips-dispatch",
@@ -57,7 +57,7 @@ const FEATURE_PRODUCT_LINKS: Record<string, { productSlug: string; ogImage: stri
   },
   "whatsapp-review-management": {
     productSlug: "reviews",
-    ogImage: "/images/hero/fleet-management-dashboard-cards-review-alerts.webp",
+    ogImage: "/images/features/fleet_features_dashboard.webp",
   },
   "customer-review-collection": {
     productSlug: "reviews",

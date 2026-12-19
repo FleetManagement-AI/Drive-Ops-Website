@@ -12,7 +12,7 @@ export default function TermsAndConditionsPage() {
         description={termsAndConditions.description}
         keywords="DriveOps terms and conditions, fleet software terms, SaaS terms India"
         canonicalUrl="/terms-and-conditions"
-        ogImage="/images/hero/driveops-live-fleet-management-dashboard.webp"
+        ogImage="/images/hero/driveops-fleet-management-dashboard.webp"
       />
       <Navbar />
       <main className="pt-20">

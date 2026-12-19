@@ -177,21 +177,18 @@ const Navbar = () => {
     <nav
       role="navigation"
       aria-label="Main navigation"
-      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-        isFloating ? "px-3 sm:px-4 pt-3" : "px-0 pt-0"
-      }`}
+      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${isFloating ? "px-3 sm:px-4 pt-3" : "px-0 pt-0"
+        }`}
     >
       <div
-        className={`mx-auto max-w-[1440px] transition-all duration-300 ${
-          isFloating
-            ? "rounded-2xl border border-slate-200/80 bg-white/95 shadow-[0_8px_30px_rgba(15,23,42,0.08)] backdrop-blur-md"
-            : "rounded-none border-0 bg-transparent shadow-none backdrop-blur-none"
-        }`}
+        className={`mx-auto max-w-[1440px] transition-all duration-300 ${isFloating
+          ? "rounded-2xl border border-slate-200/80 bg-white/95 shadow-[0_8px_30px_rgba(15,23,42,0.08)] backdrop-blur-md"
+          : "rounded-none border-0 bg-transparent shadow-none backdrop-blur-none"
+          }`}
       >
         <div
-          className={`flex items-center justify-between px-4 sm:px-6 md:px-8 transition-all duration-300 ${
-            isFloating ? "py-2.5 sm:py-3" : "py-3.5 sm:py-4"
-          }`}
+          className={`flex items-center justify-between px-4 sm:px-6 md:px-8 transition-all duration-300 ${isFloating ? "py-2.5 sm:py-3" : "py-3.5 sm:py-4"
+            }`}
         >
           <Link
             to="/"
@@ -206,25 +203,22 @@ const Navbar = () => {
             <img
               src="/logo/driveops-logo-blue-edited.png"
               alt="DriveOps Logo"
-              className={`w-auto transition-all duration-300 ${
-                isFloating ? "h-10 sm:h-11" : "h-11 sm:h-14"
-              }`}
+              className={`w-auto transition-all duration-300 ${isFloating ? "h-10 sm:h-11" : "h-11 sm:h-14"
+                }`}
               width="96"
               height="48"
             />
             <div className="flex flex-col">
               <span
-                className={`leading-none font-extrabold whitespace-nowrap transition-all duration-300 ${
-                  isFloating ? "text-xl sm:text-[22px]" : "text-2xl sm:text-[26px]"
-                } ${isDarkNav ? "text-white" : "text-slate-900"}`}
+                className={`leading-none font-extrabold whitespace-nowrap transition-all duration-300 ${isFloating ? "text-xl sm:text-[22px]" : "text-2xl sm:text-[26px]"
+                  } ${isDarkNav ? "text-white" : "text-slate-900"}`}
               >
                 Drive
                 <span className={isDarkNav ? "text-cyan-400" : "text-blue-600"}>Ops</span>
               </span>
               <p
-                className={`font-semibold tracking-tight leading-tight whitespace-nowrap transition-all duration-300 ${
-                  isFloating ? "text-[11px] sm:text-xs" : "text-xs sm:text-[13px]"
-                } ${isDarkNav ? "text-slate-300" : "text-slate-500"}`}
+                className={`font-semibold tracking-tight leading-tight whitespace-nowrap transition-all duration-300 ${isFloating ? "text-[11px] sm:text-xs" : "text-xs sm:text-[13px]"
+                  } ${isDarkNav ? "text-slate-300" : "text-slate-500"}`}
               >
                 Manage & Operate
               </p>
@@ -239,11 +233,10 @@ const Navbar = () => {
             >
               <Link
                 to="/product/"
-                className={`flex items-center gap-1 px-3.5 py-2 rounded-lg text-[15.5px] font-bold tracking-normal transition-colors ${
-                  isDarkNav
-                    ? "text-slate-200 hover:text-white hover:bg-white/10"
-                    : "text-slate-700 hover:text-blue-600 hover:bg-white/60"
-                }`}
+                className={`flex items-center gap-1 px-3.5 py-2 rounded-lg text-[15.5px] font-bold tracking-normal transition-colors ${isDarkNav
+                  ? "text-slate-200 hover:text-white hover:bg-white/10"
+                  : "text-slate-700 hover:text-blue-600 hover:bg-white/60"
+                  }`}
               >
                 <span>Product</span>
                 <svg
@@ -312,11 +305,10 @@ const Navbar = () => {
               <Link
                 to="/#solutions"
                 onClick={(e) => handleNavClick(e, "/#solutions")}
-                className={`flex items-center gap-1 px-3.5 py-2 rounded-lg text-[15.5px] font-bold tracking-normal transition-colors ${
-                  isDarkNav
-                    ? "text-slate-200 hover:text-white hover:bg-white/10"
-                    : "text-slate-700 hover:text-blue-600 hover:bg-white/60"
-                }`}
+                className={`flex items-center gap-1 px-3.5 py-2 rounded-lg text-[15.5px] font-bold tracking-normal transition-colors ${isDarkNav
+                  ? "text-slate-200 hover:text-white hover:bg-white/10"
+                  : "text-slate-700 hover:text-blue-600 hover:bg-white/60"
+                  }`}
               >
                 <span>Solutions</span>
                 <svg

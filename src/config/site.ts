@@ -11,7 +11,7 @@ export const siteConfig = {
   title: "DriveOps | Manage & Operate Your Fleet from One Platform",
   description:
     "Plan trips, assign drivers and vehicles, run the Driver App, track live fleet location, manage fuel, maintenance, compliance documents, WhatsApp communication, customer reviews, and self-drive rentals—with DriveOps.",
-  ogImage: "/images/hero/driveops-live-fleet-management-dashboard.webp",
+  ogImage: "/images/hero/driveops-fleet-management-dashboard.webp",
   contact: {
     telephone: "+91 98461 99883",
     supportTelephone: "+91 98478 51049",

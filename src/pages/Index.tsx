@@ -95,7 +95,7 @@ const Index = () => (
       description="Dispatch trips, run the Driver App, track vehicles live and manage compliance, fuel and maintenance in one platform for Indian fleets. 30-day free trial."
       keywords="fleet management software, trip management software, driver app, live fleet tracking, fleet compliance software, taxi management software India"
       canonicalUrl="/"
-      ogImage="/images/hero/driveops-live-fleet-management-dashboard.webp"
+      ogImage="/images/hero/driveops-fleet-management-dashboard.webp"
       structuredData={{ "@context": "https://schema.org", "@graph": [...homepageStructuredData["@graph"], { "@type": "FAQPage", mainEntity: priorityHomepageFaqs.map(faq => ({ "@type": "Question", name: faq.q, acceptedAnswer: { "@type": "Answer", text: faq.a } })) }] }}
     />
     <Navbar />

@@ -116,7 +116,7 @@ export const reviewProduct: ProductPageContent = {
   seoH1: "Fleet Customer Review Management",
   eyebrow: "Operations",
   description: "Fleet customer review management via WhatsApp—send post-trip requests and review replies in a shared ops inbox for taxi, travel, and transport teams.",
-  image: "/images/hero/fleet-management-dashboard-cards-review-alerts.webp",
+  image: "/images/features/fleet_features_dashboard.webp",
   imageAlt: "DriveOps fleet customer review management and operational alert cards",
   capabilities: ["Post-trip WhatsApp review requests through configured templates", "Incoming customer feedback collected in the operations inbox", "Shared visibility for staff reviewing passenger replies", "Connected WhatsApp customer communication and tracking workflow"],
   workflow: ["Complete the trip", "Send configured review request", "Customer replies on WhatsApp", "Review feedback in the inbox", "Staff decide on follow-up"],

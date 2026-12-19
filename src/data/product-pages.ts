@@ -173,7 +173,7 @@ const BASE_PRODUCT_PAGES: ProductPageContent[] = [
     eyebrow: "Fleet Management",
     description:
       "Fleet fuel management software to capture fuel logs from drivers and ops—quantity, price, odometer, and receipts—alongside trips and maintenance.",
-    image: "/images/hero/fleet-care-fuel-transparent.webp",
+    image: "/images/features/fleet-care-fuel-transparent.webp",
     imageAlt: "DriveOps fleet fuel management and fuel log cards for operators",
     capabilities: [
       "Fuel log capture from Driver App and ops",
@@ -213,7 +213,7 @@ const BASE_PRODUCT_PAGES: ProductPageContent[] = [
     eyebrow: "Fleet Management",
     description:
       "Stay oriented with day-to-day operational summaries around trips, fuel, and maintenance. This is not an advanced BI, P&L, or finance analytics suite.",
-    image: "/images/hero/driveops-live-fleet-dashboard-and-app.webp",
+    image: "/images/features/live-fleet-tracking-dashboard.webp",
     imageAlt: "DriveOps operational dashboard for day-to-day fleet visibility",
     capabilities: [
       "Operational dashboards for active fleet work",
@@ -291,7 +291,7 @@ const BASE_PRODUCT_PAGES: ProductPageContent[] = [
     eyebrow: "Operations",
     description:
       "Stay on top of unassigned trips, document expiry, and operational follow-ups that need attention.",
-    image: "/images/hero/fleet-management-dashboard-cards-review-alerts.webp",
+    image: "/images/features/fleet_features_dashboard.webp",
     imageAlt: "DriveOps alerts and review cards for fleet operations",
     capabilities: [
       "Unassigned trip reminder automation",

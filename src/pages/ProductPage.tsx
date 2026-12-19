@@ -20,7 +20,7 @@ export function ProductHubPage() {
         description={PRODUCT_HUB.description}
         keywords="fleet operations software, trip dispatch, driver app, live fleet tracking, fleet care, self-drive rentals, DriveOps product"
         canonicalUrl="/product"
-        ogImage="/images/hero/driveops-live-fleet-management-dashboard.webp"
+        ogImage="/images/hero/driveops-fleet-management-dashboard.webp"
       />
       <Navbar />
       <main className="flex-1">
